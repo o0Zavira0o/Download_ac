@@ -1,4 +1,4 @@
-# Last Run: 2026-11-28 18:01 UTC
+# Last Run: 2026-11-28 23:38 UTC
 # Articles published in last 72 hours
 
 [Foreign_Policy] Big Tech Has Undermined Democracy. Here’s How to Reverse the Trend.
@@ -44,32 +44,4 @@ Link: https://foreignpolicy.com/2026/11/25/against-axis-of-anything/
 [Foreign_Policy] Ukraine’s Shadow War in Africa
 Published: 2026-11-26T00:00:59+00:00
 Link: https://foreignpolicy.com/2026/11/25/ukraine-russia-proxy-war-africa-libya-ship-attack/
----
-[Foreign_Policy] Tariff Man Strikes Again
-Published: 2026-11-25T23:07:50+00:00
-Link: https://foreignpolicy.com/2026/11/25/trump-new-tariffs-section-301-china-eu-india-abrego-garcia-deportation-spain/
----
-[Foreign_Policy] German Culture Could Soon Be Officially Anti-German
-Published: 2026-11-25T21:27:50+00:00
-Link: https://foreignpolicy.com/2026/11/25/germany-afd-culture-policy-bauhaus/
----
-[Foreign_Policy] De Gaulle and the Art of European Defiance
-Published: 2026-11-25T20:00:29+00:00
-Link: https://foreignpolicy.com/2026/11/25/review-de-gaulle-film-resistance-liberte-world-war-ii/
----
-[Foreign_Policy] Trump’s ‘Unprecedented Intervention’ in Nvidia
-Published: 2026-11-25T19:58:04+00:00
-Link: https://foreignpolicy.com/2026/11/25/jensen-huang-reinstated-nvidia-trump-pardon-ai-big-tech/
----
-[Foreign_Policy] Do Democrats Disagree?
-Published: 2026-11-25T19:47:54+00:00
-Link: https://foreignpolicy.com/2026/11/25/democratic-congress-foreign-policy-party-divisions-matt-duss/
----
-[Foreign_Policy] Nepal’s New Leader Reaffirms Ties With India
-Published: 2026-11-25T19:28:39+00:00
-Link: https://foreignpolicy.com/2026/11/25/bangladesh-india-china-modi-shah-visit-flood-reconstruction-aid/
----
-[Foreign_Policy] Arms Control Pledges Are Hard to Keep, But Talking Helps
-Published: 2026-11-25T18:32:09+00:00
-Link: https://foreignpolicy.com/2026/11/25/shenzhen-summit-trump-xi-putin-nuclear/
 ---
