@@ -1,4 +1,4 @@
-# Last Run: 2026-11-29 06:01 UTC
+# Last Run: 2026-11-29 15:28 UTC
 # Articles published in last 72 hours
 
 [Foreign_Policy] Big Tech Has Undermined Democracy. Here’s How to Reverse the Trend.
@@ -16,24 +16,4 @@ Link: https://foreignpolicy.com/2026/11/27/latin-america-trump-china-right-wing-
 [Foreign_Affairs] The U.S.-China Endgame on AI
 Published: 2026-11-27T09:00:00+00:00
 Link: https://www.foreignaffairs.com/china/ai-us-china-endgame-tech-catastrophe-sheehan-singer
----
-[Foreign_Policy] The Top 10 Reasons to Be Thankful in 2026
-Published: 2026-11-26T15:02:44+00:00
-Link: https://foreignpolicy.com/2026/11/26/thanksgiving-trump-thankful-list/
----
-[Foreign_Policy] The Chaos Theory of International Relations
-Published: 2026-11-26T14:00:11+00:00
-Link: https://foreignpolicy.com/2026/11/26/the-chaos-theory-of-international-relations/
----
-[Foreign_Policy] Europe’s Economic Sovereignty Is All Talk and Little Action
-Published: 2026-11-26T12:33:15+00:00
-Link: https://foreignpolicy.com/2026/11/26/eu-europe-economic-security-sovereignty-derisking-decoupling-dependence-united-states-china/
----
-[Foreign_Policy] Pedro Sánchez’s Big Bet
-Published: 2026-11-26T11:00:29+00:00
-Link: https://foreignpolicy.com/2026/11/26/spain-election-housing-crisis-sanchez-feijoo/
----
-[Foreign_Affairs] How Europe Comes Apart
-Published: 2026-11-26T09:00:00+00:00
-Link: https://www.foreignaffairs.com/europe/elections-how-europe-comes-apart-mujtaba-rahman
 ---
