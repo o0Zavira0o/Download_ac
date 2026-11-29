@@ -1,9 +1,27 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-11-28T17:28:09Z_
+_آخرین به‌روزرسانی: 2026-11-29T17:38:12Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-11-29 12:33:16 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Shower Slow? This 1 Small Pipe Will Change Everything! 😱🔥](https://www.youtube.com/watch?v=jcTJ8U-cA60)  
+  ![](https://i.ytimg.com/vi/jcTJ8U-cA60/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-11-29 09:18:12 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [How Hydraulic Clutch Works? 🤯 Pedal To Flywheel Full System!](https://www.youtube.com/watch?v=T_QGoDJf8NI)  
+  ![](https://i.ytimg.com/vi/T_QGoDJf8NI/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-11-29 04:09:25 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [How To Read Vernier Caliper? #VernierCaliper #Shorts](https://www.youtube.com/watch?v=Chsn_miaFzc)  
+  ![](https://i.ytimg.com/vi/Chsn_miaFzc/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-28 13:53:38 (UTC)  
@@ -886,21 +904,3 @@ _آخرین به‌روزرسانی: 2026-11-28T17:28:09Z_
   **مدت:** حدود 18.8 دقیقه  
   **عنوان:** [SolidWorks Project: Complete Pipe Vice Assembly & Animation](https://www.youtube.com/watch?v=WBsutftA1io)  
   ![](https://i.ytimg.com/vi/WBsutftA1io/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-03-13 11:50:06 (UTC)  
-  **مدت:** حدود 12.9 دقیقه  
-  **عنوان:** [SolidWorks Mechanical Design: Gear Pump Assembly & Animation](https://www.youtube.com/watch?v=Si77Po5_C8U)  
-  ![](https://i.ytimg.com/vi/Si77Po5_C8U/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-03-11 12:03:44 (UTC)  
-  **مدت:** حدود 6.3 دقیقه  
-  **عنوان:** [Learn to Assemble a Toggle Clamp in SolidWorks](https://www.youtube.com/watch?v=663ZtEKEyrE)  
-  ![](https://i.ytimg.com/vi/663ZtEKEyrE/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-03-08 15:57:03 (UTC)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [How to Add Multiple Planes on Different Angles in Solidworks | Solidworks Tips](https://www.youtube.com/watch?v=NaswhJ8W1bk)  
-  ![](https://i.ytimg.com/vi/NaswhJ8W1bk/hqdefault.jpg)

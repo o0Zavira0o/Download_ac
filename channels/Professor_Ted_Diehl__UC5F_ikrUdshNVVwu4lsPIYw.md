@@ -1,11 +1,17 @@
 # آرشیو ویدیوهای کانال Professor Ted Diehl
 
-_آخرین به‌روزرسانی: 2026-11-28T17:28:09Z_
+_آخرین به‌روزرسانی: 2026-11-29T17:38:12Z_
 
 
 **لینک استاندارد کانال:** [Professor Ted Diehl](https://www.youtube.com/channel/UC5F_ikrUdshNVVwu4lsPIYw)  
 
 **آدرسی که به بات دادی:** https://www.youtube.com/c/ProfessorTedDiehl  
+
+
+- **تاریخ انتشار:** 2026-11-29 05:38:24 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Black capped chickadee invites downy woodpecker for lunch](https://www.youtube.com/watch?v=EdwSi-syAvE)  
+  ![](https://i.ytimg.com/vi/EdwSi-syAvE/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-24 16:29:26 (UTC)  
