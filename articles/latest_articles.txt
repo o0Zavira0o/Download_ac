@@ -1,4 +1,4 @@
-# Last Run: 2026-11-28 23:38 UTC
+# Last Run: 2026-11-29 06:01 UTC
 # Articles published in last 72 hours
 
 [Foreign_Policy] Big Tech Has Undermined Democracy. Here’s How to Reverse the Trend.
@@ -36,12 +36,4 @@ Link: https://foreignpolicy.com/2026/11/26/spain-election-housing-crisis-sanchez
 [Foreign_Affairs] How Europe Comes Apart
 Published: 2026-11-26T09:00:00+00:00
 Link: https://www.foreignaffairs.com/europe/elections-how-europe-comes-apart-mujtaba-rahman
----
-[Foreign_Policy] Against an Axis of Anything
-Published: 2026-11-26T00:36:17+00:00
-Link: https://foreignpolicy.com/2026/11/25/against-axis-of-anything/
----
-[Foreign_Policy] Ukraine’s Shadow War in Africa
-Published: 2026-11-26T00:00:59+00:00
-Link: https://foreignpolicy.com/2026/11/25/ukraine-russia-proxy-war-africa-libya-ship-attack/
 ---
