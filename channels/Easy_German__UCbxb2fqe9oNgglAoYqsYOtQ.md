@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-11-29T17:38:12Z_
+_آخرین به‌روزرسانی: 2026-11-30T22:19:09Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-11-30 12:00:18 (UTC)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [Smalltalk auf Deutsch](https://www.youtube.com/watch?v=v8vgRcnhbWk)  
+  ![](https://i.ytimg.com/vi/v8vgRcnhbWk/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-11-29 18:00:37 (UTC)  
+  **مدت:** حدود 24.8 دقیقه  
+  **عنوان:** [We Visited Germany's Bicycle Capital](https://www.youtube.com/watch?v=EyZhg_o6V84)  
+  ![](https://i.ytimg.com/vi/EyZhg_o6V84/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-28 09:27:13 (UTC)  
@@ -9592,15 +9604,3 @@ _آخرین به‌روزرسانی: 2026-11-29T17:38:12Z_
   **مدت:** حدود 12.4 دقیقه  
   **عنوان:** [Addressing Concerns about Refugees in Germany | Easy German 218](https://www.youtube.com/watch?v=PKox1onRXp4)  
   ![](https://i.ytimg.com/vi/PKox1onRXp4/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-11-01 18:17:02 (UTC)  
-  **مدت:** حدود 5.1 دقیقه  
-  **عنوان:** [Cycling | Super Easy German (52)](https://www.youtube.com/watch?v=iYy91H2Wfo8)  
-  ![](https://i.ytimg.com/vi/iYy91H2Wfo8/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-10-29 18:06:59 (UTC)  
-  **مدت:** حدود 8.5 دقیقه  
-  **عنوان:** [How do Germans relax? | Easy German 217](https://www.youtube.com/watch?v=Cy4_jtJC1HU)  
-  ![](https://i.ytimg.com/vi/Cy4_jtJC1HU/hqdefault.jpg)

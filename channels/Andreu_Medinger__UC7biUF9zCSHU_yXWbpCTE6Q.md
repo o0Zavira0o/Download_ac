@@ -1,39 +1,15 @@
 # آرشیو ویدیوهای کانال Andreu Medinger
 
-_آخرین به‌روزرسانی: 2026-11-29T17:38:12Z_
+_آخرین به‌روزرسانی: 2026-11-30T22:19:09Z_
 
 
 **لینک استاندارد کانال:** [Andreu Medinger](https://www.youtube.com/channel/UC7biUF9zCSHU_yXWbpCTE6Q)  
-
-
-- **تاریخ انتشار:** 2026-11-27 12:00:33 (UTC)  
-  **مدت:** حدود 103.8 دقیقه  
-  **عنوان:** [AULA 4 - DESCOMPLICA SOLIDWORKS SIMULATION](https://www.youtube.com/watch?v=DU8KyvnL7RA)  
-  ![](https://i.ytimg.com/vi/DU8KyvnL7RA/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-27 01:47:56 (UTC)  
   **مدت:** حدود 2.2 دقیقه  
   **عنوان:** [O CHASSI DO PATINETE MOTOTANQUE FICOU PRONTO.](https://www.youtube.com/watch?v=WbrGbW3bMjA)  
   ![](https://i.ytimg.com/vi/WbrGbW3bMjA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-11-26 11:45:10 (UTC)  
-  **مدت:** حدود 181.3 دقیقه  
-  **عنوان:** [AULA 3 - DESCOMPLICA SOLIDWORKS SIMULATION](https://www.youtube.com/watch?v=bYaW9G0lzXI)  
-  ![](https://i.ytimg.com/vi/bYaW9G0lzXI/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-11-25 11:45:16 (UTC)  
-  **مدت:** حدود 209.7 دقیقه  
-  **عنوان:** [AULA 2 - DESCOMPLICA SOLIDWORKS SIMULATION](https://www.youtube.com/watch?v=RlVrLH6dKwo)  
-  ![](https://i.ytimg.com/vi/RlVrLH6dKwo/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-11-23 11:45:12 (UTC)  
-  **مدت:** حدود 22.6 دقیقه  
-  **عنوان:** [AULA 1 - DESCOMPLICA SOLIDWORKS SIMULATION](https://www.youtube.com/watch?v=4c_TadVTafM)  
-  ![](https://i.ytimg.com/vi/4c_TadVTafM/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-20 22:30:31 (UTC)  
@@ -904,3 +880,27 @@ _آخرین به‌روزرسانی: 2026-11-29T17:38:12Z_
   **مدت:** حدود 37.3 دقیقه  
   **عنوان:** [AULA 58 | CURSO: SOLIDWORKS NA PRÁTICA | PROJETO: Ensacadora de Silagem Dupla #solidworks](https://www.youtube.com/watch?v=OizDywrF4UY)  
   ![](https://i.ytimg.com/vi/OizDywrF4UY/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2025-07-11 22:30:08 (UTC)  
+  **مدت:** حدود 31.6 دقیقه  
+  **عنوان:** [AULA 57 | CURSO: SOLIDWORKS NA PRÁTICA | PROJETO: Ensacadora de Silagem Dupla #solidworks](https://www.youtube.com/watch?v=Fx9gjF3mDD0)  
+  ![](https://i.ytimg.com/vi/Fx9gjF3mDD0/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2025-07-08 23:11:51 (UTC)  
+  **مدت:** حدود 1.5 دقیقه  
+  **عنوان:** [Conteúdo Metalmecânico - Siga o perfil para receber mais conteúdos. #solidworks #solidworksbrasil](https://www.youtube.com/watch?v=l6-W-DFFK84)  
+  ![](https://i.ytimg.com/vi/l6-W-DFFK84/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2025-07-07 22:30:02 (UTC)  
+  **مدت:** حدود 31.7 دقیقه  
+  **عنوان:** [AULA 56 | CURSO: SOLIDWORKS NA PRÁTICA | PROJETO: Ensacadora de Silagem Dupla #solidworks](https://www.youtube.com/watch?v=A559D5Ajbhw)  
+  ![](https://i.ytimg.com/vi/A559D5Ajbhw/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2025-07-04 22:30:03 (UTC)  
+  **مدت:** حدود 32.3 دقیقه  
+  **عنوان:** [AULA 55 | CURSO: SOLIDWORKS NA PRÁTICA | PROJETO: Ensacadora de Silagem Dupla #solidworks](https://www.youtube.com/watch?v=4pmY7bTIEzk)  
+  ![](https://i.ytimg.com/vi/4pmY7bTIEzk/hqdefault.jpg)

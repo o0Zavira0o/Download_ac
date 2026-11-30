@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-11-29T17:38:12Z_
+_آخرین به‌روزرسانی: 2026-11-30T22:19:09Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-11-30 08:55:13 (UTC)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Bolt Size = Wrench Size? Most People Get It WRONG! 🤯🔧](https://www.youtube.com/watch?v=Oj2k48idTgA)  
+  ![](https://i.ytimg.com/vi/Oj2k48idTgA/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-11-30 02:00:01 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Which Tank Will Empty First? 99% Fail! 🤯💧](https://www.youtube.com/watch?v=IGbae4aVLgw)  
+  ![](https://i.ytimg.com/vi/IGbae4aVLgw/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-29 12:33:16 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-11-29T17:38:12Z_
   **مدت:** حدود 20.4 دقیقه  
   **عنوان:** [Bicycle Design Assembly & Animation in Solidworks](https://www.youtube.com/watch?v=Y3G8VuuhuoE)  
   ![](https://i.ytimg.com/vi/Y3G8VuuhuoE/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-03-18 12:47:57 (UTC)  
-  **مدت:** حدود 20.2 دقیقه  
-  **عنوان:** [Roller Gear Mechanism Design in Solidworks | Solidworks Assembly Tutorial](https://www.youtube.com/watch?v=amXCmUUpfek)  
-  ![](https://i.ytimg.com/vi/amXCmUUpfek/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-03-15 13:38:32 (UTC)  
-  **مدت:** حدود 18.8 دقیقه  
-  **عنوان:** [SolidWorks Project: Complete Pipe Vice Assembly & Animation](https://www.youtube.com/watch?v=WBsutftA1io)  
-  ![](https://i.ytimg.com/vi/WBsutftA1io/hqdefault.jpg)

@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Malviya CAD Solution
 
-_آخرین به‌روزرسانی: 2026-11-29T17:38:12Z_
+_آخرین به‌روزرسانی: 2026-11-30T22:19:09Z_
 
 
 **لینک استاندارد کانال:** [Malviya CAD Solution](https://www.youtube.com/channel/UCDS54PfYTOOgOSexAYc9qbw)  
+
+
+- **تاریخ انتشار:** 2026-11-30 03:12:12 (UTC)  
+  **مدت:** حدود 1.8 دقیقه  
+  **عنوان:** [Solidworks sheetmetal K - Factor explanation #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=i6OTo-y_nTE)  
+  ![](https://i.ytimg.com/vi/i6OTo-y_nTE/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-28 10:20:36 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-11-29T17:38:12Z_
   **مدت:** حدود 3.0 دقیقه  
   **عنوان:** [Hinge Assembly mate in solidworks 😀 #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=zzj1vHQDD1s)  
   ![](https://i.ytimg.com/vi/zzj1vHQDD1s/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-12-26 13:07:18 (UTC)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [Delete face in solidworks 😀 #shorts #ytshorts #solidworks #malviyacadsolution #subscribe](https://www.youtube.com/watch?v=aBI_uaZo0fI)  
-  ![](https://i.ytimg.com/vi/aBI_uaZo0fI/hqdefault.jpg)
