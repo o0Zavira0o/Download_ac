@@ -1354,7 +1354,10 @@ https://foreignpolicy.com/2026/11/30/america-decline-geopolitics-power-nixon-bus
 https://foreignpolicy.com/2026/11/30/jfk-midterms-jon-ossoff-president-elections/
 https://foreignpolicy.com/2026/11/30/jfk-midterms-jon-ossoff/
 https://foreignpolicy.com/2026/11/30/russia-ukraine-war-putin-deaths-casualties-budget-defense-spending/
+https://foreignpolicy.com/2026/11/30/small-powers-china-cold-war-aid/
+https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/
 https://foreignpolicy.com/2026/11/30/spain-election-right-wing-vox-abascal-feijoo/
+https://foreignpolicy.com/2026/11/30/ukraine-war-operation-veles-tunnels-underground-pipelines/
 https://www.foreignaffairs.com/afghanistan/afghanistan-reckoning-carter-malkasian
 https://www.foreignaffairs.com/afghanistan/standing-afghan-women
 https://www.foreignaffairs.com/africa/africa-cant-afford-squander-its-demographic-opportunity
@@ -1470,6 +1473,7 @@ https://www.foreignaffairs.com/iran/iran-losing-iraq
 https://www.foreignaffairs.com/iran/iran-won-war-may-lose-peace
 https://www.foreignaffairs.com/iran/iranian-vision-new-middle-east
 https://www.foreignaffairs.com/iran/iranian-vision-new-middle-east-zarif
+https://www.foreignaffairs.com/iran/irans-dispensable-leaders
 https://www.foreignaffairs.com/iran/irans-new-grand-strategy
 https://www.foreignaffairs.com/iran/irans-new-oil-weapon
 https://www.foreignaffairs.com/iran/irans-theory-victory
@@ -1626,6 +1630,7 @@ https://www.foreignaffairs.com/united-states/global-ai-bust-ruchir-sharma
 https://www.foreignaffairs.com/united-states/great-rebalancing-coming
 https://www.foreignaffairs.com/united-states/greeted-liberators
 https://www.foreignaffairs.com/united-states/how-ai-could-hollow-out-us-military
+https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power
 https://www.foreignaffairs.com/united-states/how-al-qaeda-ended
 https://www.foreignaffairs.com/united-states/how-alliances-survive-campbell-doshi
 https://www.foreignaffairs.com/united-states/how-america-lost-command-commons
@@ -1677,6 +1682,7 @@ https://www.foreignaffairs.com/united-states/russias-plan-break-ukraine
 https://www.foreignaffairs.com/united-states/russias-plan-break-ukraine-dmytro-kuleba
 https://www.foreignaffairs.com/united-states/sept-11-how-al-qaeda-ended
 https://www.foreignaffairs.com/united-states/small-suffer-what-they-must
+https://www.foreignaffairs.com/united-states/spheres-influence-delusion
 https://www.foreignaffairs.com/united-states/strong-do-what-they-can-and-suffer-what-they-must
 https://www.foreignaffairs.com/united-states/survive-artificial-intelligence-shock-davidson-slaughter
 https://www.foreignaffairs.com/united-states/transatlantic-alliance-cant-survive-without-trust
