@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-11-30T22:19:09Z_
+_آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-01 14:47:28 (UTC)  
+  **مدت:** حدود 1.1 دقیقه  
+  **عنوان:** [Was hast du am Wochenende vor?](https://www.youtube.com/watch?v=_RyX_96xAx4)  
+  ![](https://i.ytimg.com/vi/_RyX_96xAx4/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-30 12:00:18 (UTC)  
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-11-30T22:19:09Z_
   **مدت:** حدود 3.0 دقیقه  
   **عنوان:** [Making a Doctor's Appointment | Super Easy German (53)](https://www.youtube.com/watch?v=Zc22StJ86Bc)  
   ![](https://i.ytimg.com/vi/Zc22StJ86Bc/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-11-05 19:10:25 (UTC)  
-  **مدت:** حدود 12.4 دقیقه  
-  **عنوان:** [Addressing Concerns about Refugees in Germany | Easy German 218](https://www.youtube.com/watch?v=PKox1onRXp4)  
-  ![](https://i.ytimg.com/vi/PKox1onRXp4/hqdefault.jpg)

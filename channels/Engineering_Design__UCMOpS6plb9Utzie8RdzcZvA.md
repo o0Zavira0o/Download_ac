@@ -1,14 +1,44 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-11-30T22:19:09Z_
+_آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
 
 
+- **تاریخ انتشار:** 2026-12-02 01:54:48 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [What Does 8.8 On A Bolt Mean? 🤯 99% Engineers Don't Know This!](https://www.youtube.com/watch?v=6eYwvjG0KeE)  
+  ![](https://i.ytimg.com/vi/6eYwvjG0KeE/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-01 12:54:22 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [5 Types Of Vernier Caliper Every Engineer MUST Know! 🤯 | Which One Do You Use?](https://www.youtube.com/watch?v=cgdudPbRkg8)  
+  ![](https://i.ytimg.com/vi/cgdudPbRkg8/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-01 06:31:01 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [How To Calculate Weight of MS Angle?](https://www.youtube.com/watch?v=t3xqvn5E1yk)  
+  ![](https://i.ytimg.com/vi/t3xqvn5E1yk/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-01 03:51:41 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Density of Material Chart — Save This Video!](https://www.youtube.com/watch?v=_86a-d7UzHg)  
+  ![](https://i.ytimg.com/vi/_86a-d7UzHg/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-01 01:12:24 (UTC)  
+  **مدت:** حدود 8.0 دقیقه  
+  **عنوان:** [How To Design Brass Nozzle In SolidWorks? Easy Method! #jlcmc](https://www.youtube.com/watch?v=S0y0EcQ5TsE)  
+  ![](https://i.ytimg.com/vi/S0y0EcQ5TsE/hqdefault.jpg)
+
+
 - **تاریخ انتشار:** 2026-11-30 08:55:13 (UTC)  
   **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Bolt Size = Wrench Size? Most People Get It WRONG! 🤯🔧](https://www.youtube.com/watch?v=Oj2k48idTgA)  
+  **عنوان:** [Bolt Size Is NOT Wrench Size! Most People Get It WRONG! 🤯🔧](https://www.youtube.com/watch?v=Oj2k48idTgA)  
   ![](https://i.ytimg.com/vi/Oj2k48idTgA/hqdefault.jpg)
 
 
@@ -874,33 +904,3 @@ _آخرین به‌روزرسانی: 2026-11-30T22:19:09Z_
   **مدت:** حدود 0.5 دقیقه  
   **عنوان:** [STOP Lofting Every Curve! Use This 1-Click Trick Instead 🤯](https://www.youtube.com/watch?v=Uhi9YNOLfUM)  
   ![](https://i.ytimg.com/vi/Uhi9YNOLfUM/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-02 11:41:15 (UTC)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [STOP Wasting Time! Master the SolidWorks Shell Tool in 15 Seconds ⏱️](https://www.youtube.com/watch?v=pFgdxdvVsNk)  
-  ![](https://i.ytimg.com/vi/pFgdxdvVsNk/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-01 07:28:56 (UTC)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Stop Struggling with Complex Shapes! 🚀 Master the SOLIDWORKS LOFT Tool in 20 Second](https://www.youtube.com/watch?v=IcoszCh-QbI)  
-  ![](https://i.ytimg.com/vi/IcoszCh-QbI/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-03-31 03:38:28 (UTC)  
-  **مدت:** حدود 18.2 دقیقه  
-  **عنوان:** [Monkey Riding a Bike Mechanism Assembly in Solidworks | Solidworks assembly Animation](https://www.youtube.com/watch?v=OwOB2xvLWjg)  
-  ![](https://i.ytimg.com/vi/OwOB2xvLWjg/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-03-23 12:01:15 (UTC)  
-  **مدت:** حدود 11.3 دقیقه  
-  **عنوان:** [Don't Build Molds Until You Watch This SolidWorks Tutorial](https://www.youtube.com/watch?v=50LVntqBdV8)  
-  ![](https://i.ytimg.com/vi/50LVntqBdV8/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-03-20 07:04:47 (UTC)  
-  **مدت:** حدود 20.4 دقیقه  
-  **عنوان:** [Bicycle Design Assembly & Animation in Solidworks](https://www.youtube.com/watch?v=Y3G8VuuhuoE)  
-  ![](https://i.ytimg.com/vi/Y3G8VuuhuoE/hqdefault.jpg)

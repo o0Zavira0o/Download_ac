@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Malviya CAD Solution
 
-_آخرین به‌روزرسانی: 2026-11-30T22:19:09Z_
+_آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
 
 
 **لینک استاندارد کانال:** [Malviya CAD Solution](https://www.youtube.com/channel/UCDS54PfYTOOgOSexAYc9qbw)  
+
+
+- **تاریخ انتشار:** 2026-12-01 06:25:10 (UTC)  
+  **مدت:** حدود 1.7 دقیقه  
+  **عنوان:** [Loft surface with multiple body #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=fU-QjoFsqbw)  
+  ![](https://i.ytimg.com/vi/fU-QjoFsqbw/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-30 03:12:12 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-11-30T22:19:09Z_
   **مدت:** حدود 1.0 دقیقه  
   **عنوان:** [How to apply extrude upto surface in solidworks 😀 #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=gt7Xpai_Kk4)  
   ![](https://i.ytimg.com/vi/gt7Xpai_Kk4/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-12-28 02:33:39 (UTC)  
-  **مدت:** حدود 3.0 دقیقه  
-  **عنوان:** [Hinge Assembly mate in solidworks 😀 #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=zzj1vHQDD1s)  
-  ![](https://i.ytimg.com/vi/zzj1vHQDD1s/hqdefault.jpg)

@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال SolidWorks With Aryan Fallahi
 
-_آخرین به‌روزرسانی: 2026-11-30T22:19:09Z_
+_آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
 
 
 **لینک استاندارد کانال:** [SolidWorks With Aryan Fallahi](https://www.youtube.com/channel/UCRmLnVaHsSAH0HkXfeoxG6w)  
+
+
+- **تاریخ انتشار:** 2026-12-01 22:00:39 (UTC)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [3 Engineers. 1 Winner. #MasterModeler](https://www.youtube.com/watch?v=HS5rH9muyVc)  
+  ![](https://i.ytimg.com/vi/HS5rH9muyVc/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-10-23 14:45:01 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-11-30T22:19:09Z_
   **مدت:** حدود 0.7 دقیقه  
   **عنوان:** [Deform tool in SOLIDWORKS  #solidworks #solidworks2023](https://www.youtube.com/watch?v=yHaNXxHyKhc)  
   ![](https://i.ytimg.com/vi/yHaNXxHyKhc/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2023-11-12 16:35:28 (UTC)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Honeycomb in SOLIDWORKS | Fill Pattern #solidworks](https://www.youtube.com/watch?v=0fjHieJLeEE)  
-  ![](https://i.ytimg.com/vi/0fjHieJLeEE/hqdefault.jpg)

@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-11-30T22:19:09Z_
+_آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-02 03:30:22 (UTC)  
+  **مدت:** حدود 37.5 دقیقه  
+  **عنوان:** [SolidWorks Exercise for beginners-Left Box Lid Modeling](https://www.youtube.com/watch?v=fM7rlCChUBk)  
+  ![](https://i.ytimg.com/vi/fM7rlCChUBk/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-01 03:30:17 (UTC)  
+  **مدت:** حدود 22.5 دقیقه  
+  **عنوان:** [SolidWorks Modeling-impeller (Centrifugal Pump)](https://www.youtube.com/watch?v=xvas84478LY)  
+  ![](https://i.ytimg.com/vi/xvas84478LY/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-28 03:30:05 (UTC)  
@@ -8992,15 +9004,3 @@ _آخرین به‌روزرسانی: 2026-11-30T22:19:09Z_
   **مدت:** حدود 16.4 دقیقه  
   **عنوان:** [Solidworks Simulation tutorial | Static Simulation Study](https://www.youtube.com/watch?v=f1Xw_mLBY5s)  
   ![](https://i.ytimg.com/vi/f1Xw_mLBY5s/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-07-16 14:52:54 (UTC)  
-  **مدت:** حدود 9.1 دقیقه  
-  **عنوان:** [Solidworks Simulation tutorial | Steel Structure Simulation in Solidworks](https://www.youtube.com/watch?v=4pbIAQQ9tGc)  
-  ![](https://i.ytimg.com/vi/4pbIAQQ9tGc/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-07-15 15:12:35 (UTC)  
-  **مدت:** حدود 60.3 دقیقه  
-  **عنوان:** [Solidworks Weldments tutorial | design of Steel ladder in Solidworks](https://www.youtube.com/watch?v=JNMmftpNpSM)  
-  ![](https://i.ytimg.com/vi/JNMmftpNpSM/hqdefault.jpg)
