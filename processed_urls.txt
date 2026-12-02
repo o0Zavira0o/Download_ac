@@ -1358,10 +1358,19 @@ https://foreignpolicy.com/2026/11/30/small-powers-china-cold-war-aid/
 https://foreignpolicy.com/2026/11/30/spain-election-results-pedro-sanchez-vox-feijoo-abascal-far-right/
 https://foreignpolicy.com/2026/11/30/spain-election-right-wing-vox-abascal-feijoo/
 https://foreignpolicy.com/2026/11/30/ukraine-war-operation-veles-tunnels-underground-pipelines/
+https://foreignpolicy.com/2026/12/01/china-xi-jinping-purge-chen-jining-ccp-politburo-paranoia/
+https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/
+https://foreignpolicy.com/2026/12/01/melania-trump-russia-ukraine-war-diplomacy-cease-fire/
+https://foreignpolicy.com/2026/12/01/north-korea-kim-state-visit-china-xi-russia-military-trade-us-trump/
+https://foreignpolicy.com/2026/12/01/pakistan-glacier-flood-disaster-risk-climate-change-himalayas/
+https://foreignpolicy.com/2026/12/01/rubio-trump-putin-nvidia-resign/
+https://foreignpolicy.com/2026/12/01/ukraine-women-birth-winter-war/
+https://foreignpolicy.com/2026/12/02/duterte-icc-trial-philippines-war-on-drugs/
 https://www.foreignaffairs.com/afghanistan/afghanistan-reckoning-carter-malkasian
 https://www.foreignaffairs.com/afghanistan/standing-afghan-women
 https://www.foreignaffairs.com/africa/africa-cant-afford-squander-its-demographic-opportunity
 https://www.foreignaffairs.com/africa/can-renewables-industrialize-africa
+https://www.foreignaffairs.com/africa/how-latin-america-cartels-are-infiltrating-africa
 https://www.foreignaffairs.com/africa/two-africas
 https://www.foreignaffairs.com/americas/trump-remaking-latin-america
 https://www.foreignaffairs.com/arctic-antarctic/dangerous-game-arctic
@@ -1555,6 +1564,7 @@ https://www.foreignaffairs.com/the-back-page/strategy-terrorism
 https://www.foreignaffairs.com/turkey/fantasy-turkish-middle-east
 https://www.foreignaffairs.com/turkey/iran-wars-threat-turkey
 https://www.foreignaffairs.com/turkey/turkeys-quiet-realignment
+https://www.foreignaffairs.com/ukraine/europes-path-peace-russia-shapiro
 https://www.foreignaffairs.com/ukraine/future-ukraines-drone-democracy
 https://www.foreignaffairs.com/ukraine/hot-broker-peace-ukraine
 https://www.foreignaffairs.com/ukraine/how-broker-peace-ukraine
@@ -1571,6 +1581,7 @@ https://www.foreignaffairs.com/united-arab-emirates/can-uae-go-it-alone
 https://www.foreignaffairs.com/united-kingdom/new-prime-minister-same-problem
 https://www.foreignaffairs.com/united-nations/shrink
 https://www.foreignaffairs.com/united-states/abandoned-order-world-mark-leonard
+https://www.foreignaffairs.com/united-states/after-american-primacy
 https://www.foreignaffairs.com/united-states/ai-and-new-age-bioweapons-sherwood-randall
 https://www.foreignaffairs.com/united-states/ai-autocrat
 https://www.foreignaffairs.com/united-states/ai-choice-imas-el-erian-manyika
