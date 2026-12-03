@@ -1,6 +1,6 @@
 # آرشیو ویدیوهای کانال Andreu Medinger
 
-_آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
+_آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
 
 
 **لینک استاندارد کانال:** [Andreu Medinger](https://www.youtube.com/channel/UC7biUF9zCSHU_yXWbpCTE6Q)  
@@ -97,7 +97,7 @@ _آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
 
 
 - **تاریخ انتشار:** 2026-10-12 22:30:21 (UTC)  
-  **مدت:** حدود 28.5 دقیقه  
+  **مدت:** حدود 28.6 دقیقه  
   **عنوان:** [AULA 37 | CURSO: SOLIDWORKS NA PRÁTICA | PROJETO: Linha de Produção #solidworks](https://www.youtube.com/watch?v=YKBK-7QvThw)  
   ![](https://i.ytimg.com/vi/YKBK-7QvThw/hqdefault.jpg)
 

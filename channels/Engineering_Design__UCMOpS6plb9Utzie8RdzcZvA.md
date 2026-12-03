@@ -1,9 +1,39 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
+_آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-03 06:33:30 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [48 Types Of Screws Every Engineer Must Know! 🔩 | Save This Before Your Exam, Interview & Site Visit!](https://www.youtube.com/watch?v=dqXG3wUysMM)  
+  ![](https://i.ytimg.com/vi/dqXG3wUysMM/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-03 03:11:15 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [4 Mechanical Formulas Every Engineer MUST Know! 🤯 | Stress, Torsion, Power, Heat](https://www.youtube.com/watch?v=Qvkxd6iz7xw)  
+  ![](https://i.ytimg.com/vi/Qvkxd6iz7xw/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-03 01:08:15 (UTC)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Brass Nozzle 3D Modelling #jlcmc #shorts](https://www.youtube.com/watch?v=cuyONr_lqoU)  
+  ![](https://i.ytimg.com/vi/cuyONr_lqoU/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-02 12:11:25 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [10 Types Of Circlips Every Mechanical Engineer MUST Know! 🤯](https://www.youtube.com/watch?v=MX4sj6NbJtk)  
+  ![](https://i.ytimg.com/vi/MX4sj6NbJtk/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-02 07:17:06 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Welding Types Explained With Real Equipment!](https://www.youtube.com/watch?v=Kk2DySQJ8IE)  
+  ![](https://i.ytimg.com/vi/Kk2DySQJ8IE/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-02 01:54:48 (UTC)  
@@ -874,33 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
   **مدت:** حدود 0.5 دقیقه  
   **عنوان:** [How to Add Weldments End Cap in SolidWorks #solidworks #cadcam #shorts](https://www.youtube.com/watch?v=DyOPwxRwHXo)  
   ![](https://i.ytimg.com/vi/DyOPwxRwHXo/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-07 11:38:32 (UTC)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [How to Use Sheetmetal Cross-Break Command in SolidWorks #solidworks #shorts](https://www.youtube.com/watch?v=w21IydV_Enc)  
-  ![](https://i.ytimg.com/vi/w21IydV_Enc/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-06 14:09:48 (UTC)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [How to Add Relationship Concentric in SolidWorks #solidworks](https://www.youtube.com/watch?v=3JcCM8mKIaA)  
-  ![](https://i.ytimg.com/vi/3JcCM8mKIaA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-05 08:18:23 (UTC)  
-  **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [Stop Sketching Vents Manually! 🛑 The SolidWorks Secret for Pro Enclosures](https://www.youtube.com/watch?v=_N2PXu-N-QA)  
-  ![](https://i.ytimg.com/vi/_N2PXu-N-QA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-04 03:07:24 (UTC)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Master the FLEX Tool: Twist Complex Parts in Seconds | SolidWorks Tips](https://www.youtube.com/watch?v=HM7y4ggISQ0)  
-  ![](https://i.ytimg.com/vi/HM7y4ggISQ0/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-03 11:53:00 (UTC)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [STOP Lofting Every Curve! Use This 1-Click Trick Instead 🤯](https://www.youtube.com/watch?v=Uhi9YNOLfUM)  
-  ![](https://i.ytimg.com/vi/Uhi9YNOLfUM/hqdefault.jpg)

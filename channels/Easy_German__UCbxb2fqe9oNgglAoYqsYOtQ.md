@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
+_آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-02 18:00:32 (UTC)  
+  **مدت:** حدود 17.0 دقیقه  
+  **عنوان:** [Learn German With Us in Stuttgart](https://www.youtube.com/watch?v=0wMd6GlTlbE)  
+  ![](https://i.ytimg.com/vi/0wMd6GlTlbE/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-01 14:47:28 (UTC)  
@@ -334,12 +340,6 @@ _آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
   **مدت:** حدود 12.7 دقیقه  
   **عنوان:** [Learn to Talk About Food in German (for absolute beginners)](https://www.youtube.com/watch?v=dIw__YleGcQ)  
   ![](https://i.ytimg.com/vi/dIw__YleGcQ/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-10-06 16:11:58 (UTC)  
-  **مدت:** حدود 1.2 دقیقه  
-  **عنوان:** [Wie viel Prozent deines Einkommens zahlst du für die Miete? #shorts #easygerman #deutschlernen](https://www.youtube.com/watch?v=vI6u8YKq8Rk)  
-  ![](https://i.ytimg.com/vi/vI6u8YKq8Rk/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-10-05 08:46:26 (UTC)  

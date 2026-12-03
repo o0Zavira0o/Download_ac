@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
+_آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-03 03:30:14 (UTC)  
+  **مدت:** حدود 9.3 دقیقه  
+  **عنوان:** [SolidWorks Sheet Metal Rounded Corner development](https://www.youtube.com/watch?v=SDuTu8dFv98)  
+  ![](https://i.ytimg.com/vi/SDuTu8dFv98/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-02 03:30:22 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
   **مدت:** حدود 67.9 دقیقه  
   **عنوان:** [Solidworks tutorial | Design of Wheel Barrow in Solidworks](https://www.youtube.com/watch?v=aNvUW65nnNM)  
   ![](https://i.ytimg.com/vi/aNvUW65nnNM/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-07-17 06:38:11 (UTC)  
-  **مدت:** حدود 16.4 دقیقه  
-  **عنوان:** [Solidworks Simulation tutorial | Static Simulation Study](https://www.youtube.com/watch?v=f1Xw_mLBY5s)  
-  ![](https://i.ytimg.com/vi/f1Xw_mLBY5s/hqdefault.jpg)

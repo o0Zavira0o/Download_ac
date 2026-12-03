@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال SolidWorks With Aryan Fallahi
 
-_آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
+_آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
 
 
 **لینک استاندارد کانال:** [SolidWorks With Aryan Fallahi](https://www.youtube.com/channel/UCRmLnVaHsSAH0HkXfeoxG6w)  
+
+
+- **تاریخ انتشار:** 2026-12-02 15:00:17 (UTC)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [Who takes the trophy home? #MasterModeler](https://www.youtube.com/watch?v=Cnt0Q_vzYGY)  
+  ![](https://i.ytimg.com/vi/Cnt0Q_vzYGY/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-02 12:05:51 (UTC)  
+  **مدت:** حدود 0.0 دقیقه  
+  **عنوان:** [The First Live SOLIDWORKS Competition | Master Modeler EP01](https://www.youtube.com/watch?v=WfschDL6rXE)  
+  ![](https://i.ytimg.com/vi/WfschDL6rXE/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-01 22:00:39 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
   **مدت:** حدود 0.6 دقیقه  
   **عنوان:** [Indent in SOLIDWORKS | Subtracting components from each other #solidworks](https://www.youtube.com/watch?v=ikn_Y-wiHIM)  
   ![](https://i.ytimg.com/vi/ikn_Y-wiHIM/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2023-11-13 22:50:46 (UTC)  
-  **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [Warped (non-uniform) Deform | SOLIDWORKS  #solidworks #solidworks2023](https://www.youtube.com/watch?v=gVtAifArf3U)  
-  ![](https://i.ytimg.com/vi/gVtAifArf3U/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2023-11-13 17:59:10 (UTC)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [Deform tool in SOLIDWORKS  #solidworks #solidworks2023](https://www.youtube.com/watch?v=yHaNXxHyKhc)  
-  ![](https://i.ytimg.com/vi/yHaNXxHyKhc/hqdefault.jpg)

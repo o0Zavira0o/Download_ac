@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال 模艦隊 雷系教師阿儒
 
-_آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
+_آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
 
 
 **لینک استاندارد کانال:** [模艦隊 雷系教師阿儒](https://www.youtube.com/channel/UCDxi4oWOK_VUFmHBLnHPnXA)  
+
+
+- **تاریخ انتشار:** 2026-12-02 11:00:31 (UTC)  
+  **مدت:** حدود 14.4 دقیقه  
+  **عنوان:** [【SolidWorks】基礎零件：拆件練習｜維持特徵顏色的方法](https://www.youtube.com/watch?v=Y99QGV9DtxM)  
+  ![](https://i.ytimg.com/vi/Y99QGV9DtxM/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-27 11:00:06 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-02T06:45:23Z_
   **مدت:** حدود 0.3 دقیقه  
   **عنوان:** [短片看建模：Onshape考題練習](https://www.youtube.com/watch?v=0YBC7E_rSF4)  
   ![](https://i.ytimg.com/vi/0YBC7E_rSF4/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-08-08 11:00:50 (UTC)  
-  **مدت:** حدود 10.9 دقیقه  
-  **عنوان:** [【onshape】產品練習：湯匙(量匙)｜大量拔模｜父親節快樂](https://www.youtube.com/watch?v=Oo5oulAsNBg)  
-  ![](https://i.ytimg.com/vi/Oo5oulAsNBg/hqdefault.jpg)
