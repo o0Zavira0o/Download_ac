@@ -1365,7 +1365,16 @@ https://foreignpolicy.com/2026/12/01/north-korea-kim-state-visit-china-xi-russia
 https://foreignpolicy.com/2026/12/01/pakistan-glacier-flood-disaster-risk-climate-change-himalayas/
 https://foreignpolicy.com/2026/12/01/rubio-trump-putin-nvidia-resign/
 https://foreignpolicy.com/2026/12/01/ukraine-women-birth-winter-war/
+https://foreignpolicy.com/2026/12/02/arab-shiites-crackdowns-iran-war-iraq/
+https://foreignpolicy.com/2026/12/02/chrystia-freeland-canada-trump-tariffs-united-states-allies-strategy/
 https://foreignpolicy.com/2026/12/02/duterte-icc-trial-philippines-war-on-drugs/
+https://foreignpolicy.com/2026/12/02/india-congress-israel-europe-center-left/
+https://foreignpolicy.com/2026/12/02/international-law-icj-myanmar-icc-philippines-genocide-human-rights/
+https://foreignpolicy.com/2026/12/02/latin-america-right-wing-iran-war-economics-diesel-trump/
+https://foreignpolicy.com/2026/12/02/nato-russia-hybrid-warfare-attacks-drones-bomb-threats-ukraine/
+https://foreignpolicy.com/2026/12/02/pakistan-troop-deployment-saudi-arabia-mecca-pact-iran-turkey/
+https://foreignpolicy.com/2026/12/02/senegal-political-deadlock-imf-negotiations-debt-faye-sonko/
+https://foreignpolicy.com/2026/12/03/ai-safety-cooperation-china-us-labs/
 https://www.foreignaffairs.com/afghanistan/afghanistan-reckoning-carter-malkasian
 https://www.foreignaffairs.com/afghanistan/standing-afghan-women
 https://www.foreignaffairs.com/africa/africa-cant-afford-squander-its-demographic-opportunity
@@ -1651,6 +1660,7 @@ https://www.foreignaffairs.com/united-states/how-iran-changed-war
 https://www.foreignaffairs.com/united-states/how-putin-escalates
 https://www.foreignaffairs.com/united-states/how-reindustrialize-america
 https://www.foreignaffairs.com/united-states/how-reindustrialize-america-jake-sullivan
+https://www.foreignaffairs.com/united-states/how-slow-ai-race
 https://www.foreignaffairs.com/united-states/how-win-defense-innovation-contest
 https://www.foreignaffairs.com/united-states/iran-and-forever-war-trap
 https://www.foreignaffairs.com/united-states/iran-and-new-rules-global-power

@@ -1,6 +1,46 @@
-# Last Run: 2026-12-02 10:21 UTC
+# Last Run: 2026-12-03 14:42 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] AI Safety Can’t Wait for Washington and Beijing to Get Along
+Published: 2026-12-03T10:00:59+00:00
+Link: https://foreignpolicy.com/2026/12/03/ai-safety-cooperation-china-us-labs/
+---
+[Foreign_Affairs] How to Slow the AI Race
+Published: 2026-12-03T09:00:00+00:00
+Link: https://www.foreignaffairs.com/united-states/how-slow-ai-race
+---
+[Foreign_Policy] Pakistan’s Careful Middle East Deployment
+Published: 2026-12-02T22:46:49+00:00
+Link: https://foreignpolicy.com/2026/12/02/pakistan-troop-deployment-saudi-arabia-mecca-pact-iran-turkey/
+---
+[Foreign_Policy] Russia’s Hybrid Warfare Divides NATO
+Published: 2026-12-02T22:12:54+00:00
+Link: https://foreignpolicy.com/2026/12/02/nato-russia-hybrid-warfare-attacks-drones-bomb-threats-ukraine/
+---
+[Foreign_Policy] Senegal’s Political Standoff
+Published: 2026-12-02T21:10:10+00:00
+Link: https://foreignpolicy.com/2026/12/02/senegal-political-deadlock-imf-negotiations-debt-faye-sonko/
+---
+[Foreign_Policy] Israel’s Abandonment by the World’s Center-Left Is Nearly Complete
+Published: 2026-12-02T20:00:41+00:00
+Link: https://foreignpolicy.com/2026/12/02/india-congress-israel-europe-center-left/
+---
+[Foreign_Policy] The Rest of the World Is Reclaiming International Law
+Published: 2026-12-02T18:18:47+00:00
+Link: https://foreignpolicy.com/2026/12/02/international-law-icj-myanmar-icc-philippines-genocide-human-rights/
+---
+[Foreign_Policy] The Iran War Is Weakening Trump’s Top Allies
+Published: 2026-12-02T18:18:16+00:00
+Link: https://foreignpolicy.com/2026/12/02/latin-america-right-wing-iran-war-economics-diesel-trump/
+---
+[Foreign_Policy] Inside Canada’s ‘Doughnut’ Strategy
+Published: 2026-12-02T16:29:44+00:00
+Link: https://foreignpolicy.com/2026/12/02/chrystia-freeland-canada-trump-tariffs-united-states-allies-strategy/
+---
+[Foreign_Policy] Arab Shiites Aren’t Iran’s to Control
+Published: 2026-12-02T14:58:32+00:00
+Link: https://foreignpolicy.com/2026/12/02/arab-shiites-crackdowns-iran-war-iraq/
+---
 [Foreign_Affairs] Europe’s Path to Peace With Russia
 Published: 2026-12-02T09:00:00+00:00
 Link: https://www.foreignaffairs.com/ukraine/europes-path-peace-russia-shapiro
@@ -80,20 +120,4 @@ Link: https://foreignpolicy.com/2026/11/30/spain-election-right-wing-vox-abascal
 [Foreign_Policy] The Kremlin Counts Its Dead—and Budgets for More
 Published: 2026-11-30T15:13:26+00:00
 Link: https://foreignpolicy.com/2026/11/30/russia-ukraine-war-putin-deaths-casualties-budget-defense-spending/
----
-[Foreign_Affairs] Putin’s New Hostage Bank
-Published: 2026-11-30T09:00:00+00:00
-Link: https://www.foreignaffairs.com/russia/putins-new-hostage-bank
----
-[Foreign_Affairs] Why Saudi Arabia Can’t Defend Itself
-Published: 2026-11-30T09:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/why-saudi-arabia-cant-defend-itself
----
-[Foreign_Policy] Is Jon Ossoff Following in JFK’s Footsteps?
-Published: 2026-11-30T05:01:03+00:00
-Link: https://foreignpolicy.com/2026/11/30/jfk-midterms-jon-ossoff-president-elections/
----
-[Foreign_Policy] Is Jon Ossoff Following in JFK’s Footsteps?
-Published: 2026-11-30T05:01:03+00:00
-Link: https://foreignpolicy.com/2026/11/30/jfk-midterms-jon-ossoff/
 ---
