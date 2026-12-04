@@ -1,6 +1,22 @@
-# Last Run: 2026-12-04 08:55 UTC
+# Last Run: 2026-12-04 18:52 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] Why Socialism Failed in Spain
+Published: 2026-12-04T16:16:12+00:00
+Link: https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election/
+---
+[Foreign_Policy] Ecuadorian Voters Rebuke Noboa in Local Elections
+Published: 2026-12-04T13:00:58+00:00
+Link: https://foreignpolicy.com/2026/12/04/ecuador-elections-noboa-trump-us-security-boat-strikes/
+---
+[Foreign_Affairs] It’s Time to Recognize Palestine
+Published: 2026-12-04T09:00:00+00:00
+Link: https://www.foreignaffairs.com/palestinian-territories/its-time-recognize-palestine
+---
+[Foreign_Affairs] Southeast Asia Is Stuck in the G-2
+Published: 2026-12-04T09:00:00+00:00
+Link: https://www.foreignaffairs.com/southeast-asia/southeast-asia-stuck-g-2
+---
 [Foreign_Policy] Huang’s Senate Smackdown
 Published: 2026-12-03T23:47:52+00:00
 Link: https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/
@@ -100,28 +116,4 @@ Link: https://foreignpolicy.com/2026/12/01/north-korea-kim-state-visit-china-xi-
 [Foreign_Policy] Pakistan Must Prepare for Melting Glaciers
 Published: 2026-12-01T19:38:17+00:00
 Link: https://foreignpolicy.com/2026/12/01/pakistan-glacier-flood-disaster-risk-climate-change-himalayas/
----
-[Foreign_Policy] Giving Birth in Ukraine Has Become a Disaster
-Published: 2026-12-01T15:11:36+00:00
-Link: https://foreignpolicy.com/2026/12/01/ukraine-women-birth-winter-war/
----
-[Foreign_Policy] Melania Trump Was Played by Russia
-Published: 2026-12-01T14:19:09+00:00
-Link: https://foreignpolicy.com/2026/12/01/melania-trump-russia-ukraine-war-diplomacy-cease-fire/
----
-[Foreign_Policy] It’s Time for Rubio to Resign
-Published: 2026-12-01T14:11:38+00:00
-Link: https://foreignpolicy.com/2026/12/01/rubio-trump-putin-nvidia-resign/
----
-[Foreign_Affairs] Iran’s Dispensable Leaders
-Published: 2026-12-01T09:00:00+00:00
-Link: https://www.foreignaffairs.com/iran/irans-dispensable-leaders
----
-[Foreign_Affairs] The Spheres-of-Influence Delusion
-Published: 2026-12-01T09:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/spheres-influence-delusion
----
-[Foreign_Affairs] How AI Innovation Becomes Geopolitical Power
-Published: 2026-12-01T09:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/how-ai-innovation-becomes-geopolitical-power
 ---

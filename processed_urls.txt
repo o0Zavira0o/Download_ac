@@ -1381,6 +1381,8 @@ https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-
 https://foreignpolicy.com/2026/12/03/michael-caine-united-kingdom-film-empire/
 https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/
 https://foreignpolicy.com/2026/12/03/xi-chen-jining-shanghai-purge/
+https://foreignpolicy.com/2026/12/04/ecuador-elections-noboa-trump-us-security-boat-strikes/
+https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election/
 https://www.foreignaffairs.com/afghanistan/afghanistan-reckoning-carter-malkasian
 https://www.foreignaffairs.com/afghanistan/standing-afghan-women
 https://www.foreignaffairs.com/africa/africa-cant-afford-squander-its-demographic-opportunity
@@ -1542,6 +1544,7 @@ https://www.foreignaffairs.com/pakistan/pakistan-won-war-iran
 https://www.foreignaffairs.com/palestinian-territories/build-palestinian-state
 https://www.foreignaffairs.com/palestinian-territories/end-gaza
 https://www.foreignaffairs.com/palestinian-territories/end-hamas
+https://www.foreignaffairs.com/palestinian-territories/its-time-recognize-palestine
 https://www.foreignaffairs.com/palestinian-territories/palestinians-want-two-state-solution-gaza-israel-amaney-jamal
 https://www.foreignaffairs.com/persian-gulf/silicon-valleys-bad-bet-gulf
 https://www.foreignaffairs.com/russia/after-putin
@@ -1563,6 +1566,7 @@ https://www.foreignaffairs.com/senegal/senegal-brink
 https://www.foreignaffairs.com/somalia/who-winning-africas-drone-wars
 https://www.foreignaffairs.com/south-korea/model-middle-power
 https://www.foreignaffairs.com/southeast-asia/can-private-sector-save-vietnam
+https://www.foreignaffairs.com/southeast-asia/southeast-asia-stuck-g-2
 https://www.foreignaffairs.com/spain/pedro-sanchez-world-last-chance-peace-avert-world-war
 https://www.foreignaffairs.com/syria/road-through-damascus
 https://www.foreignaffairs.com/syria/syrias-imperiled-transition
