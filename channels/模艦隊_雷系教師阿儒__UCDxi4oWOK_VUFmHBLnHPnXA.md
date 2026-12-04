@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال 模艦隊 雷系教師阿儒
 
-_آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
+_آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
 
 
 **لینک استاندارد کانال:** [模艦隊 雷系教師阿儒](https://www.youtube.com/channel/UCDxi4oWOK_VUFmHBLnHPnXA)  
+
+
+- **تاریخ انتشار:** 2026-12-04 11:00:30 (UTC)  
+  **مدت:** حدود 13.2 دقیقه  
+  **عنوان:** [【onshape】產品練習：咖啡杯｜裡面的咖啡也能畫出來](https://www.youtube.com/watch?v=3MUT2p91ScE)  
+  ![](https://i.ytimg.com/vi/3MUT2p91ScE/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-02 11:00:31 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
   **مدت:** حدود 38.6 دقیقه  
   **عنوان:** [【SolidWorks】產品練習：椅子｜基準面+掃出｜長片](https://www.youtube.com/watch?v=0CkoZFx3lqA)  
   ![](https://i.ytimg.com/vi/0CkoZFx3lqA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-08-09 11:00:02 (UTC)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [短片看建模：Onshape考題練習](https://www.youtube.com/watch?v=0YBC7E_rSF4)  
-  ![](https://i.ytimg.com/vi/0YBC7E_rSF4/hqdefault.jpg)

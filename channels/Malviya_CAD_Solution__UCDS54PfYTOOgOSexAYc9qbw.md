@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Malviya CAD Solution
 
-_آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
+_آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
 
 
 **لینک استاندارد کانال:** [Malviya CAD Solution](https://www.youtube.com/channel/UCDS54PfYTOOgOSexAYc9qbw)  
+
+
+- **تاریخ انتشار:** 2026-12-04 16:53:22 (UTC)  
+  **مدت:** حدود 8.3 دقیقه  
+  **عنوان:** [What is K Factor ? Full details with explanation Solidworks Sheetmetal](https://www.youtube.com/watch?v=26Oi8FOJrpo)  
+  ![](https://i.ytimg.com/vi/26Oi8FOJrpo/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-04 05:24:01 (UTC)  
+  **مدت:** حدود 1.0 دقیقه  
+  **عنوان:** [Did you know what the name of this design component #shorts #ytshorts #solidworks](https://www.youtube.com/watch?v=UGX7vFGInsM)  
+  ![](https://i.ytimg.com/vi/UGX7vFGInsM/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-01 06:25:10 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
   **مدت:** حدود 0.9 دقیقه  
   **عنوان:** [Sheetmetal Hem tool in solidworks 😀 #shorts #ytshorts #solidworks #sheetmetal #malviyacadsolution](https://www.youtube.com/watch?v=adC0aoaMavE)  
   ![](https://i.ytimg.com/vi/adC0aoaMavE/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-12-31 13:40:48 (UTC)  
-  **مدت:** حدود 13.0 دقیقه  
-  **عنوان:** [Solidworks Hinge Tutorial | Parts and assembly  with mechanical mate](https://www.youtube.com/watch?v=9XKd3jmubMI)  
-  ![](https://i.ytimg.com/vi/9XKd3jmubMI/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-12-30 17:58:35 (UTC)  
-  **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [How to apply extrude upto surface in solidworks 😀 #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=gt7Xpai_Kk4)  
-  ![](https://i.ytimg.com/vi/gt7Xpai_Kk4/hqdefault.jpg)

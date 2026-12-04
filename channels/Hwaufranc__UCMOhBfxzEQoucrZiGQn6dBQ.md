@@ -1,11 +1,23 @@
 # آرشیو ویدیوهای کانال Hwaufranc
 
-_آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
+_آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
 
 
 **لینک استاندارد کانال:** [Hwaufranc](https://www.youtube.com/channel/UCMOhBfxzEQoucrZiGQn6dBQ)  
 
 **آدرسی که به بات دادی:** https://www.youtube.com/@hwaufranc  
+
+
+- **تاریخ انتشار:** 2026-12-04 13:00:26 (UTC)  
+  **مدت:** حدود 136.5 دقیقه  
+  **عنوان:** [ASMR 힐링타임즈⚜️ 스트레스 해소 다이어리 꾸미기 다꾸 Relaxing Journaling Scrapbooking コラージュ](https://www.youtube.com/watch?v=J1MT4mjyRxk)  
+  ![](https://i.ytimg.com/vi/J1MT4mjyRxk/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-03 14:15:07 (UTC)  
+  **مدت:** حدود 13.7 دقیقه  
+  **عنوان:** [ASMR 진주 한가득🪸 다이어리 꾸미기 | 아트 다꾸 Journaling Art Scrapbooking コラージュ](https://www.youtube.com/watch?v=yms1_VGQV-8)  
+  ![](https://i.ytimg.com/vi/yms1_VGQV-8/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-01 14:15:27 (UTC)  
@@ -5394,15 +5406,3 @@ _آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
   **مدت:** حدود 60.4 دقیقه  
   **عنوان:** [ASMR Journaling | Immersive Journal Compilation 1h 빈티지 다꾸 scrapbooking | hwaufranc](https://www.youtube.com/watch?v=t7WEB6oINmE)  
   ![](https://i.ytimg.com/vi/t7WEB6oINmE/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-08-27 13:50:00 (UTC)  
-  **مدت:** حدود 10.7 دقیقه  
-  **عنوان:** [ASMR Decorating a Vintage Journal Art 빈티지 다꾸 Variety of journaling Sounds | hwaufranc](https://www.youtube.com/watch?v=Y68yYBs1jsg)  
-  ![](https://i.ytimg.com/vi/Y68yYBs1jsg/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-08-26 13:45:02 (UTC)  
-  **مدت:** حدود 3.1 دقیقه  
-  **عنوان:** [Satisfying Unboxing Journal Supplies 빈티지 다꾸템 언박싱 | @lblyxir | hwaufranc 다꾸 asmr](https://www.youtube.com/watch?v=B6GxFsAFV0U)  
-  ![](https://i.ytimg.com/vi/B6GxFsAFV0U/hqdefault.jpg)

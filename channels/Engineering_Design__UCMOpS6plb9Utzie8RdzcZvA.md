@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
+_آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-04 10:18:13 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Micrometer Reading In 10 Sec! 📏 10.66mm Easy Trick!](https://www.youtube.com/watch?v=Fr3SGYQ6BC8)  
+  ![](https://i.ytimg.com/vi/Fr3SGYQ6BC8/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-04 02:59:45 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [18 Types Of Measuring Instruments Every Engineer Must Know! 📏 | Save This Before Exam & Interview!](https://www.youtube.com/watch?v=YjKMEqjq5U8)  
+  ![](https://i.ytimg.com/vi/YjKMEqjq5U8/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-03 06:33:30 (UTC)  
@@ -260,7 +272,7 @@ _آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
 
 - **تاریخ انتشار:** 2026-11-04 10:27:45 (UTC)  
   **مدت:** حدود 6.2 دقیقه  
-  **عنوان:** [Don't Buy Expensive CAD Until You Watch This!](https://www.youtube.com/watch?v=q7zSB7fJnUg)  
+  **عنوان:** [✅Don't Buy Expensive CAD Until You Watch This!](https://www.youtube.com/watch?v=q7zSB7fJnUg)  
   ![](https://i.ytimg.com/vi/q7zSB7fJnUg/hqdefault.jpg)
 
 
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
   **مدت:** حدود 0.2 دقیقه  
   **عنوان:** [How to Add Weldbead in SolidWorks | SolidWorks Tips #cad #shorts #tips](https://www.youtube.com/watch?v=5FdJfzLEC-Y)  
   ![](https://i.ytimg.com/vi/5FdJfzLEC-Y/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-09 11:30:31 (UTC)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Stop Sketching Circles! 🛑 Master the SolidWorks Hole Wizard in 60 Seconds](https://www.youtube.com/watch?v=Nv1DYjmTZi0)  
-  ![](https://i.ytimg.com/vi/Nv1DYjmTZi0/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-08 06:35:00 (UTC)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [How to Add Weldments End Cap in SolidWorks #solidworks #cadcam #shorts](https://www.youtube.com/watch?v=DyOPwxRwHXo)  
-  ![](https://i.ytimg.com/vi/DyOPwxRwHXo/hqdefault.jpg)

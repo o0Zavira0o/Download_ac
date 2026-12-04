@@ -1,21 +1,21 @@
 # آرشیو ویدیوهای کانال SolidWorks With Aryan Fallahi
 
-_آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
+_آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
 
 
 **لینک استاندارد کانال:** [SolidWorks With Aryan Fallahi](https://www.youtube.com/channel/UCRmLnVaHsSAH0HkXfeoxG6w)  
+
+
+- **تاریخ انتشار:** 2026-12-03 15:01:07 (UTC)  
+  **مدت:** حدود 28.7 دقیقه  
+  **عنوان:** [The First Live SOLIDWORKS Competition | Master Modeler EP01](https://www.youtube.com/watch?v=WfschDL6rXE)  
+  ![](https://i.ytimg.com/vi/WfschDL6rXE/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-02 15:00:17 (UTC)  
   **مدت:** حدود 0.7 دقیقه  
   **عنوان:** [Who takes the trophy home? #MasterModeler](https://www.youtube.com/watch?v=Cnt0Q_vzYGY)  
   ![](https://i.ytimg.com/vi/Cnt0Q_vzYGY/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-12-02 12:05:51 (UTC)  
-  **مدت:** حدود 0.0 دقیقه  
-  **عنوان:** [The First Live SOLIDWORKS Competition | Master Modeler EP01](https://www.youtube.com/watch?v=WfschDL6rXE)  
-  ![](https://i.ytimg.com/vi/WfschDL6rXE/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-01 22:00:39 (UTC)  

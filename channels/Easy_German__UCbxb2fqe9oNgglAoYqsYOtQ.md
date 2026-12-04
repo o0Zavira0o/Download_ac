@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
+_آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-03 14:35:23 (UTC)  
+  **مدت:** حدود 1.2 دقیقه  
+  **عنوان:** [Stuttgart für Anfänger](https://www.youtube.com/watch?v=JgYYsdKx5Sg)  
+  ![](https://i.ytimg.com/vi/JgYYsdKx5Sg/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-02 18:00:32 (UTC)  
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-03T11:13:54Z_
   **مدت:** حدود 8.7 دقیقه  
   **عنوان:** [Umständlich | Easy German 219](https://www.youtube.com/watch?v=CgLlfSpCJJE)  
   ![](https://i.ytimg.com/vi/CgLlfSpCJJE/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-11-08 18:13:12 (UTC)  
-  **مدت:** حدود 3.0 دقیقه  
-  **عنوان:** [Making a Doctor's Appointment | Super Easy German (53)](https://www.youtube.com/watch?v=Zc22StJ86Bc)  
-  ![](https://i.ytimg.com/vi/Zc22StJ86Bc/hqdefault.jpg)
