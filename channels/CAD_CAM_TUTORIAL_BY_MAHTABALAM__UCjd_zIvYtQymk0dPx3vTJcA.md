@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
+_آخرین به‌روزرسانی: 2026-12-05T17:52:41Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-05 03:30:34 (UTC)  
+  **مدت:** حدود 35.6 دقیقه  
+  **عنوان:** [SolidWorks Drawing Exercise-Make Drawing from Part (Valve Body)](https://www.youtube.com/watch?v=FjK_6_aD8cc)  
+  ![](https://i.ytimg.com/vi/FjK_6_aD8cc/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-04 03:30:16 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
   **مدت:** حدود 27.1 دقیقه  
   **عنوان:** [Solidworks sheet metal tutorial | Design of Electrical enclosure in Solidworks](https://www.youtube.com/watch?v=3bUUv2wB3N4)  
   ![](https://i.ytimg.com/vi/3bUUv2wB3N4/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-07-19 04:00:00 (UTC)  
-  **مدت:** حدود 39.5 دقیقه  
-  **عنوان:** [Solidworks tutorial | Design of Scissor in Solidworks](https://www.youtube.com/watch?v=G30ZSWwTzew)  
-  ![](https://i.ytimg.com/vi/G30ZSWwTzew/hqdefault.jpg)

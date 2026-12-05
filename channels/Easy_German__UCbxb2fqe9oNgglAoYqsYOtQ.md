@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
+_آخرین به‌روزرسانی: 2026-12-05T17:52:41Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-05 16:24:00 (UTC)  
+  **مدت:** حدود 1.1 دقیقه  
+  **عنوان:** [Neues Schloss Stuttgart 🏰](https://www.youtube.com/watch?v=pEp5H9k4Xvk)  
+  ![](https://i.ytimg.com/vi/pEp5H9k4Xvk/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-04 22:26:27 (UTC)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [Smalltalk über den Beruf 🗣️](https://www.youtube.com/watch?v=ff2rj1T93e4)  
+  ![](https://i.ytimg.com/vi/ff2rj1T93e4/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-03 14:35:23 (UTC)  
@@ -14,7 +26,7 @@ _آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
 
 - **تاریخ انتشار:** 2026-12-02 18:00:32 (UTC)  
   **مدت:** حدود 17.0 دقیقه  
-  **عنوان:** [Learn German With Us in Stuttgart](https://www.youtube.com/watch?v=0wMd6GlTlbE)  
+  **عنوان:** [Stuttgart in Slow German: Explore the City With Us!](https://www.youtube.com/watch?v=0wMd6GlTlbE)  
   ![](https://i.ytimg.com/vi/0wMd6GlTlbE/hqdefault.jpg)
 
 
@@ -56,7 +68,7 @@ _آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
 
 - **تاریخ انتشار:** 2026-11-25 18:00:10 (UTC)  
   **مدت:** حدود 11.0 دقیقه  
-  **عنوان:** [How to Make Small Talk in German](https://www.youtube.com/watch?v=Pb7N0IAGHvk)  
+  **عنوان:** [How to Make Small Talk in German (for Beginners)](https://www.youtube.com/watch?v=Pb7N0IAGHvk)  
   ![](https://i.ytimg.com/vi/Pb7N0IAGHvk/hqdefault.jpg)
 
 
@@ -9592,15 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
   **مدت:** حدود 7.7 دقیقه  
   **عنوان:** [Manuel says Hello from India | Easy German 220](https://www.youtube.com/watch?v=IA9QgJS-8Bw)  
   ![](https://i.ytimg.com/vi/IA9QgJS-8Bw/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-11-15 18:13:45 (UTC)  
-  **مدت:** حدود 5.1 دقیقه  
-  **عنوان:** [Countries with Articles | Super Easy German (54)](https://www.youtube.com/watch?v=1dYLwBm3cYM)  
-  ![](https://i.ytimg.com/vi/1dYLwBm3cYM/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-11-12 19:04:22 (UTC)  
-  **مدت:** حدود 8.7 دقیقه  
-  **عنوان:** [Umständlich | Easy German 219](https://www.youtube.com/watch?v=CgLlfSpCJJE)  
-  ![](https://i.ytimg.com/vi/CgLlfSpCJJE/hqdefault.jpg)

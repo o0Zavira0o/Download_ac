@@ -1,6 +1,6 @@
 # آرشیو ویدیوهای کانال SolidWorks With Aryan Fallahi
 
-_آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
+_آخرین به‌روزرسانی: 2026-12-05T17:52:41Z_
 
 
 **لینک استاندارد کانال:** [SolidWorks With Aryan Fallahi](https://www.youtube.com/channel/UCRmLnVaHsSAH0HkXfeoxG6w)  
@@ -8,7 +8,7 @@ _آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
 
 - **تاریخ انتشار:** 2026-12-03 15:01:07 (UTC)  
   **مدت:** حدود 28.7 دقیقه  
-  **عنوان:** [The First Live SOLIDWORKS Competition | Master Modeler EP01](https://www.youtube.com/watch?v=WfschDL6rXE)  
+  **عنوان:** [3 Engineers Get 4 Hours: Whose 3D Print Breaks First?](https://www.youtube.com/watch?v=WfschDL6rXE)  
   ![](https://i.ytimg.com/vi/WfschDL6rXE/hqdefault.jpg)
 
 

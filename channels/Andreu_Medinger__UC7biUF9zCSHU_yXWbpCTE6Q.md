@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Andreu Medinger
 
-_آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
+_آخرین به‌روزرسانی: 2026-12-05T17:52:41Z_
 
 
 **لینک استاندارد کانال:** [Andreu Medinger](https://www.youtube.com/channel/UC7biUF9zCSHU_yXWbpCTE6Q)  
+
+
+- **تاریخ انتشار:** 2026-12-04 21:22:27 (UTC)  
+  **مدت:** حدود 2.3 دقیقه  
+  **عنوان:** [Você sabe o que significa a designação A2-70 que vem gravada na cabeça dos parafusos? #solidworks](https://www.youtube.com/watch?v=rUXqvelqqrI)  
+  ![](https://i.ytimg.com/vi/rUXqvelqqrI/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-27 01:47:56 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
   **مدت:** حدود 31.7 دقیقه  
   **عنوان:** [AULA 56 | CURSO: SOLIDWORKS NA PRÁTICA | PROJETO: Ensacadora de Silagem Dupla #solidworks](https://www.youtube.com/watch?v=A559D5Ajbhw)  
   ![](https://i.ytimg.com/vi/A559D5Ajbhw/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-07-04 22:30:03 (UTC)  
-  **مدت:** حدود 32.3 دقیقه  
-  **عنوان:** [AULA 55 | CURSO: SOLIDWORKS NA PRÁTICA | PROJETO: Ensacadora de Silagem Dupla #solidworks](https://www.youtube.com/watch?v=4pmY7bTIEzk)  
-  ![](https://i.ytimg.com/vi/4pmY7bTIEzk/hqdefault.jpg)

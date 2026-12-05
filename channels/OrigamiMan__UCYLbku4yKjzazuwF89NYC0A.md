@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Origami☆Man
 
-_آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
+_آخرین به‌روزرسانی: 2026-12-05T17:52:41Z_
 
 
 **لینک استاندارد کانال:** [Origami☆Man](https://www.youtube.com/channel/UCYLbku4yKjzazuwF89NYC0A)  
+
+
+- **تاریخ انتشار:** 2026-12-05 10:00:33 (UTC)  
+  **مدت:** حدود 47.2 دقیقه  
+  **عنوان:** [5５,KIWI BIRD | Kraft Paper Origami | キーウィの折り紙【無言の折り紙】](https://www.youtube.com/watch?v=ue5TH06r-HY)  
+  ![](https://i.ytimg.com/vi/ue5TH06r-HY/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-28 10:00:21 (UTC)  

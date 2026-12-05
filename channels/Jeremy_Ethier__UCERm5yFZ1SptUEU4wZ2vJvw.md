@@ -1,6 +1,6 @@
 # آرشیو ویدیوهای کانال Jeremy Ethier
 
-_آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
+_آخرین به‌روزرسانی: 2026-12-05T17:52:41Z_
 
 
 **لینک استاندارد کانال:** [Jeremy Ethier](https://www.youtube.com/channel/UCERm5yFZ1SptUEU4wZ2vJvw)  
@@ -10,7 +10,7 @@ _آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
 
 - **تاریخ انتشار:** 2026-11-28 14:00:11 (UTC)  
   **مدت:** حدود 20.8 دقیقه  
-  **عنوان:** [Should You Bulk Or Cut First? (TWINS EXPERIMENT)](https://www.youtube.com/watch?v=XblH73bzh3g)  
+  **عنوان:** [I Forced Identical Twins To Build Opposite Physiques](https://www.youtube.com/watch?v=XblH73bzh3g)  
   ![](https://i.ytimg.com/vi/XblH73bzh3g/hqdefault.jpg)
 
 

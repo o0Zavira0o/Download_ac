@@ -1,9 +1,33 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
+_آخرین به‌روزرسانی: 2026-12-05T17:52:41Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-05 17:30:00 (UTC)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [How To Give Angular Dimension Without Centre Line In SolidWorks?](https://www.youtube.com/watch?v=Hdy3Hp5_S7s)  
+  ![](https://i.ytimg.com/vi/Hdy3Hp5_S7s/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-05 11:45:35 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [What Is The Correct Size? 🤔 | Micrometer Reading Challenge | 99% Fail!](https://www.youtube.com/watch?v=pQ6A5opHT1Q)  
+  ![](https://i.ytimg.com/vi/pQ6A5opHT1Q/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-05 06:52:30 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [16 Types Of Studs Every Engineer Must Know! 🔩 | Stud Bolt Types Explained](https://www.youtube.com/watch?v=D5S2QlEQgec)  
+  ![](https://i.ytimg.com/vi/D5S2QlEQgec/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-05 02:33:24 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [12 Power Tools Every Engineer Must Know! 🔧 | Power Tools Name & Uses | Workshop](https://www.youtube.com/watch?v=VpsAAVcMR6w)  
+  ![](https://i.ytimg.com/vi/VpsAAVcMR6w/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-04 10:18:13 (UTC)  
@@ -176,7 +200,7 @@ _آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
 
 - **تاریخ انتشار:** 2026-11-23 09:23:57 (UTC)  
   **مدت:** حدود 11.4 دقیقه  
-  **عنوان:** [Gold Ring Design In SolidWorks | Jewellery Design Tutorial For Beginners!](https://www.youtube.com/watch?v=6j1j8moLH0w)  
+  **عنوان:** [✅Gold Ring Design In SolidWorks | Jewellery Design Tutorial For Beginners!](https://www.youtube.com/watch?v=6j1j8moLH0w)  
   ![](https://i.ytimg.com/vi/6j1j8moLH0w/hqdefault.jpg)
 
 
@@ -880,27 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-04T17:51:28Z_
   **مدت:** حدود 0.4 دقیقه  
   **عنوان:** [STOP Using Extruded Cut on Curved Surfaces! 🛑 (Use This Instead)](https://www.youtube.com/watch?v=viWgof00DwA)  
   ![](https://i.ytimg.com/vi/viWgof00DwA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-16 12:16:59 (UTC)  
-  **مدت:** حدود 39.0 دقیقه  
-  **عنوان:** [How to Create a Weightlifting Mechanism in SolidWorks](https://www.youtube.com/watch?v=mSufENzuqDk)  
-  ![](https://i.ytimg.com/vi/mSufENzuqDk/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-15 12:14:29 (UTC)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [How to Use Weldments Gusset in SolidWorks | SolidWorks Tips](https://www.youtube.com/watch?v=-wE3uUHCnwA)  
-  ![](https://i.ytimg.com/vi/-wE3uUHCnwA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-14 02:28:20 (UTC)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [Simple Fillet Vs Setback Corner Fillet in SolidWorks #cad #tips #solidworks](https://www.youtube.com/watch?v=wy0el4opnkw)  
-  ![](https://i.ytimg.com/vi/wy0el4opnkw/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-10 02:57:52 (UTC)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [How to Add Weldbead in SolidWorks | SolidWorks Tips #cad #shorts #tips](https://www.youtube.com/watch?v=5FdJfzLEC-Y)  
-  ![](https://i.ytimg.com/vi/5FdJfzLEC-Y/hqdefault.jpg)
