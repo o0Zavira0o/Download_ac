@@ -1,4 +1,4 @@
-# Last Run: 2026-12-05 02:21 UTC
+# Last Run: 2026-12-05 13:02 UTC
 # Articles published in last 72 hours
 
 [Foreign_Policy] Russia Cites Fake Phone Call to Nix European Role in Peace Talks
@@ -104,20 +104,4 @@ Link: https://foreignpolicy.com/2026/12/02/chrystia-freeland-canada-trump-tariff
 [Foreign_Policy] Arab Shiites Aren’t Iran’s to Control
 Published: 2026-12-02T14:58:32+00:00
 Link: https://foreignpolicy.com/2026/12/02/arab-shiites-crackdowns-iran-war-iraq/
----
-[Foreign_Affairs] Europe’s Path to Peace With Russia
-Published: 2026-12-02T09:00:00+00:00
-Link: https://www.foreignaffairs.com/ukraine/europes-path-peace-russia-shapiro
----
-[Foreign_Affairs] How the Cartels Are Infiltrating Africa
-Published: 2026-12-02T09:00:00+00:00
-Link: https://www.foreignaffairs.com/africa/how-latin-america-cartels-are-infiltrating-africa
----
-[Foreign_Affairs] After American Primacy
-Published: 2026-12-02T09:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/after-american-primacy
----
-[Foreign_Policy] Duterte in the Dock
-Published: 2026-12-02T06:00:16+00:00
-Link: https://foreignpolicy.com/2026/12/02/duterte-icc-trial-philippines-war-on-drugs/
 ---
