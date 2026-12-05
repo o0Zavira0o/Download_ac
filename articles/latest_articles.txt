@@ -1,6 +1,26 @@
-# Last Run: 2026-12-04 18:52 UTC
+# Last Run: 2026-12-05 02:21 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] Russia Cites Fake Phone Call to Nix European Role in Peace Talks
+Published: 2026-12-04T22:24:32+00:00
+Link: https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/
+---
+[Foreign_Policy] A ‘Black Mirror’-Inspired Book for the Age of Runaway AI
+Published: 2026-12-04T20:21:34+00:00
+Link: https://foreignpolicy.com/2026/12/04/international-fiction-releases-zachary-mason-fabrications-tamer-nafar-3gs/
+---
+[Foreign_Policy] The Paradox of India’s Turn Toward Europe
+Published: 2026-12-04T20:00:49+00:00
+Link: https://foreignpolicy.com/2026/12/04/raja-mohan-book-india-pivots-to-europe-modi-russia-ukraine-war-strategy-geopolitics-middle-powers/
+---
+[Foreign_Policy] The Trouble With ‘La Bola Negra’
+Published: 2026-12-04T19:30:16+00:00
+Link: https://foreignpolicy.com/2026/12/04/la-bola-negra-spain-film-movie-review-history/
+---
+[Foreign_Policy] The U.S.-China AI ‘Race’ Is Practically Meaningless
+Published: 2026-12-04T18:55:58+00:00
+Link: https://foreignpolicy.com/2026/12/04/us-china-ai-race-nvidia-jensen-huang-senate-hearing/
+---
 [Foreign_Policy] Why Socialism Failed in Spain
 Published: 2026-12-04T16:16:12+00:00
 Link: https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election/
@@ -100,20 +120,4 @@ Link: https://www.foreignaffairs.com/united-states/after-american-primacy
 [Foreign_Policy] Duterte in the Dock
 Published: 2026-12-02T06:00:16+00:00
 Link: https://foreignpolicy.com/2026/12/02/duterte-icc-trial-philippines-war-on-drugs/
----
-[Foreign_Policy] Xi Is Caught in a Cycle of Paranoia
-Published: 2026-12-01T22:48:44+00:00
-Link: https://foreignpolicy.com/2026/12/01/china-xi-jinping-purge-chen-jining-ccp-politburo-paranoia/
----
-[Foreign_Policy] Jensen Huang’s Washington Split Screen
-Published: 2026-12-01T22:30:25+00:00
-Link: https://foreignpolicy.com/2026/12/01/jensen-huang-testifies-congress-nvidia-gtc-dc-trump/
----
-[Foreign_Policy] China Rolls Out the Red Carpet for Kim Jong Un
-Published: 2026-12-01T22:14:16+00:00
-Link: https://foreignpolicy.com/2026/12/01/north-korea-kim-state-visit-china-xi-russia-military-trade-us-trump/
----
-[Foreign_Policy] Pakistan Must Prepare for Melting Glaciers
-Published: 2026-12-01T19:38:17+00:00
-Link: https://foreignpolicy.com/2026/12/01/pakistan-glacier-flood-disaster-risk-climate-change-himalayas/
 ---
