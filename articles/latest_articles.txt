@@ -1,4 +1,4 @@
-# Last Run: 2026-12-06 03:02 UTC
+# Last Run: 2026-12-06 12:59 UTC
 # Articles published in last 72 hours
 
 [Foreign_Policy] Russia Cites Fake Phone Call to Nix European Role in Peace Talks
@@ -60,16 +60,4 @@ Link: https://foreignpolicy.com/2026/12/03/erdogan-turkey-authoritarian-middle-p
 [Foreign_Policy] Trump’s AUKUS Pledge Is Unraveling
 Published: 2026-12-03T15:22:01+00:00
 Link: https://foreignpolicy.com/2026/12/03/aukus-australia-alliance-china-navy-nuclear-submarines-shipbuilding/
----
-[New_Yorker_Magazine] The Strange Intimacy of Grand Theft Auto VI
-Published: 2026-12-03T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/the-strange-intimacy-of-grand-theft-auto-vi
----
-[Foreign_Policy] AI Safety Can’t Wait for Washington and Beijing to Get Along
-Published: 2026-12-03T10:00:59+00:00
-Link: https://foreignpolicy.com/2026/12/03/ai-safety-cooperation-china-us-labs/
----
-[Foreign_Affairs] How to Slow the AI Race
-Published: 2026-12-03T09:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/how-slow-ai-race
 ---
