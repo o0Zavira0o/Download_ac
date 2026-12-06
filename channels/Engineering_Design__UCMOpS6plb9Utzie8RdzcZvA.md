@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-05T17:52:41Z_
+_آخرین به‌روزرسانی: 2026-12-06T17:46:11Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-06 11:51:26 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [What Is The Correct Reading? 🤔 | Micrometer Reading Challenge | 99% Fail!](https://www.youtube.com/watch?v=8pg97WbDzZQ)  
+  ![](https://i.ytimg.com/vi/8pg97WbDzZQ/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-06 09:40:29 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [9 Hand Levels Every Engineer Must Know! 📐](https://www.youtube.com/watch?v=VnNIXpaGiA4)  
+  ![](https://i.ytimg.com/vi/VnNIXpaGiA4/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-05 17:30:00 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-05T17:52:41Z_
   **مدت:** حدود 32.1 دقیقه  
   **عنوان:** [Auto Boat Mechanism Assembly & Animation in Solidworks](https://www.youtube.com/watch?v=tm6JTJPfe-0)  
   ![](https://i.ytimg.com/vi/tm6JTJPfe-0/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-20 02:56:20 (UTC)  
-  **مدت:** حدود 1.2 دقیقه  
-  **عنوان:** [How to create a complex spiral instantly #solidworks #cad #mechanical](https://www.youtube.com/watch?v=YS3JKCZjEMI)  
-  ![](https://i.ytimg.com/vi/YS3JKCZjEMI/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-17 12:36:19 (UTC)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [STOP Using Extruded Cut on Curved Surfaces! 🛑 (Use This Instead)](https://www.youtube.com/watch?v=viWgof00DwA)  
-  ![](https://i.ytimg.com/vi/viWgof00DwA/hqdefault.jpg)
