@@ -1,6 +1,10 @@
-# Last Run: 2026-12-06 12:59 UTC
+# Last Run: 2026-12-06 21:42 UTC
 # Articles published in last 72 hours
 
+[Foreign_Affairs] The Eisenkot Doctrine
+Published: 2026-12-06T20:30:00+00:00
+Link: https://www.foreignaffairs.com/israel/eisenkot-doctrine
+---
 [Foreign_Policy] Russia Cites Fake Phone Call to Nix European Role in Peace Talks
 Published: 2026-12-04T22:24:32+00:00
 Link: https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/
@@ -44,20 +48,4 @@ Link: https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-
 [Foreign_Policy] Russian Strike on Kyiv Damages German Embassy
 Published: 2026-12-03T22:08:05+00:00
 Link: https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/
----
-[Foreign_Policy] Michael Caine’s A to Z of British Class
-Published: 2026-12-03T20:18:30+00:00
-Link: https://foreignpolicy.com/2026/12/03/michael-caine-united-kingdom-film-empire/
----
-[Foreign_Policy] Why Xi Jinping Wants Senior Officials to Feel Insecure
-Published: 2026-12-03T19:06:11+00:00
-Link: https://foreignpolicy.com/2026/12/03/xi-chen-jining-shanghai-purge/
----
-[Foreign_Policy] Erdogan’s Self-Defeating Search for Authoritarian Sovereignty
-Published: 2026-12-03T18:55:23+00:00
-Link: https://foreignpolicy.com/2026/12/03/erdogan-turkey-authoritarian-middle-power-national-sovereignty-europe/
----
-[Foreign_Policy] Trump’s AUKUS Pledge Is Unraveling
-Published: 2026-12-03T15:22:01+00:00
-Link: https://foreignpolicy.com/2026/12/03/aukus-australia-alliance-china-navy-nuclear-submarines-shipbuilding/
 ---
