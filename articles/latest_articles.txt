@@ -1,4 +1,4 @@
-# Last Run: 2026-12-05 21:47 UTC
+# Last Run: 2026-12-06 03:02 UTC
 # Articles published in last 72 hours
 
 [Foreign_Policy] Russia Cites Fake Phone Call to Nix European Role in Peace Talks
@@ -72,12 +72,4 @@ Link: https://foreignpolicy.com/2026/12/03/ai-safety-cooperation-china-us-labs/
 [Foreign_Affairs] How to Slow the AI Race
 Published: 2026-12-03T09:00:00+00:00
 Link: https://www.foreignaffairs.com/united-states/how-slow-ai-race
----
-[Foreign_Policy] Pakistan’s Careful Middle East Deployment
-Published: 2026-12-02T22:46:49+00:00
-Link: https://foreignpolicy.com/2026/12/02/pakistan-troop-deployment-saudi-arabia-mecca-pact-iran-turkey/
----
-[Foreign_Policy] Russia’s Hybrid Warfare Divides NATO
-Published: 2026-12-02T22:12:54+00:00
-Link: https://foreignpolicy.com/2026/12/02/nato-russia-hybrid-warfare-attacks-drones-bomb-threats-ukraine/
 ---
