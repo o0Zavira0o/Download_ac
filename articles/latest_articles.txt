@@ -1,4 +1,4 @@
-# Last Run: 2026-12-06 21:42 UTC
+# Last Run: 2026-12-07 03:04 UTC
 # Articles published in last 72 hours
 
 [Foreign_Affairs] The Eisenkot Doctrine
@@ -40,12 +40,4 @@ Link: https://www.foreignaffairs.com/palestinian-territories/its-time-recognize-
 [Foreign_Affairs] Southeast Asia Is Stuck in the G-2
 Published: 2026-12-04T09:00:00+00:00
 Link: https://www.foreignaffairs.com/southeast-asia/southeast-asia-stuck-g-2
----
-[Foreign_Policy] Huang’s Senate Smackdown
-Published: 2026-12-03T23:47:52+00:00
-Link: https://foreignpolicy.com/2026/12/03/jensen-huang-testifies-senate-nvidia-china-chips-trump-vance/
----
-[Foreign_Policy] Russian Strike on Kyiv Damages German Embassy
-Published: 2026-12-03T22:08:05+00:00
-Link: https://foreignpolicy.com/2026/12/03/russia-germany-drone-strike-embassy-jensen-huang-testifies-senate-nvidia/
 ---
