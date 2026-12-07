@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Chanh Thien Tam CNC
 
-_آخرین به‌روزرسانی: 2026-12-06T17:46:11Z_
+_آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
 
 
 **لینک استاندارد کانال:** [Chanh Thien Tam CNC](https://www.youtube.com/channel/UCshX5HmfqJLs_8KSI-K0HXQ)  
+
+
+- **تاریخ انتشار:** 2026-12-07 09:48:41 (UTC)  
+  **مدت:** حدود 3.5 دقیقه  
+  **عنوان:** [Vẽ 3d Mastercam](https://www.youtube.com/watch?v=17HKFQCAKuk)  
+  ![](https://i.ytimg.com/vi/17HKFQCAKuk/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-01 14:37:10 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-06T17:46:11Z_
   **مدت:** حدود 62.6 دقیقه  
   **عنوان:** [Vận hành máy phay SSCNC](https://www.youtube.com/watch?v=hY2cgY8C490)  
   ![](https://i.ytimg.com/vi/hY2cgY8C490/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-12 01:00:22 (UTC)  
-  **مدت:** حدود 14.5 دقیقه  
-  **عنوان:** [Tách khuôn ghế nhựa Solidworks](https://www.youtube.com/watch?v=-8oKFxHGQE0)  
-  ![](https://i.ytimg.com/vi/-8oKFxHGQE0/hqdefault.jpg)

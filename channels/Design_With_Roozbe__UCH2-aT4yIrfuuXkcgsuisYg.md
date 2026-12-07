@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Design With Roozbe
 
-_آخرین به‌روزرسانی: 2026-12-06T17:46:11Z_
+_آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
 
 
 **لینک استاندارد کانال:** [Design With Roozbe](https://www.youtube.com/channel/UCH2-aT4yIrfuuXkcgsuisYg)  
+
+
+- **تاریخ انتشار:** 2026-12-07 14:00:06 (UTC)  
+  **مدت:** حدود 15.3 دقیقه  
+  **عنوان:** [CSWA Practice Problem 7.24 Solution | SolidWorks Exam Guide](https://www.youtube.com/watch?v=GcO8D6u1IhA)  
+  ![](https://i.ytimg.com/vi/GcO8D6u1IhA/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-16 14:00:29 (UTC)  

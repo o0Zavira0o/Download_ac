@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-06T17:46:11Z_
+_آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-07 03:30:22 (UTC)  
+  **مدت:** حدود 16.0 دقیقه  
+  **عنوان:** [Foot Lever Modeling in SolidWorks](https://www.youtube.com/watch?v=MjroglfiEyQ)  
+  ![](https://i.ytimg.com/vi/MjroglfiEyQ/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-06 03:30:09 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-06T17:46:11Z_
   **مدت:** حدود 19.2 دقیقه  
   **عنوان:** [Solidworks tutorial | Design of Power Supply Unit in Solidworks](https://www.youtube.com/watch?v=s5keIresFAU)  
   ![](https://i.ytimg.com/vi/s5keIresFAU/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-07-21 21:40:29 (UTC)  
-  **مدت:** حدود 54.3 دقیقه  
-  **عنوان:** [Solidworks tutorial | Design of Harry potter Golden Snitch in Solidworks](https://www.youtube.com/watch?v=zKsW_G_3DYk)  
-  ![](https://i.ytimg.com/vi/zKsW_G_3DYk/hqdefault.jpg)

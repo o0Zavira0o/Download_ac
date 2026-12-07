@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-06T17:46:11Z_
+_آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-07 11:07:56 (UTC)  
+  **مدت:** حدود 1.2 دقیقه  
+  **عنوان:** [Was sind die Nachteile von Stuttgart?](https://www.youtube.com/watch?v=-r30v0VFxIo)  
+  ![](https://i.ytimg.com/vi/-r30v0VFxIo/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-06 18:00:29 (UTC)  
+  **مدت:** حدود 14.5 دقیقه  
+  **عنوان:** [Life in the Alps, Austrian Dialect & Local Food](https://www.youtube.com/watch?v=9ckIoiTFgAY)  
+  ![](https://i.ytimg.com/vi/9ckIoiTFgAY/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-05 16:24:00 (UTC)  
@@ -9592,15 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-06T17:46:11Z_
   **مدت:** حدود 9.2 دقیقه  
   **عنوان:** [If Money was no Issue | Easy German 221](https://www.youtube.com/watch?v=slbjb1Dl1Fc)  
   ![](https://i.ytimg.com/vi/slbjb1Dl1Fc/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-11-23 15:12:57 (UTC)  
-  **مدت:** حدود 4.7 دقیقه  
-  **عنوان:** [All German Cases | Super Easy German (55)](https://www.youtube.com/watch?v=xbWOui-V-U4)  
-  ![](https://i.ytimg.com/vi/xbWOui-V-U4/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-11-19 17:58:08 (UTC)  
-  **مدت:** حدود 7.7 دقیقه  
-  **عنوان:** [Manuel says Hello from India | Easy German 220](https://www.youtube.com/watch?v=IA9QgJS-8Bw)  
-  ![](https://i.ytimg.com/vi/IA9QgJS-8Bw/hqdefault.jpg)

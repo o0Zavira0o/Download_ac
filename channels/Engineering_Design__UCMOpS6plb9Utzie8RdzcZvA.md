@@ -1,9 +1,27 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-06T17:46:11Z_
+_آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-07 11:23:05 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [How To Calculate Steel Plate Weight? 🤯](https://www.youtube.com/watch?v=DyfLjHbEh6M)  
+  ![](https://i.ytimg.com/vi/DyfLjHbEh6M/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-07 07:09:02 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [This Is The TOP VIEW! 🤯 | Which Part Is It? | 99% Fail This Test!](https://www.youtube.com/watch?v=VzZ2LcRtKj0)  
+  ![](https://i.ytimg.com/vi/VzZ2LcRtKj0/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-07 02:13:32 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [20 Pipes You MUST Know! 🔥 Plumber, Civil, ITI Exam](https://www.youtube.com/watch?v=3OZKj4JImI0)  
+  ![](https://i.ytimg.com/vi/3OZKj4JImI0/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-06 11:51:26 (UTC)  
@@ -62,7 +80,7 @@ _آخرین به‌روزرسانی: 2026-12-06T17:46:11Z_
 
 - **تاریخ انتشار:** 2026-12-03 03:11:15 (UTC)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [4 Mechanical Formulas Every Engineer MUST Know! 🤯 | Stress, Torsion, Power, Heat](https://www.youtube.com/watch?v=Qvkxd6iz7xw)  
+  **عنوان:** [Are You an Engineer? Prove It With These 4 Formulas! 🧠 #engineering #mechanical #challenge #shorts](https://www.youtube.com/watch?v=Qvkxd6iz7xw)  
   ![](https://i.ytimg.com/vi/Qvkxd6iz7xw/hqdefault.jpg)
 
 
@@ -886,21 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-06T17:46:11Z_
   **مدت:** حدود 0.5 دقیقه  
   **عنوان:** [SolidWorks Sheetmetal Basic Command #cad #cadsoftwaretutorial #solidworks](https://www.youtube.com/watch?v=MtLNVhJYTdo)  
   ![](https://i.ytimg.com/vi/MtLNVhJYTdo/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-24 12:33:00 (UTC)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [How to Use SheetMetal Miter Flange Command in SolidWorks❓ #cad #shorts](https://www.youtube.com/watch?v=mXAVTbAkQoI)  
-  ![](https://i.ytimg.com/vi/mXAVTbAkQoI/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-22 11:55:40 (UTC)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [✅How to Turn Any Sketch into Sheetmetal Part in SolidWorks #solidworks #solidworkseducation](https://www.youtube.com/watch?v=e7iGNju28vc)  
-  ![](https://i.ytimg.com/vi/e7iGNju28vc/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-21 11:56:02 (UTC)  
-  **مدت:** حدود 32.1 دقیقه  
-  **عنوان:** [Auto Boat Mechanism Assembly & Animation in Solidworks](https://www.youtube.com/watch?v=tm6JTJPfe-0)  
-  ![](https://i.ytimg.com/vi/tm6JTJPfe-0/hqdefault.jpg)
