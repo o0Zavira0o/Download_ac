@@ -1,9 +1,97 @@
-# Last Run: 2026-12-07 03:04 UTC
+# Last Run: 2026-12-07 14:49 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] Some Shiites in Lebanon Have Had Enough of Hezbollah
+Published: 2026-12-07T14:16:51+00:00
+Link: https://foreignpolicy.com/2026/12/07/lebanon-shiite-hezbollah-israel-iran-war/
+---
+[Foreign_Policy] How Liberal Is the Liberal International Order?
+Published: 2026-12-07T14:00:31+00:00
+Link: https://foreignpolicy.com/2026/12/07/liberal-international-order-jawaharlal-nehru-india-united-states-democratic-norms/
+---
+[New_Yorker_Magazine] The Painter Who Thought He Was God
+Published: 2026-12-07T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/the-painter-who-thought-he-was-god
+---
+[New_Yorker_Magazine] A Rising Generation of Musicians Reimagines the Baroque
+Published: 2026-12-07T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/a-rising-generation-of-musicians-reimagines-the-baroque
+---
+[New_Yorker_Magazine] How Short Can a Story Get?
+Published: 2026-12-07T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/american-flash-fiction-an-anthology-david-l-ulin-book-review
+---
+[New_Yorker_Magazine] No, Of Course I Love Your Dog
+Published: 2026-12-07T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/no-of-course-i-love-your-dog
+---
+[New_Yorker_Magazine] A Medicaid Fraud Scandal Ripples Through a Community
+Published: 2026-12-07T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/a-medicaid-fraud-scandal-ripples-through-a-community
+---
+[New_Yorker_Magazine] Big Game: The Barrow Whalers
+Published: 2026-12-07T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/big-game
+---
+[New_Yorker_Magazine] The Eternal Light of Akari
+Published: 2026-12-07T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/the-eternal-light-of-akari
+---
+[New_Yorker_Magazine] Janja Garnbret Gets Pumped
+Published: 2026-12-07T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/janja-garnbret-gets-pumped
+---
+[New_Yorker_Magazine] Briefly Noted Book Reviews
+Published: 2026-12-07T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/catch-the-devil-all-in-your-head-the-bridge-dams
+---
+[New_Yorker_Magazine] Saugerties’s Most Loyal—and Blubbery—Tourist
+Published: 2026-12-07T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/saugerties-most-loyal-and-blubbery-tourist
+---
+[New_Yorker_Magazine] The Eclectic Pleasures of Hong Kong Diner Food
+Published: 2026-12-07T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/the-eclectic-pleasures-of-hong-kong-diner-food
+---
+[Foreign_Affairs] The Paranoid Style in Chinese Politics
+Published: 2026-12-07T09:00:00+00:00
+Link: https://www.foreignaffairs.com/united-states/paranoid-style-chinese-politics
+---
+[Foreign_Affairs] The Myth of the New Nuclear Age
+Published: 2026-12-07T09:00:00+00:00
+Link: https://www.foreignaffairs.com/united-states/myth-new-nuclear-age
+---
+[Foreign_Policy] To Filibuster Reform or Not to Filibuster Reform
+Published: 2026-12-07T07:57:17+00:00
+Link: https://foreignpolicy.com/2026/12/07/filibuster-reform-congress-history/
+---
 [Foreign_Affairs] The Eisenkot Doctrine
 Published: 2026-12-06T20:30:00+00:00
 Link: https://www.foreignaffairs.com/israel/eisenkot-doctrine
+---
+[New_Yorker_Magazine] “Brood XIX,” by Ansel Elkins
+Published: 2026-12-06T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/brood-xix-ansel-elkins-poem
+---
+[New_Yorker_Magazine] Transplanting “Mrs. Dalloway” to Nigeria
+Published: 2026-12-06T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/transplanting-mrs-dalloway-to-nigeria
+---
+[New_Yorker_Magazine] “The Tourist,” by Hala Alyan
+Published: 2026-12-06T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/the-tourist-fiction-hala-alyan
+---
+[New_Yorker_Magazine] The Midterms Have Only Made Stephen Miller Meaner
+Published: 2026-12-06T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/the-midterms-have-only-made-stephen-miller-meaner
+---
+[New_Yorker_Magazine] “Divided by One,” by Forrest Gander
+Published: 2026-12-06T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/divided-by-one-forrest-gander-poem
+---
+[New_Yorker_Magazine] Claire Foy Reads the Fine Print
+Published: 2026-12-05T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/14/claire-foy-reads-the-fine-print
 ---
 [Foreign_Policy] Russia Cites Fake Phone Call to Nix European Role in Peace Talks
 Published: 2026-12-04T22:24:32+00:00
@@ -28,16 +116,4 @@ Link: https://foreignpolicy.com/2026/12/04/us-china-ai-race-nvidia-jensen-huang-
 [Foreign_Policy] Why Socialism Failed in Spain
 Published: 2026-12-04T16:16:12+00:00
 Link: https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election/
----
-[Foreign_Policy] Ecuadorian Voters Rebuke Noboa in Local Elections
-Published: 2026-12-04T13:00:58+00:00
-Link: https://foreignpolicy.com/2026/12/04/ecuador-elections-noboa-trump-us-security-boat-strikes/
----
-[Foreign_Affairs] It’s Time to Recognize Palestine
-Published: 2026-12-04T09:00:00+00:00
-Link: https://www.foreignaffairs.com/palestinian-territories/its-time-recognize-palestine
----
-[Foreign_Affairs] Southeast Asia Is Stuck in the G-2
-Published: 2026-12-04T09:00:00+00:00
-Link: https://www.foreignaffairs.com/southeast-asia/southeast-asia-stuck-g-2
 ---
