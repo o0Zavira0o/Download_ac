@@ -1,6 +1,38 @@
-# Last Run: 2026-12-07 14:49 UTC
+# Last Run: 2026-12-08 17:56 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] Beware a Frozen Water War
+Published: 2026-12-08T15:49:46+00:00
+Link: https://foreignpolicy.com/2026/12/08/hormuz-oil-gas-trump-iran-china-blockade-water-war/
+---
+[Foreign_Policy] Israel Is Settling on Qatar as Its New Enemy
+Published: 2026-12-08T10:45:42+00:00
+Link: https://foreignpolicy.com/2026/12/08/israel-qatar-enemy-gaza-hamas-eisenkot-netanyahu/
+---
+[Foreign_Policy] India’s Great Trade Pivot
+Published: 2026-12-08T10:03:47+00:00
+Link: https://foreignpolicy.com/2026/12/08/india-modi-trade-eu-us-canada-west-economy-geopolitics-alignment/
+---
+[Foreign_Affairs] The Right Way to Wield American Power
+Published: 2026-12-08T09:00:00+00:00
+Link: https://www.foreignaffairs.com/united-states/right-way-wield-american-power
+---
+[Foreign_Affairs] The Rise of the Alt-West
+Published: 2026-12-08T09:00:00+00:00
+Link: https://www.foreignaffairs.com/united-states/rise-alt-west
+---
+[Foreign_Policy] Israel’s Eisenkot Is Close to Forming a Coalition Government
+Published: 2026-12-07T21:42:47+00:00
+Link: https://foreignpolicy.com/2026/12/07/israel-eisenkot-coalition-government-yashar-netanyahu-arabs-ultra-orthodox/
+---
+[Foreign_Policy] Lana Nusseibeh Should Not Lead the U.N.
+Published: 2026-12-07T20:24:57+00:00
+Link: https://foreignpolicy.com/2026/12/07/nusseibeh-should-not-lead-un-secretary-general-race-uae-sudan/
+---
+[Foreign_Policy] The U.S. Is Stuck in the Middle East Indefinitely
+Published: 2026-12-07T15:41:02+00:00
+Link: https://foreignpolicy.com/2026/12/07/trump-gulf-iran-middle-east-strategy-stuck/
+---
 [Foreign_Policy] Some Shiites in Lebanon Have Had Enough of Hezbollah
 Published: 2026-12-07T14:16:51+00:00
 Link: https://foreignpolicy.com/2026/12/07/lebanon-shiite-hezbollah-israel-iran-war/
@@ -63,6 +95,10 @@ Link: https://www.foreignaffairs.com/united-states/myth-new-nuclear-age
 ---
 [Foreign_Policy] To Filibuster Reform or Not to Filibuster Reform
 Published: 2026-12-07T07:57:17+00:00
+Link: https://foreignpolicy.com/2026/12/07/filibuster-reform-us-senate-democrats-congress-history/
+---
+[Foreign_Policy] To Filibuster Reform or Not to Filibuster Reform
+Published: 2026-12-07T07:57:17+00:00
 Link: https://foreignpolicy.com/2026/12/07/filibuster-reform-congress-history/
 ---
 [Foreign_Affairs] The Eisenkot Doctrine
@@ -88,32 +124,4 @@ Link: https://www.newyorker.com/magazine/2026/12/14/the-midterms-have-only-made-
 [New_Yorker_Magazine] “Divided by One,” by Forrest Gander
 Published: 2026-12-06T11:00:00+00:00
 Link: https://www.newyorker.com/magazine/2026/12/14/divided-by-one-forrest-gander-poem
----
-[New_Yorker_Magazine] Claire Foy Reads the Fine Print
-Published: 2026-12-05T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/claire-foy-reads-the-fine-print
----
-[Foreign_Policy] Russia Cites Fake Phone Call to Nix European Role in Peace Talks
-Published: 2026-12-04T22:24:32+00:00
-Link: https://foreignpolicy.com/2026/12/04/burnham-macron-fake-phone-call-ukraine-russia-peace-talks/
----
-[Foreign_Policy] A ‘Black Mirror’-Inspired Book for the Age of Runaway AI
-Published: 2026-12-04T20:21:34+00:00
-Link: https://foreignpolicy.com/2026/12/04/international-fiction-releases-zachary-mason-fabrications-tamer-nafar-3gs/
----
-[Foreign_Policy] The Paradox of India’s Turn Toward Europe
-Published: 2026-12-04T20:00:49+00:00
-Link: https://foreignpolicy.com/2026/12/04/raja-mohan-book-india-pivots-to-europe-modi-russia-ukraine-war-strategy-geopolitics-middle-powers/
----
-[Foreign_Policy] The Trouble With ‘La Bola Negra’
-Published: 2026-12-04T19:30:16+00:00
-Link: https://foreignpolicy.com/2026/12/04/la-bola-negra-spain-film-movie-review-history/
----
-[Foreign_Policy] The U.S.-China AI ‘Race’ Is Practically Meaningless
-Published: 2026-12-04T18:55:58+00:00
-Link: https://foreignpolicy.com/2026/12/04/us-china-ai-race-nvidia-jensen-huang-senate-hearing/
----
-[Foreign_Policy] Why Socialism Failed in Spain
-Published: 2026-12-04T16:16:12+00:00
-Link: https://foreignpolicy.com/2026/12/04/pedro-sanchez-socialism-failed-spain-election/
 ---
