@@ -1,21 +1,21 @@
 # آرشیو ویدیوهای کانال nanoCADcom
 
-_آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
+_آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
 
 
 **لینک استاندارد کانال:** [nanoCADcom](https://www.youtube.com/channel/UCPnGEuRnpS1evWl39UKjXFQ)  
+
+
+- **تاریخ انتشار:** 2026-12-08 09:12:08 (UTC)  
+  **مدت:** حدود 4.7 دقیقه  
+  **عنوان:** [Work Smarter in nanoCAD - 5 Tips for Faster Drafting](https://www.youtube.com/watch?v=cLenIrhB0Mg)  
+  ![](https://i.ytimg.com/vi/cLenIrhB0Mg/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-12 13:30:04 (UTC)  
   **مدت:** حدود 0.5 دقیقه  
   **عنوان:** [¡Crea un resorte 3D en nanoCAD de forma rápida y sencilla! 🚀 #nanoCAD #3DModeling #CAD #diseño3d](https://www.youtube.com/watch?v=kz_YS9YuigA)  
   ![](https://i.ytimg.com/vi/kz_YS9YuigA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-11-10 14:00:03 (UTC)  
-  **مدت:** حدود 9.5 دقیقه  
-  **عنوان:** [Lección 2 — Dibujo básico en nanoCAD: Línea, Polilínea y Círculo](https://www.youtube.com/watch?v=R3AGjllxgCo)  
-  ![](https://i.ytimg.com/vi/R3AGjllxgCo/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-09 14:15:37 (UTC)  
@@ -28,12 +28,6 @@ _آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
   **مدت:** حدود 1.0 دقیقه  
   **عنوان:** [Model a 3D Nut in nanoCAD in 1 Minute! 🔧 #nanoCAD #3DModeling #CAD #Shorts #CADTutorial #3DDesign](https://www.youtube.com/watch?v=1NbbZvoDiyk)  
   ![](https://i.ytimg.com/vi/1NbbZvoDiyk/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-11-03 08:28:19 (UTC)  
-  **مدت:** حدود 15.0 دقیقه  
-  **عنوان:** [Lección 1 - Interfaz de nanoCAD y modos de dibujo para principiantes](https://www.youtube.com/watch?v=q_OoY6ZkVbE)  
-  ![](https://i.ytimg.com/vi/q_OoY6ZkVbE/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-10-13 00:30:05 (UTC)  
@@ -904,3 +898,9 @@ _آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
   **مدت:** حدود 5.6 دقیقه  
   **عنوان:** [Understanding Text Styles and Justification - Lesson 26](https://www.youtube.com/watch?v=148Oj0WixMM)  
   ![](https://i.ytimg.com/vi/148Oj0WixMM/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2020-06-02 09:58:56 (UTC)  
+  **مدت:** حدود 4.9 دقیقه  
+  **عنوان:** [Writing with MText - Lesson 25](https://www.youtube.com/watch?v=B5PdNO6Emdo)  
+  ![](https://i.ytimg.com/vi/B5PdNO6Emdo/hqdefault.jpg)

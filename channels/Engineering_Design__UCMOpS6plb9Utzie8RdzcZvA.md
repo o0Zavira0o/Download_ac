@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
+_آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-08 10:09:30 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [How To Make Perfect 90° Right Angle Without Tool? | 3-4-5 Rule For Construction!](https://www.youtube.com/watch?v=xDZkqXA24TA)  
+  ![](https://i.ytimg.com/vi/xDZkqXA24TA/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-08 02:16:14 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [What Is The CORRECT SIZE? 🤯 | Micrometer Reading Test | 99% Fail This!](https://www.youtube.com/watch?v=RNVd6MXBRaI)  
+  ![](https://i.ytimg.com/vi/RNVd6MXBRaI/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-07 11:23:05 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
   **مدت:** حدود 0.7 دقیقه  
   **عنوان:** [How to Use Sketch Bend Command in SolidWorks❓ #cad #cadsoftwaretutorial #solidworks](https://www.youtube.com/watch?v=9Kfl7Dw50Cc)  
   ![](https://i.ytimg.com/vi/9Kfl7Dw50Cc/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-27 03:21:42 (UTC)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [How to Use SolidWorks Sheetmetal Hem Command ❓#cad #cadsoftwaretutorial #solidworks](https://www.youtube.com/watch?v=rKaIiJ8rMSg)  
-  ![](https://i.ytimg.com/vi/rKaIiJ8rMSg/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-25 12:33:00 (UTC)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [SolidWorks Sheetmetal Basic Command #cad #cadsoftwaretutorial #solidworks](https://www.youtube.com/watch?v=MtLNVhJYTdo)  
-  ![](https://i.ytimg.com/vi/MtLNVhJYTdo/hqdefault.jpg)

@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
+_آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-08 15:22:52 (UTC)  
+  **مدت:** حدود 49.5 دقیقه  
+  **عنوان:** [Pump Housing Modeling in SolidWorks](https://www.youtube.com/watch?v=nwdJ3L6Kgjk)  
+  ![](https://i.ytimg.com/vi/nwdJ3L6Kgjk/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-07 03:30:22 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
   **مدت:** حدود 12.3 دقیقه  
   **عنوان:** [Solidworks tutorial | Golf Ball in Solidworks](https://www.youtube.com/watch?v=vvZnmPucpDo)  
   ![](https://i.ytimg.com/vi/vvZnmPucpDo/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-07-23 17:42:36 (UTC)  
-  **مدت:** حدود 19.2 دقیقه  
-  **عنوان:** [Solidworks tutorial | Design of Power Supply Unit in Solidworks](https://www.youtube.com/watch?v=s5keIresFAU)  
-  ![](https://i.ytimg.com/vi/s5keIresFAU/hqdefault.jpg)

@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Malviya CAD Solution
 
-_آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
+_آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
 
 
 **لینک استاندارد کانال:** [Malviya CAD Solution](https://www.youtube.com/channel/UCDS54PfYTOOgOSexAYc9qbw)  
+
+
+- **تاریخ انتشار:** 2026-12-08 05:33:30 (UTC)  
+  **مدت:** حدود 17.8 دقیقه  
+  **عنوان:** [Solidworks Basic to Advance tutorial | Lession 01 | How to draw a sketch first time | Sketch tools](https://www.youtube.com/watch?v=BSe30HuqbPQ)  
+  ![](https://i.ytimg.com/vi/BSe30HuqbPQ/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-04 16:53:22 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
   **مدت:** حدود 1.3 دقیقه  
   **عنوان:** [Solidworks surface feature | Boundary surface 😀 #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=a__Bs-BuoW8)  
   ![](https://i.ytimg.com/vi/a__Bs-BuoW8/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-01-02 03:28:56 (UTC)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [Sheetmetal Hem tool in solidworks 😀 #shorts #ytshorts #solidworks #sheetmetal #malviyacadsolution](https://www.youtube.com/watch?v=adC0aoaMavE)  
-  ![](https://i.ytimg.com/vi/adC0aoaMavE/hqdefault.jpg)

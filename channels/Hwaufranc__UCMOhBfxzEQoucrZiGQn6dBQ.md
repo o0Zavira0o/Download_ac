@@ -1,11 +1,17 @@
 # آرشیو ویدیوهای کانال Hwaufranc
 
-_آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
+_آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
 
 
 **لینک استاندارد کانال:** [Hwaufranc](https://www.youtube.com/channel/UCMOhBfxzEQoucrZiGQn6dBQ)  
 
 **آدرسی که به بات دادی:** https://www.youtube.com/@hwaufranc  
+
+
+- **تاریخ انتشار:** 2026-12-08 13:50:39 (UTC)  
+  **مدت:** حدود 19.2 دقیقه  
+  **عنوان:** [다꾸 ASMR 빈티지 콜라주 다이어리 꾸미기 | Journaling Collage Scrapbooking コラージュ](https://www.youtube.com/watch?v=w_ln8NEJqSw)  
+  ![](https://i.ytimg.com/vi/w_ln8NEJqSw/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-06 14:00:02 (UTC)  
@@ -5400,9 +5406,3 @@ _آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
   **مدت:** حدود 0.7 دقیقه  
   **عنوان:** [ASMR Journaling 1/2 빈티지다꾸 #journal #shorts #asmr #aesthetic #scrapbooking](https://www.youtube.com/watch?v=nWhDqCRQMXY)  
   ![](https://i.ytimg.com/vi/nWhDqCRQMXY/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-08-28 15:47:00 (UTC)  
-  **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [ASMR Phone Cover DIY #shorts #diy #craft #asmr #diycrafts #hwaufranc](https://www.youtube.com/watch?v=Eh-QW0gvpKs)  
-  ![](https://i.ytimg.com/vi/Eh-QW0gvpKs/hqdefault.jpg)

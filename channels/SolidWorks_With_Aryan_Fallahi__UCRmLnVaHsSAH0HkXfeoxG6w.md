@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال SolidWorks With Aryan Fallahi
 
-_آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
+_آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
 
 
 **لینک استاندارد کانال:** [SolidWorks With Aryan Fallahi](https://www.youtube.com/channel/UCRmLnVaHsSAH0HkXfeoxG6w)  
+
+
+- **تاریخ انتشار:** 2026-12-08 18:00:35 (UTC)  
+  **مدت:** حدود 1.4 دقیقه  
+  **عنوان:** [Master Modeler Episode 01 #mastermodeler #solidworks #3dmodeling](https://www.youtube.com/watch?v=MDLUK5uXW5c)  
+  ![](https://i.ytimg.com/vi/MDLUK5uXW5c/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-03 15:01:07 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
   **مدت:** حدود 0.4 دقیقه  
   **عنوان:** [How to assemble a chain in SOLIDWORKS #solidworks](https://www.youtube.com/watch?v=suexBLfbjG4)  
   ![](https://i.ytimg.com/vi/suexBLfbjG4/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2023-11-14 16:00:23 (UTC)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Indent in SOLIDWORKS | Subtracting components from each other #solidworks](https://www.youtube.com/watch?v=ikn_Y-wiHIM)  
-  ![](https://i.ytimg.com/vi/ikn_Y-wiHIM/hqdefault.jpg)

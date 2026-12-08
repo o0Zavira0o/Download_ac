@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
+_آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-08 14:45:58 (UTC)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [Smalltalk über Essen](https://www.youtube.com/watch?v=Hlc-edUW4Fc)  
+  ![](https://i.ytimg.com/vi/Hlc-edUW4Fc/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-07 11:07:56 (UTC)  
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-07T22:42:57Z_
   **مدت:** حدود 6.8 دقیقه  
   **عنوان:** [Flying to Vienna | Super Easy German (56)](https://www.youtube.com/watch?v=qRNQNY_vVaY)  
   ![](https://i.ytimg.com/vi/qRNQNY_vVaY/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-11-26 18:24:38 (UTC)  
-  **مدت:** حدود 9.2 دقیقه  
-  **عنوان:** [If Money was no Issue | Easy German 221](https://www.youtube.com/watch?v=slbjb1Dl1Fc)  
-  ![](https://i.ytimg.com/vi/slbjb1Dl1Fc/hqdefault.jpg)
