@@ -1,6 +1,14 @@
-# Last Run: 2026-12-08 17:56 UTC
+# Last Run: 2026-12-09 03:22 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] Jensen Huang’s Geopolitical Ignorance Is Implausible
+Published: 2026-12-08T22:36:34+00:00
+Link: https://foreignpolicy.com/2026/12/08/jensen-huang-nvidia-hearing-geopolitics-china-taiwan/
+---
+[Foreign_Policy] The AfD Takes Power
+Published: 2026-12-08T21:48:26+00:00
+Link: https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/
+---
 [Foreign_Policy] Beware a Frozen Water War
 Published: 2026-12-08T15:49:46+00:00
 Link: https://foreignpolicy.com/2026/12/08/hormuz-oil-gas-trump-iran-china-blockade-water-war/
