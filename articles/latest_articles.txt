@@ -1,6 +1,30 @@
-# Last Run: 2026-12-09 03:22 UTC
+# Last Run: 2026-12-09 17:44 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] The Dangerous Mirage of AI Dominance
+Published: 2026-12-09T14:06:00+00:00
+Link: https://foreignpolicy.com/2026/12/09/artificial-intelligence-ai-mirage-danger-united-states-china/
+---
+[Foreign_Policy] How to Repair America’s Seismic Rupture With South Africa
+Published: 2026-12-09T10:20:28+00:00
+Link: https://foreignpolicy.com/2026/12/09/south-africa-us-trump-ramaphosa-g20/
+---
+[Foreign_Policy] In Ukraine, the ‘King of Battle’ Fights for Its Crown
+Published: 2026-12-09T10:00:36+00:00
+Link: https://foreignpolicy.com/2026/12/09/ukraine-war-artillery-russia-drones-warfare/
+---
+[Foreign_Affairs] China’s Hidden Cyber Risk
+Published: 2026-12-09T09:00:00+00:00
+Link: https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk
+---
+[Foreign_Affairs] The New MAD
+Published: 2026-12-09T09:00:00+00:00
+Link: https://www.foreignaffairs.com/united-states/new-mutually-assured-destruction-horowitz-kahl
+---
+[Foreign_Policy] Anger Against Indonesia Erupts in Papua
+Published: 2026-12-09T06:00:00+00:00
+Link: https://foreignpolicy.com/2026/12/09/west-papua-indonesia-riots-students-independence/
+---
 [Foreign_Policy] Jensen Huang’s Geopolitical Ignorance Is Implausible
 Published: 2026-12-08T22:36:34+00:00
 Link: https://foreignpolicy.com/2026/12/08/jensen-huang-nvidia-hearing-geopolitics-china-taiwan/
@@ -112,24 +136,4 @@ Link: https://foreignpolicy.com/2026/12/07/filibuster-reform-congress-history/
 [Foreign_Affairs] The Eisenkot Doctrine
 Published: 2026-12-06T20:30:00+00:00
 Link: https://www.foreignaffairs.com/israel/eisenkot-doctrine
----
-[New_Yorker_Magazine] “Brood XIX,” by Ansel Elkins
-Published: 2026-12-06T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/brood-xix-ansel-elkins-poem
----
-[New_Yorker_Magazine] Transplanting “Mrs. Dalloway” to Nigeria
-Published: 2026-12-06T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/transplanting-mrs-dalloway-to-nigeria
----
-[New_Yorker_Magazine] “The Tourist,” by Hala Alyan
-Published: 2026-12-06T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/the-tourist-fiction-hala-alyan
----
-[New_Yorker_Magazine] The Midterms Have Only Made Stephen Miller Meaner
-Published: 2026-12-06T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/the-midterms-have-only-made-stephen-miller-meaner
----
-[New_Yorker_Magazine] “Divided by One,” by Forrest Gander
-Published: 2026-12-06T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/divided-by-one-forrest-gander-poem
 ---
