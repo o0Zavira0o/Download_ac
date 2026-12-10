@@ -1,6 +1,42 @@
-# Last Run: 2026-12-09 17:44 UTC
+# Last Run: 2026-12-10 07:26 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] Are These Nihilistic Young People ‘Terrorists’?
+Published: 2026-12-10T06:00:41+00:00
+Link: https://foreignpolicy.com/2026/12/10/true-crime-community-terrorist/
+---
+[Foreign_Policy] Modi’s Canada Detour Reflects Diplomatic U-Turn
+Published: 2026-12-09T22:32:53+00:00
+Link: https://foreignpolicy.com/2026/12/09/modi-canada-visit-carney-g20-diplomacy-trade/
+---
+[Foreign_Policy] The Case for Chip Controls
+Published: 2026-12-09T21:38:26+00:00
+Link: https://foreignpolicy.com/2026/12/09/jensen-huang-nvidia-us-china-ai-chip-control-ben-buchanan/
+---
+[Foreign_Policy] Iran Declares Nationwide Shutdown Over Fuel Shortages, Flu Outbreak
+Published: 2026-12-09T21:00:13+00:00
+Link: https://foreignpolicy.com/2026/12/09/iran-shutdown-fuel-shortages-flu-oil-blockade-operation-economic-outcast/
+---
+[Foreign_Policy] What About Myanmar’s Digital Genocide?
+Published: 2026-12-09T20:58:07+00:00
+Link: https://foreignpolicy.com/2026/12/09/myanmar-digital-genocide-facebook-rohingya/
+---
+[Foreign_Policy] The Death of German Exceptionalism
+Published: 2026-12-09T20:52:50+00:00
+Link: https://foreignpolicy.com/2026/12/09/afd-germany-saxony-anhalt-exceptionalism/
+---
+[Foreign_Policy] Can the U.S.-Africa Business Summit Mend Economic Ties?
+Published: 2026-12-09T20:45:15+00:00
+Link: https://foreignpolicy.com/2026/12/09/us-africa-business-summit-mauritius-trade-economic-ties/
+---
+[Foreign_Policy] Fed Hikes Rates—and Signals More to Come
+Published: 2026-12-09T20:38:59+00:00
+Link: https://foreignpolicy.com/2026/12/09/federal-reserve-raises-interest-rates-trump-kevin-warsh-inflation/
+---
+[Foreign_Policy] Georgia’s Pro-Russian Government Is Banning Opposition Parties
+Published: 2026-12-09T18:16:26+00:00
+Link: https://foreignpolicy.com/2026/12/09/georgia-opposition-ban-parties-protests/
+---
 [Foreign_Policy] The Dangerous Mirage of AI Dominance
 Published: 2026-12-09T14:06:00+00:00
 Link: https://foreignpolicy.com/2026/12/09/artificial-intelligence-ai-mirage-danger-united-states-china/
@@ -132,8 +168,4 @@ Link: https://foreignpolicy.com/2026/12/07/filibuster-reform-us-senate-democrats
 [Foreign_Policy] To Filibuster Reform or Not to Filibuster Reform
 Published: 2026-12-07T07:57:17+00:00
 Link: https://foreignpolicy.com/2026/12/07/filibuster-reform-congress-history/
----
-[Foreign_Affairs] The Eisenkot Doctrine
-Published: 2026-12-06T20:30:00+00:00
-Link: https://www.foreignaffairs.com/israel/eisenkot-doctrine
 ---
