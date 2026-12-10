@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
+_آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-09 18:00:30 (UTC)  
+  **مدت:** حدود 16.3 دقیقه  
+  **عنوان:** [Easy German Vlog: A Trip to Greifswald](https://www.youtube.com/watch?v=xwR7OV-obJ8)  
+  ![](https://i.ytimg.com/vi/xwR7OV-obJ8/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-08 14:45:58 (UTC)  
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
   **مدت:** حدود 11.8 دقیقه  
   **عنوان:** [10 Austrian Words that Germans don't understand | Easy German 222](https://www.youtube.com/watch?v=sOXjxZY4FUg)  
   ![](https://i.ytimg.com/vi/sOXjxZY4FUg/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-11-29 18:47:35 (UTC)  
-  **مدت:** حدود 6.8 دقیقه  
-  **عنوان:** [Flying to Vienna | Super Easy German (56)](https://www.youtube.com/watch?v=qRNQNY_vVaY)  
-  ![](https://i.ytimg.com/vi/qRNQNY_vVaY/hqdefault.jpg)

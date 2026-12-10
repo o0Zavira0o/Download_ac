@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Andreu Medinger
 
-_آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
+_آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
 
 
 **لینک استاندارد کانال:** [Andreu Medinger](https://www.youtube.com/channel/UC7biUF9zCSHU_yXWbpCTE6Q)  
+
+
+- **تاریخ انتشار:** 2026-12-09 23:09:57 (UTC)  
+  **مدت:** حدود 2.9 دقیقه  
+  **عنوان:** [A carenagem do Mototanque está concluída. #solidworks #engenharia #soldagem #usinagem](https://www.youtube.com/watch?v=5uXhlTkc5XA)  
+  ![](https://i.ytimg.com/vi/5uXhlTkc5XA/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-08 23:09:03 (UTC)  
+  **مدت:** حدود 1.2 دقیقه  
+  **عنوان:** [FURAÇÃO NO AÇO STRENX #strenx #hardox #mecanica #industria #usinagem #soldagem](https://www.youtube.com/watch?v=5ga3mpRepE0)  
+  ![](https://i.ytimg.com/vi/5ga3mpRepE0/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-07 22:30:15 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
   **مدت:** حدود 37.3 دقیقه  
   **عنوان:** [AULA 58 | CURSO: SOLIDWORKS NA PRÁTICA | PROJETO: Ensacadora de Silagem Dupla #solidworks](https://www.youtube.com/watch?v=OizDywrF4UY)  
   ![](https://i.ytimg.com/vi/OizDywrF4UY/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-07-11 22:30:08 (UTC)  
-  **مدت:** حدود 31.6 دقیقه  
-  **عنوان:** [AULA 57 | CURSO: SOLIDWORKS NA PRÁTICA | PROJETO: Ensacadora de Silagem Dupla #solidworks](https://www.youtube.com/watch?v=Fx9gjF3mDD0)  
-  ![](https://i.ytimg.com/vi/Fx9gjF3mDD0/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-07-08 23:11:51 (UTC)  
-  **مدت:** حدود 1.5 دقیقه  
-  **عنوان:** [Conteúdo Metalmecânico - Siga o perfil para receber mais conteúdos. #solidworks #solidworksbrasil](https://www.youtube.com/watch?v=l6-W-DFFK84)  
-  ![](https://i.ytimg.com/vi/l6-W-DFFK84/hqdefault.jpg)

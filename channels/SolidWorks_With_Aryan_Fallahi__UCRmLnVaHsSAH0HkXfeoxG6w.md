@@ -1,6 +1,6 @@
 # آرشیو ویدیوهای کانال SolidWorks With Aryan Fallahi
 
-_آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
+_آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
 
 
 **لینک استاندارد کانال:** [SolidWorks With Aryan Fallahi](https://www.youtube.com/channel/UCRmLnVaHsSAH0HkXfeoxG6w)  
@@ -14,7 +14,7 @@ _آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
 
 - **تاریخ انتشار:** 2026-12-03 15:01:07 (UTC)  
   **مدت:** حدود 28.7 دقیقه  
-  **عنوان:** [3 Engineers Get 4 Hours: Whose 3D Print Breaks First?](https://www.youtube.com/watch?v=WfschDL6rXE)  
+  **عنوان:** [CAD Veteran vs 3D Print Pro vs Beginner: Who Wins?](https://www.youtube.com/watch?v=WfschDL6rXE)  
   ![](https://i.ytimg.com/vi/WfschDL6rXE/hqdefault.jpg)
 
 

@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Malviya CAD Solution
 
-_آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
+_آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
 
 
 **لینک استاندارد کانال:** [Malviya CAD Solution](https://www.youtube.com/channel/UCDS54PfYTOOgOSexAYc9qbw)  
+
+
+- **تاریخ انتشار:** 2026-12-09 04:44:26 (UTC)  
+  **مدت:** حدود 1.2 دقیقه  
+  **عنوان:** [Replace surface feature in solidworks 😀 #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=Z3cNyfF797I)  
+  ![](https://i.ytimg.com/vi/Z3cNyfF797I/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-08 05:33:30 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
   **مدت:** حدود 1.2 دقیقه  
   **عنوان:** [Surface flattern feature in solidworks 😀 #ytshorts #shorts #solidworks #malviyacadsolution #cad](https://www.youtube.com/watch?v=SLSntZnVQc4)  
   ![](https://i.ytimg.com/vi/SLSntZnVQc4/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-01-05 02:22:52 (UTC)  
-  **مدت:** حدود 1.3 دقیقه  
-  **عنوان:** [Solidworks surface feature | Boundary surface 😀 #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=a__Bs-BuoW8)  
-  ![](https://i.ytimg.com/vi/a__Bs-BuoW8/hqdefault.jpg)

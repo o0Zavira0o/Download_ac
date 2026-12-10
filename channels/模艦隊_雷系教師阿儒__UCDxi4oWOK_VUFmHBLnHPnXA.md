@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال 模艦隊 雷系教師阿儒
 
-_آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
+_آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
 
 
 **لینک استاندارد کانال:** [模艦隊 雷系教師阿儒](https://www.youtube.com/channel/UCDxi4oWOK_VUFmHBLnHPnXA)  
+
+
+- **تاریخ انتشار:** 2026-12-09 11:00:06 (UTC)  
+  **مدت:** حدود 15.4 دقیقه  
+  **عنوان:** [【SolidWorks】產品練習：鑰匙圈｜2種疊層拉伸的差異](https://www.youtube.com/watch?v=s8XwWGjiLuI)  
+  ![](https://i.ytimg.com/vi/s8XwWGjiLuI/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-04 11:00:30 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
   **مدت:** حدود 8.1 دقیقه  
   **عنوان:** [【onshape】產品練習：迴紋針｜掃出練習｜投影曲線取代3D草圖](https://www.youtube.com/watch?v=21lAfw35NK0)  
   ![](https://i.ytimg.com/vi/21lAfw35NK0/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-08-13 11:00:03 (UTC)  
-  **مدت:** حدود 38.6 دقیقه  
-  **عنوان:** [【SolidWorks】產品練習：椅子｜基準面+掃出｜長片](https://www.youtube.com/watch?v=0CkoZFx3lqA)  
-  ![](https://i.ytimg.com/vi/0CkoZFx3lqA/hqdefault.jpg)

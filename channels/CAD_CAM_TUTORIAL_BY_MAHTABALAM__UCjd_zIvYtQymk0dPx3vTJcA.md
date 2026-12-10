@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
+_آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-09 15:24:41 (UTC)  
+  **مدت:** حدود 20.4 دقیقه  
+  **عنوان:** [Faucet Body Modeling in SolidWorks](https://www.youtube.com/watch?v=_hamSt2Hw0Y)  
+  ![](https://i.ytimg.com/vi/_hamSt2Hw0Y/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-08 15:22:52 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
   **مدت:** حدود 7.2 دقیقه  
   **عنوان:** [Unboxing of Yu Yunicorn mobile (4 GB RAM, 32 GB ROM)](https://www.youtube.com/watch?v=uvDE1IWZmk4)  
   ![](https://i.ytimg.com/vi/uvDE1IWZmk4/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-07-24 21:27:42 (UTC)  
-  **مدت:** حدود 12.3 دقیقه  
-  **عنوان:** [Solidworks tutorial | Golf Ball in Solidworks](https://www.youtube.com/watch?v=vvZnmPucpDo)  
-  ![](https://i.ytimg.com/vi/vvZnmPucpDo/hqdefault.jpg)

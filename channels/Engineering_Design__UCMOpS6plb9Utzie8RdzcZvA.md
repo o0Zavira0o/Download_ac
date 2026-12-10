@@ -1,9 +1,33 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
+_آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-09 18:25:13 (UTC)  
+  **مدت:** حدود 6.5 دقیقه  
+  **عنوان:** [Top 5+ SolidWorks 2027 Commands Every Beginner Must Know! 🤯 | SolidWorks Tutorial](https://www.youtube.com/watch?v=S_1BcJnv-94)  
+  ![](https://i.ytimg.com/vi/S_1BcJnv-94/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-09 11:30:20 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [What is the Size? 🤯 | Vernier Caliper Reading Trick | Ball Bearing Size | 99% Fail This Quiz!](https://www.youtube.com/watch?v=W6V04YJNfUM)  
+  ![](https://i.ytimg.com/vi/W6V04YJNfUM/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-09 04:58:40 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [How to Read Micrometer? 🤯 | Micrometer Screw Gauge Reading Trick | How to Calculate?](https://www.youtube.com/watch?v=U4LuEab8p1g)  
+  ![](https://i.ytimg.com/vi/U4LuEab8p1g/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-09 02:42:20 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [How To Make VMC Program? 🤯](https://www.youtube.com/watch?v=0Vahs-WXOT8)  
+  ![](https://i.ytimg.com/vi/0Vahs-WXOT8/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-08 10:09:30 (UTC)  
@@ -32,7 +56,7 @@ _آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
 
 - **تاریخ انتشار:** 2026-12-07 02:13:32 (UTC)  
   **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [20 Pipes You MUST Know! 🔥 Plumber, Civil, ITI Exam](https://www.youtube.com/watch?v=3OZKj4JImI0)  
+  **عنوان:** [Don't Take Your Exam Without Knowing These 20 Pipes! ⚠️](https://www.youtube.com/watch?v=3OZKj4JImI0)  
   ![](https://i.ytimg.com/vi/3OZKj4JImI0/hqdefault.jpg)
 
 
@@ -154,12 +178,6 @@ _آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
   **مدت:** حدود 0.2 دقیقه  
   **عنوان:** [Which Tank Will Empty First? 99% Fail! 🤯💧](https://www.youtube.com/watch?v=IGbae4aVLgw)  
   ![](https://i.ytimg.com/vi/IGbae4aVLgw/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-11-29 12:33:16 (UTC)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Shower Slow? This 1 Small Pipe Will Change Everything! 😱🔥](https://www.youtube.com/watch?v=jcTJ8U-cA60)  
-  ![](https://i.ytimg.com/vi/jcTJ8U-cA60/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-29 09:18:12 (UTC)  
@@ -886,21 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-08T21:16:30Z_
   **مدت:** حدود 13.6 دقیقه  
   **عنوان:** [How to Create a Rotary to Slider Mechanism in SolidWorks](https://www.youtube.com/watch?v=QH5lZbjdKR4)  
   ![](https://i.ytimg.com/vi/QH5lZbjdKR4/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-05-05 12:35:05 (UTC)  
-  **مدت:** حدود 16.9 دقیقه  
-  **عنوان:** [Fox Assembly & Animation in Solidworks | SolidWorks Assembly Tutorial](https://www.youtube.com/watch?v=MupGROW2QGY)  
-  ![](https://i.ytimg.com/vi/MupGROW2QGY/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-30 11:49:21 (UTC)  
-  **مدت:** حدود 20.7 دقیقه  
-  **عنوان:** [Off-Road Rocker Bogie Mechanism Assembly & Animation in Solidworks](https://www.youtube.com/watch?v=YNVpHTXvRIE)  
-  ![](https://i.ytimg.com/vi/YNVpHTXvRIE/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-27 12:25:42 (UTC)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [How to Use Sketch Bend Command in SolidWorks❓ #cad #cadsoftwaretutorial #solidworks](https://www.youtube.com/watch?v=9Kfl7Dw50Cc)  
-  ![](https://i.ytimg.com/vi/9Kfl7Dw50Cc/hqdefault.jpg)
