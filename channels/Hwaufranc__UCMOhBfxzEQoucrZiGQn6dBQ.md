@@ -1,11 +1,17 @@
 # آرشیو ویدیوهای کانال Hwaufranc
 
-_آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
+_آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
 
 
 **لینک استاندارد کانال:** [Hwaufranc](https://www.youtube.com/channel/UCMOhBfxzEQoucrZiGQn6dBQ)  
 
 **آدرسی که به بات دادی:** https://www.youtube.com/@hwaufranc  
+
+
+- **تاریخ انتشار:** 2026-12-10 14:10:11 (UTC)  
+  **مدت:** حدود 18.1 دقیقه  
+  **عنوان:** [다꾸 ASMR 로마숫자 스탬프 찍어 다이어리 꾸미고 일기쓰기 | Journaling Scrapbooking Stamp](https://www.youtube.com/watch?v=9XJPeFcnC4w)  
+  ![](https://i.ytimg.com/vi/9XJPeFcnC4w/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-09 13:00:36 (UTC)  
@@ -5400,9 +5406,3 @@ _آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
   **مدت:** حدود 15.0 دقیقه  
   **عنوان:** [ASMR Decorating a Vintage Journal 📜 빈티지 다꾸 | Journaling Ideas diy | hwaufranc](https://www.youtube.com/watch?v=KXfT7t7mLtI)  
   ![](https://i.ytimg.com/vi/KXfT7t7mLtI/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-08-29 12:20:00 (UTC)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [ASMR Journaling 2/2 빈티지다꾸 #journal #shorts #asmr #aesthetic #scrapbooking](https://www.youtube.com/watch?v=KuX4fjwns80)  
-  ![](https://i.ytimg.com/vi/KuX4fjwns80/hqdefault.jpg)

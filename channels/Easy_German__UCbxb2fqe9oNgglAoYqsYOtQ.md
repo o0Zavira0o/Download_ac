@@ -1,14 +1,20 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
+_آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
 
 
+- **تاریخ انتشار:** 2026-12-10 15:50:41 (UTC)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [Zwiebelkuchen](https://www.youtube.com/watch?v=tV6z8gBhwtA)  
+  ![](https://i.ytimg.com/vi/tV6z8gBhwtA/hqdefault.jpg)
+
+
 - **تاریخ انتشار:** 2026-12-09 18:00:30 (UTC)  
   **مدت:** حدود 16.3 دقیقه  
-  **عنوان:** [Easy German Vlog: A Trip to Greifswald](https://www.youtube.com/watch?v=xwR7OV-obJ8)  
+  **عنوان:** [A Daytrip to Greifswald in Slow German](https://www.youtube.com/watch?v=xwR7OV-obJ8)  
   ![](https://i.ytimg.com/vi/xwR7OV-obJ8/hqdefault.jpg)
 
 
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
   **مدت:** حدود 7.8 دقیقه  
   **عنوان:** [Bottle Deposit in Germany | Super Easy German (57)](https://www.youtube.com/watch?v=griX4qjx8JQ)  
   ![](https://i.ytimg.com/vi/griX4qjx8JQ/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-12-03 21:16:16 (UTC)  
-  **مدت:** حدود 11.8 دقیقه  
-  **عنوان:** [10 Austrian Words that Germans don't understand | Easy German 222](https://www.youtube.com/watch?v=sOXjxZY4FUg)  
-  ![](https://i.ytimg.com/vi/sOXjxZY4FUg/hqdefault.jpg)

@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Andreu Medinger
 
-_آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
+_آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
 
 
 **لینک استاندارد کانال:** [Andreu Medinger](https://www.youtube.com/channel/UC7biUF9zCSHU_yXWbpCTE6Q)  
+
+
+- **تاریخ انتشار:** 2026-12-10 23:02:29 (UTC)  
+  **مدت:** حدود 2.1 دقیقه  
+  **عنوان:** [POR QUE OS MACHOS PARA ABERTURA DE ROSCA SÃO AMARELOS? #usinagem #soldagem #mecanica #industria](https://www.youtube.com/watch?v=c3aDRfFgwXw)  
+  ![](https://i.ytimg.com/vi/c3aDRfFgwXw/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-09 23:09:57 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
   **مدت:** حدود 28.1 دقیقه  
   **عنوان:** [AULA 59 | CURSO: SOLIDWORKS NA PRÁTICA | PROJETO: Ensacadora de Silagem Dupla #solidworks](https://www.youtube.com/watch?v=NN6RMPlksgM)  
   ![](https://i.ytimg.com/vi/NN6RMPlksgM/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-07-28 22:30:05 (UTC)  
-  **مدت:** حدود 37.3 دقیقه  
-  **عنوان:** [AULA 58 | CURSO: SOLIDWORKS NA PRÁTICA | PROJETO: Ensacadora de Silagem Dupla #solidworks](https://www.youtube.com/watch?v=OizDywrF4UY)  
-  ![](https://i.ytimg.com/vi/OizDywrF4UY/hqdefault.jpg)

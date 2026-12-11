@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Malviya CAD Solution
 
-_آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
+_آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
 
 
 **لینک استاندارد کانال:** [Malviya CAD Solution](https://www.youtube.com/channel/UCDS54PfYTOOgOSexAYc9qbw)  
+
+
+- **تاریخ انتشار:** 2026-12-10 15:36:42 (UTC)  
+  **مدت:** حدود 17.0 دقیقه  
+  **عنوان:** [Solidworks Basic to Advance tutorial | Lession 02  Sketch tools](https://www.youtube.com/watch?v=CxVZ29Peb4Y)  
+  ![](https://i.ytimg.com/vi/CxVZ29Peb4Y/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-09 04:44:26 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
   **مدت:** حدود 1.9 دقیقه  
   **عنوان:** [How to export dxf file in solidworks 😀 #ytshorts #shorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=P5qNu6UJBaM)  
   ![](https://i.ytimg.com/vi/P5qNu6UJBaM/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-01-05 07:39:12 (UTC)  
-  **مدت:** حدود 1.2 دقیقه  
-  **عنوان:** [Surface flattern feature in solidworks 😀 #ytshorts #shorts #solidworks #malviyacadsolution #cad](https://www.youtube.com/watch?v=SLSntZnVQc4)  
-  ![](https://i.ytimg.com/vi/SLSntZnVQc4/hqdefault.jpg)

@@ -1,9 +1,33 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
+_آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-10 11:41:07 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [What is Screw Gauge? | How To Read Micrometer | Must Know!](https://www.youtube.com/watch?v=6Uu2OzueB9Y)  
+  ![](https://i.ytimg.com/vi/6Uu2OzueB9Y/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-10 09:09:55 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [20 Types Of Tapes You Must Know! 📦 | Tape Names & Uses | Packing, Masking, Duct, Electrical Tape](https://www.youtube.com/watch?v=6QSd1o78qu0)  
+  ![](https://i.ytimg.com/vi/6QSd1o78qu0/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-10 05:51:39 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Bolt Details Explained | M12x1.75x80 Meaning | Bolt Anatomy, Head Marking, Thread & Tap Drill Size](https://www.youtube.com/watch?v=PVMKE9S9-Aw)  
+  ![](https://i.ytimg.com/vi/PVMKE9S9-Aw/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-10 02:24:34 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Micrometer vs Vernier Caliper - Which One Is More Accurate? | Know The Difference!](https://www.youtube.com/watch?v=26sTIdl5VGk)  
+  ![](https://i.ytimg.com/vi/26sTIdl5VGk/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-09 18:25:13 (UTC)  
@@ -880,27 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-09T23:59:13Z_
   **مدت:** حدود 0.8 دقیقه  
   **عنوان:** [✅Intersection Curve Solidworks Beginners vs Expert](https://www.youtube.com/watch?v=LCRHD83BBTY)  
   ![](https://i.ytimg.com/vi/LCRHD83BBTY/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-05-22 02:41:41 (UTC)  
-  **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [SOLIDWORKS Intersection Curve: Beginner vs. EXPERT Level](https://www.youtube.com/watch?v=rlM2JzhmLHg)  
-  ![](https://i.ytimg.com/vi/rlM2JzhmLHg/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-05-20 10:41:03 (UTC)  
-  **مدت:** حدود 17.5 دقیقه  
-  **عنوان:** [The Secret to Rotary to Linear Motion in SolidWorks Assembly](https://www.youtube.com/watch?v=geilLg4_Y0o)  
-  ![](https://i.ytimg.com/vi/geilLg4_Y0o/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-05-13 04:58:09 (UTC)  
-  **مدت:** حدود 25.5 دقیقه  
-  **عنوان:** [Dump Truck Model Assembly Design in Solidworks](https://www.youtube.com/watch?v=C1C8xsSaVbk)  
-  ![](https://i.ytimg.com/vi/C1C8xsSaVbk/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-05-08 14:50:46 (UTC)  
-  **مدت:** حدود 13.6 دقیقه  
-  **عنوان:** [How to Create a Rotary to Slider Mechanism in SolidWorks](https://www.youtube.com/watch?v=QH5lZbjdKR4)  
-  ![](https://i.ytimg.com/vi/QH5lZbjdKR4/hqdefault.jpg)
