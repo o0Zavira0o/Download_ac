@@ -1,6 +1,34 @@
-# Last Run: 2026-12-11 01:13 UTC
+# Last Run: 2026-12-11 17:46 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] The Chip Cloud Over Trump and Xi
+Published: 2026-12-11T17:11:14+00:00
+Link: https://foreignpolicy.com/2026/12/11/trump-xi-g-20-summit-china-chips-nvidia-trade-jensen-huang/
+---
+[Foreign_Policy] Is Mercosur Unraveling?
+Published: 2026-12-11T13:00:19+00:00
+Link: https://foreignpolicy.com/2026/12/11/mercosur-south-america-trade-tariffs-brazil-argentina-uruguay/
+---
+[Foreign_Affairs] Israel’s New Foreign Policy Should Start in Syria
+Published: 2026-12-11T09:00:00+00:00
+Link: https://www.foreignaffairs.com/israel/israels-new-foreign-policy-should-start-syria
+---
+[Foreign_Affairs] What’s Really Wrong With Europe’s Economy
+Published: 2026-12-11T09:00:00+00:00
+Link: https://www.foreignaffairs.com/europe/whats-really-wrong-europes-economy
+---
+[Foreign_Affairs] How Ukraine Gained the Advantage
+Published: 2026-12-11T09:00:00+00:00
+Link: https://www.foreignaffairs.com/ukraine/how-ukraine-gained-advantage
+---
+[Foreign_Policy] Saudi Arabia Is Trying Shock Therapy With Iran
+Published: 2026-12-11T07:26:20+00:00
+Link: https://foreignpolicy.com/2026/12/11/saudi-arabia-iran-doha-forum-shock-therapy-detente-rapprochement-houthis/
+---
+[Foreign_Policy] An Overcorrection in Miami
+Published: 2026-12-11T05:01:53+00:00
+Link: https://foreignpolicy.com/2026/12/11/g20-summit-united-states-trump-agenda-miami/
+---
 [Foreign_Policy] Is Eisenkot the Change Israel Needs?
 Published: 2026-12-10T22:32:49+00:00
 Link: https://foreignpolicy.com/2026/12/10/ehud-olmert-gadi-eisenkot-benjamin-netanyahu-israel-change/
@@ -116,24 +144,4 @@ Link: https://foreignpolicy.com/2026/12/08/jensen-huang-nvidia-hearing-geopoliti
 [Foreign_Policy] The AfD Takes Power
 Published: 2026-12-08T21:48:26+00:00
 Link: https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/
----
-[Foreign_Policy] Beware a Frozen Water War
-Published: 2026-12-08T15:49:46+00:00
-Link: https://foreignpolicy.com/2026/12/08/hormuz-oil-gas-trump-iran-china-blockade-water-war/
----
-[Foreign_Policy] Israel Is Settling on Qatar as Its New Enemy
-Published: 2026-12-08T10:45:42+00:00
-Link: https://foreignpolicy.com/2026/12/08/israel-qatar-enemy-gaza-hamas-eisenkot-netanyahu/
----
-[Foreign_Policy] India’s Great Trade Pivot
-Published: 2026-12-08T10:03:47+00:00
-Link: https://foreignpolicy.com/2026/12/08/india-modi-trade-eu-us-canada-west-economy-geopolitics-alignment/
----
-[Foreign_Affairs] The Right Way to Wield American Power
-Published: 2026-12-08T09:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/right-way-wield-american-power
----
-[Foreign_Affairs] The Rise of the Alt-West
-Published: 2026-12-08T09:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/rise-alt-west
 ---
