@@ -1,6 +1,50 @@
-# Last Run: 2026-12-10 07:26 UTC
+# Last Run: 2026-12-11 01:13 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] Is Eisenkot the Change Israel Needs?
+Published: 2026-12-10T22:32:49+00:00
+Link: https://foreignpolicy.com/2026/12/10/ehud-olmert-gadi-eisenkot-benjamin-netanyahu-israel-change/
+---
+[Foreign_Policy] Gaza Remains in Limbo as Eisenkot Takes Over
+Published: 2026-12-10T22:09:26+00:00
+Link: https://foreignpolicy.com/2026/12/10/eisenkot-government-israel-gaza-netanyahu/
+---
+[Foreign_Policy] Eisenkot Forms New Coalition Government in Israel
+Published: 2026-12-10T21:50:25+00:00
+Link: https://foreignpolicy.com/2026/12/10/israel-eisenkot-coalition-government-netanyahu-knesset-vote/
+---
+[Foreign_Policy] What Eisenkot Must Do to Repair Relations With the United States
+Published: 2026-12-10T20:31:46+00:00
+Link: https://foreignpolicy.com/2026/12/10/israel-eisenkot-united-states-trump-netanyahu-election-iran/
+---
+[Foreign_Policy] Sex, Spies, and ‘The Long Watch’
+Published: 2026-12-10T19:57:35+00:00
+Link: https://foreignpolicy.com/2026/12/10/jensen-huang-nvidia-affair-sex-spies-long-watch/
+---
+[Foreign_Policy] To End the Iran War, Congress Needs to Cut Funding for Trump’s Blockade
+Published: 2026-12-10T19:21:22+00:00
+Link: https://foreignpolicy.com/2026/12/10/iran-war-congress-trump-blockade/
+---
+[Foreign_Policy] Congress Needs to Hold a Reckoning on USAID’s Destruction
+Published: 2026-12-10T18:08:12+00:00
+Link: https://foreignpolicy.com/2026/12/10/usaid-agencies-trump-investigation-accountability-international-aid/
+---
+[Foreign_Policy] Can Taco Bell Save the U.S.-India Relationship?
+Published: 2026-12-10T14:56:15+00:00
+Link: https://foreignpolicy.com/2026/12/10/taco-bell-india-trump-butter-chicken-chalupa/
+---
+[New_Yorker_Magazine] “Much Ado” on the Dance Floor
+Published: 2026-12-10T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/21/much-ado-about-nothing-theatre-review-inter-alia-broadway
+---
+[Foreign_Affairs] America’s Vanishing Diplomats
+Published: 2026-12-10T09:00:00+00:00
+Link: https://www.foreignaffairs.com/united-states/americas-vanishing-diplomats
+---
+[Foreign_Affairs] A U.S. Foreign Policy for a Multipolar World
+Published: 2026-12-10T09:00:00+00:00
+Link: https://www.foreignaffairs.com/united-states/sara-jacobs-democrats-us-foreign-policy-multipolar-world
+---
 [Foreign_Policy] Are These Nihilistic Young People ‘Terrorists’?
 Published: 2026-12-10T06:00:41+00:00
 Link: https://foreignpolicy.com/2026/12/10/true-crime-community-terrorist/
@@ -40,6 +84,10 @@ Link: https://foreignpolicy.com/2026/12/09/georgia-opposition-ban-parties-protes
 [Foreign_Policy] The Dangerous Mirage of AI Dominance
 Published: 2026-12-09T14:06:00+00:00
 Link: https://foreignpolicy.com/2026/12/09/artificial-intelligence-ai-mirage-danger-united-states-china/
+---
+[New_Yorker_Magazine] Does Doja Cat Want to Be Popular or Polarizing?
+Published: 2026-12-09T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/21/doja-cat-music-review
 ---
 [Foreign_Policy] How to Repair America’s Seismic Rupture With South Africa
 Published: 2026-12-09T10:20:28+00:00
@@ -88,84 +136,4 @@ Link: https://www.foreignaffairs.com/united-states/right-way-wield-american-powe
 [Foreign_Affairs] The Rise of the Alt-West
 Published: 2026-12-08T09:00:00+00:00
 Link: https://www.foreignaffairs.com/united-states/rise-alt-west
----
-[Foreign_Policy] Israel’s Eisenkot Is Close to Forming a Coalition Government
-Published: 2026-12-07T21:42:47+00:00
-Link: https://foreignpolicy.com/2026/12/07/israel-eisenkot-coalition-government-yashar-netanyahu-arabs-ultra-orthodox/
----
-[Foreign_Policy] Lana Nusseibeh Should Not Lead the U.N.
-Published: 2026-12-07T20:24:57+00:00
-Link: https://foreignpolicy.com/2026/12/07/nusseibeh-should-not-lead-un-secretary-general-race-uae-sudan/
----
-[Foreign_Policy] The U.S. Is Stuck in the Middle East Indefinitely
-Published: 2026-12-07T15:41:02+00:00
-Link: https://foreignpolicy.com/2026/12/07/trump-gulf-iran-middle-east-strategy-stuck/
----
-[Foreign_Policy] Some Shiites in Lebanon Have Had Enough of Hezbollah
-Published: 2026-12-07T14:16:51+00:00
-Link: https://foreignpolicy.com/2026/12/07/lebanon-shiite-hezbollah-israel-iran-war/
----
-[Foreign_Policy] How Liberal Is the Liberal International Order?
-Published: 2026-12-07T14:00:31+00:00
-Link: https://foreignpolicy.com/2026/12/07/liberal-international-order-jawaharlal-nehru-india-united-states-democratic-norms/
----
-[New_Yorker_Magazine] The Painter Who Thought He Was God
-Published: 2026-12-07T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/the-painter-who-thought-he-was-god
----
-[New_Yorker_Magazine] A Rising Generation of Musicians Reimagines the Baroque
-Published: 2026-12-07T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/a-rising-generation-of-musicians-reimagines-the-baroque
----
-[New_Yorker_Magazine] How Short Can a Story Get?
-Published: 2026-12-07T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/american-flash-fiction-an-anthology-david-l-ulin-book-review
----
-[New_Yorker_Magazine] No, Of Course I Love Your Dog
-Published: 2026-12-07T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/no-of-course-i-love-your-dog
----
-[New_Yorker_Magazine] A Medicaid Fraud Scandal Ripples Through a Community
-Published: 2026-12-07T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/a-medicaid-fraud-scandal-ripples-through-a-community
----
-[New_Yorker_Magazine] Big Game: The Barrow Whalers
-Published: 2026-12-07T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/big-game
----
-[New_Yorker_Magazine] The Eternal Light of Akari
-Published: 2026-12-07T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/the-eternal-light-of-akari
----
-[New_Yorker_Magazine] Janja Garnbret Gets Pumped
-Published: 2026-12-07T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/janja-garnbret-gets-pumped
----
-[New_Yorker_Magazine] Briefly Noted Book Reviews
-Published: 2026-12-07T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/catch-the-devil-all-in-your-head-the-bridge-dams
----
-[New_Yorker_Magazine] Saugerties’s Most Loyal—and Blubbery—Tourist
-Published: 2026-12-07T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/saugerties-most-loyal-and-blubbery-tourist
----
-[New_Yorker_Magazine] The Eclectic Pleasures of Hong Kong Diner Food
-Published: 2026-12-07T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/14/the-eclectic-pleasures-of-hong-kong-diner-food
----
-[Foreign_Affairs] The Paranoid Style in Chinese Politics
-Published: 2026-12-07T09:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/paranoid-style-chinese-politics
----
-[Foreign_Affairs] The Myth of the New Nuclear Age
-Published: 2026-12-07T09:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/myth-new-nuclear-age
----
-[Foreign_Policy] To Filibuster Reform or Not to Filibuster Reform
-Published: 2026-12-07T07:57:17+00:00
-Link: https://foreignpolicy.com/2026/12/07/filibuster-reform-us-senate-democrats-congress-history/
----
-[Foreign_Policy] To Filibuster Reform or Not to Filibuster Reform
-Published: 2026-12-07T07:57:17+00:00
-Link: https://foreignpolicy.com/2026/12/07/filibuster-reform-congress-history/
 ---

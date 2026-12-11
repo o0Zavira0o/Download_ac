@@ -1412,7 +1412,15 @@ https://foreignpolicy.com/2026/12/09/south-africa-us-trump-ramaphosa-g20/
 https://foreignpolicy.com/2026/12/09/ukraine-war-artillery-russia-drones-warfare/
 https://foreignpolicy.com/2026/12/09/us-africa-business-summit-mauritius-trade-economic-ties/
 https://foreignpolicy.com/2026/12/09/west-papua-indonesia-riots-students-independence/
+https://foreignpolicy.com/2026/12/10/ehud-olmert-gadi-eisenkot-benjamin-netanyahu-israel-change/
+https://foreignpolicy.com/2026/12/10/eisenkot-government-israel-gaza-netanyahu/
+https://foreignpolicy.com/2026/12/10/iran-war-congress-trump-blockade/
+https://foreignpolicy.com/2026/12/10/israel-eisenkot-coalition-government-netanyahu-knesset-vote/
+https://foreignpolicy.com/2026/12/10/israel-eisenkot-united-states-trump-netanyahu-election-iran/
+https://foreignpolicy.com/2026/12/10/jensen-huang-nvidia-affair-sex-spies-long-watch/
+https://foreignpolicy.com/2026/12/10/taco-bell-india-trump-butter-chicken-chalupa/
 https://foreignpolicy.com/2026/12/10/true-crime-community-terrorist/
+https://foreignpolicy.com/2026/12/10/usaid-agencies-trump-investigation-accountability-international-aid/
 https://www.foreignaffairs.com/afghanistan/afghanistan-reckoning-carter-malkasian
 https://www.foreignaffairs.com/afghanistan/standing-afghan-women
 https://www.foreignaffairs.com/africa/africa-cant-afford-squander-its-demographic-opportunity
@@ -1652,6 +1660,7 @@ https://www.foreignaffairs.com/united-states/americas-missing-military-revolutio
 https://www.foreignaffairs.com/united-states/americas-superintelligence-dilemma
 https://www.foreignaffairs.com/united-states/americas-surprising-energy-advantage
 https://www.foreignaffairs.com/united-states/americas-trillion-dollar-failure-ro-khanna
+https://www.foreignaffairs.com/united-states/americas-vanishing-diplomats
 https://www.foreignaffairs.com/united-states/artificial-intelligence-autocrat-technology-empowers-dictators
 https://www.foreignaffairs.com/united-states/autocrats-worst-enemy
 https://www.foreignaffairs.com/united-states/avoiding-next-famine
@@ -1748,6 +1757,7 @@ https://www.foreignaffairs.com/united-states/rise-alt-west
 https://www.foreignaffairs.com/united-states/rise-and-fall-global-jihadism
 https://www.foreignaffairs.com/united-states/russias-plan-break-ukraine
 https://www.foreignaffairs.com/united-states/russias-plan-break-ukraine-dmytro-kuleba
+https://www.foreignaffairs.com/united-states/sara-jacobs-democrats-us-foreign-policy-multipolar-world
 https://www.foreignaffairs.com/united-states/sept-11-how-al-qaeda-ended
 https://www.foreignaffairs.com/united-states/small-suffer-what-they-must
 https://www.foreignaffairs.com/united-states/spheres-influence-delusion
@@ -2306,3 +2316,5 @@ https://www.newyorker.com/magazine/2026/12/14/the-painter-who-thought-he-was-god
 https://www.newyorker.com/magazine/2026/12/14/the-strange-intimacy-of-grand-theft-auto-vi
 https://www.newyorker.com/magazine/2026/12/14/the-tourist-fiction-hala-alyan
 https://www.newyorker.com/magazine/2026/12/14/transplanting-mrs-dalloway-to-nigeria
+https://www.newyorker.com/magazine/2026/12/21/doja-cat-music-review
+https://www.newyorker.com/magazine/2026/12/21/much-ado-about-nothing-theatre-review-inter-alia-broadway
