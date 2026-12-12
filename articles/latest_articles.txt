@@ -1,6 +1,38 @@
-# Last Run: 2026-12-11 17:46 UTC
+# Last Run: 2026-12-12 09:15 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] Hacker Exposes Security Flaws in Six Countries’ Immigration Systems
+Published: 2026-12-11T21:35:18+00:00
+Link: https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/
+---
+[Foreign_Policy] The Authoritarian AI Paradox
+Published: 2026-12-11T20:00:12+00:00
+Link: https://foreignpolicy.com/2026/12/11/artificial-intelligence-ai-authoritarian-governments-dictatorship-information-problem/
+---
+[Foreign_Policy] Here Comes a ‘Dr. Strangelove’ for AI
+Published: 2026-12-11T19:30:46+00:00
+Link: https://foreignpolicy.com/2026/12/11/artificial-movie-review-film-ai-dr-strangelove/
+---
+[Foreign_Policy] What in the World?
+Published: 2026-12-11T19:23:04+00:00
+Link: https://foreignpolicy.com/2026/12/11/news-quiz-trump-demand-afd-germany-iran-shutdown-taliban/
+---
+[Foreign_Policy] The Jews Who Rejected Zionism
+Published: 2026-12-11T19:00:34+00:00
+Link: https://foreignpolicy.com/2026/12/11/israel-jews-zionism-bund-orthodox-moser-crabapple/
+---
+[Foreign_Policy] Why Declining Immigration Is Bad for America
+Published: 2026-12-11T18:45:48+00:00
+Link: https://foreignpolicy.com/2026/12/11/us-immigration-policy-population-decline-trump-economy/
+---
+[Foreign_Policy] Trump Is Turning the Screws on Japan (Again)
+Published: 2026-12-11T18:28:20+00:00
+Link: https://foreignpolicy.com/2026/12/11/japan-us-trump-takaichi-defense-spending-trade-alliance-china/
+---
+[Foreign_Policy] Latin America’s Prison Fever Is a Security Risk
+Published: 2026-12-11T17:50:40+00:00
+Link: https://foreignpolicy.com/2026/12/11/latin-america-prisons-crime-ecuador-el-salvador-cecot/
+---
 [Foreign_Policy] The Chip Cloud Over Trump and Xi
 Published: 2026-12-11T17:11:14+00:00
 Link: https://foreignpolicy.com/2026/12/11/trump-xi-g-20-summit-china-chips-nvidia-trade-jensen-huang/
@@ -124,24 +156,4 @@ Link: https://foreignpolicy.com/2026/12/09/south-africa-us-trump-ramaphosa-g20/
 [Foreign_Policy] In Ukraine, the ‘King of Battle’ Fights for Its Crown
 Published: 2026-12-09T10:00:36+00:00
 Link: https://foreignpolicy.com/2026/12/09/ukraine-war-artillery-russia-drones-warfare/
----
-[Foreign_Affairs] China’s Hidden Cyber Risk
-Published: 2026-12-09T09:00:00+00:00
-Link: https://www.foreignaffairs.com/china/chinas-hidden-cyber-risk
----
-[Foreign_Affairs] The New MAD
-Published: 2026-12-09T09:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/new-mutually-assured-destruction-horowitz-kahl
----
-[Foreign_Policy] Anger Against Indonesia Erupts in Papua
-Published: 2026-12-09T06:00:00+00:00
-Link: https://foreignpolicy.com/2026/12/09/west-papua-indonesia-riots-students-independence/
----
-[Foreign_Policy] Jensen Huang’s Geopolitical Ignorance Is Implausible
-Published: 2026-12-08T22:36:34+00:00
-Link: https://foreignpolicy.com/2026/12/08/jensen-huang-nvidia-hearing-geopolitics-china-taiwan/
----
-[Foreign_Policy] The AfD Takes Power
-Published: 2026-12-08T21:48:26+00:00
-Link: https://foreignpolicy.com/2026/12/08/germany-afd-far-right-extremism-saxony-anhalt-siegmund/
 ---
