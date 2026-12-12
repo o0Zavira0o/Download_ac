@@ -1,11 +1,17 @@
 # آرشیو ویدیوهای کانال Hwaufranc
 
-_آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
+_آخرین به‌روزرسانی: 2026-12-12T02:20:52Z_
 
 
 **لینک استاندارد کانال:** [Hwaufranc](https://www.youtube.com/channel/UCMOhBfxzEQoucrZiGQn6dBQ)  
 
 **آدرسی که به بات دادی:** https://www.youtube.com/@hwaufranc  
+
+
+- **تاریخ انتشار:** 2026-12-11 13:00:09 (UTC)  
+  **مدت:** حدود 1.9 دقیقه  
+  **عنوان:** [크리스탈 볼🔮 다꾸 방꾸미기 Journal Sticker asmr](https://www.youtube.com/watch?v=goMlPb9LVeI)  
+  ![](https://i.ytimg.com/vi/goMlPb9LVeI/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-10 14:10:11 (UTC)  
@@ -5400,9 +5406,3 @@ _آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
   **مدت:** حدود 1.0 دقیقه  
   **عنوان:** [Sealing Wax Journaling 실링왁스 다꾸 asmr #shorts #hwaufranc](https://www.youtube.com/watch?v=fhMjMGdD7fs)  
   ![](https://i.ytimg.com/vi/fhMjMGdD7fs/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-08-30 14:10:00 (UTC)  
-  **مدت:** حدود 15.0 دقیقه  
-  **عنوان:** [ASMR Decorating a Vintage Journal 📜 빈티지 다꾸 | Journaling Ideas diy | hwaufranc](https://www.youtube.com/watch?v=KXfT7t7mLtI)  
-  ![](https://i.ytimg.com/vi/KXfT7t7mLtI/hqdefault.jpg)

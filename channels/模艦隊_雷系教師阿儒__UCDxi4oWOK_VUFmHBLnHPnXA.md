@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال 模艦隊 雷系教師阿儒
 
-_آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
+_آخرین به‌روزرسانی: 2026-12-12T02:20:52Z_
 
 
 **لینک استاندارد کانال:** [模艦隊 雷系教師阿儒](https://www.youtube.com/channel/UCDxi4oWOK_VUFmHBLnHPnXA)  
+
+
+- **تاریخ انتشار:** 2026-12-11 11:00:32 (UTC)  
+  **مدت:** حدود 13.7 دقیقه  
+  **عنوان:** [【onshape】基礎零件：拆件練習｜拆開畫 更簡單](https://www.youtube.com/watch?v=rXvzROjoHtM)  
+  ![](https://i.ytimg.com/vi/rXvzROjoHtM/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-09 11:00:06 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
   **مدت:** حدود 0.2 دقیقه  
   **عنوان:** [短片看建模：Onshape日常練習](https://www.youtube.com/watch?v=CSPPBoLecq0)  
   ![](https://i.ytimg.com/vi/CSPPBoLecq0/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-08-15 11:00:03 (UTC)  
-  **مدت:** حدود 8.1 دقیقه  
-  **عنوان:** [【onshape】產品練習：迴紋針｜掃出練習｜投影曲線取代3D草圖](https://www.youtube.com/watch?v=21lAfw35NK0)  
-  ![](https://i.ytimg.com/vi/21lAfw35NK0/hqdefault.jpg)

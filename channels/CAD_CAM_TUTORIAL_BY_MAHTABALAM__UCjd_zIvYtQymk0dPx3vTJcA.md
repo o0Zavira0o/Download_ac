@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
+_آخرین به‌روزرسانی: 2026-12-12T02:20:52Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-11 03:30:24 (UTC)  
+  **مدت:** حدود 30.6 دقیقه  
+  **عنوان:** [Pump Body Modeling in SolidWorks](https://www.youtube.com/watch?v=5OlaeT82FIU)  
+  ![](https://i.ytimg.com/vi/5OlaeT82FIU/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-09 15:24:41 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
   **مدت:** حدود 7.7 دقیقه  
   **عنوان:** [Solidworks tutorial | Spring Ball in Solidworks](https://www.youtube.com/watch?v=vWHfoZomsCw)  
   ![](https://i.ytimg.com/vi/vWHfoZomsCw/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-07-25 14:54:06 (UTC)  
-  **مدت:** حدود 7.2 دقیقه  
-  **عنوان:** [Unboxing of Yu Yunicorn mobile (4 GB RAM, 32 GB ROM)](https://www.youtube.com/watch?v=uvDE1IWZmk4)  
-  ![](https://i.ytimg.com/vi/uvDE1IWZmk4/hqdefault.jpg)

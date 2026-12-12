@@ -1,9 +1,27 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
+_آخرین به‌روزرسانی: 2026-12-12T02:20:52Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-11 11:47:12 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [12 Types of COUPLING Explained! 🤯 | Every Plumber & Fitter Must Know This!](https://www.youtube.com/watch?v=c6SzVxsGtHA)  
+  ![](https://i.ytimg.com/vi/c6SzVxsGtHA/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-11 09:36:13 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [4 Ways To Use Digital Vernier Caliper | Outside, Inside, Step, Depth | Must Know Trick 🤯](https://www.youtube.com/watch?v=xogji4tL4fs)  
+  ![](https://i.ytimg.com/vi/xogji4tL4fs/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-11 06:35:35 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [What Is The Size? | Vernier Caliper Reading Quiz | Hex Nut Size | Can You Solve? 🤯](https://www.youtube.com/watch?v=TB63NT_iPSY)  
+  ![](https://i.ytimg.com/vi/TB63NT_iPSY/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-10 11:41:07 (UTC)  
@@ -122,7 +140,7 @@ _آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
 
 - **تاریخ انتشار:** 2026-12-04 10:18:13 (UTC)  
   **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Micrometer Reading In 10 Sec! 📏 10.66mm Easy Trick!](https://www.youtube.com/watch?v=Fr3SGYQ6BC8)  
+  **عنوان:** [Read Micrometers FAST! ⏱️ No More Guessing!](https://www.youtube.com/watch?v=Fr3SGYQ6BC8)  
   ![](https://i.ytimg.com/vi/Fr3SGYQ6BC8/hqdefault.jpg)
 
 
@@ -886,21 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
   **مدت:** حدود 8.6 دقیقه  
   **عنوان:** [Design and Assemble a Pulley Expansion Mechanism in Solidworks](https://www.youtube.com/watch?v=tMlD0OW_t_U)  
   ![](https://i.ytimg.com/vi/tMlD0OW_t_U/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-05-25 03:07:56 (UTC)  
-  **مدت:** حدود 2.9 دقیقه  
-  **عنوان:** [Beginner Vs Expert in SolidWorks Sheet Metal – Huge Difference! 😱](https://www.youtube.com/watch?v=RVUK9NRrOIc)  
-  ![](https://i.ytimg.com/vi/RVUK9NRrOIc/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-05-25 02:39:52 (UTC)  
-  **مدت:** حدود 1.4 دقیقه  
-  **عنوان:** [✅Can Beginners Design This in SolidWorks? Expert Method Revealed!](https://www.youtube.com/watch?v=cZZaVZm9TSA)  
-  ![](https://i.ytimg.com/vi/cZZaVZm9TSA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-05-22 12:20:04 (UTC)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [✅Intersection Curve Solidworks Beginners vs Expert](https://www.youtube.com/watch?v=LCRHD83BBTY)  
-  ![](https://i.ytimg.com/vi/LCRHD83BBTY/hqdefault.jpg)

@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
+_آخرین به‌روزرسانی: 2026-12-12T02:20:52Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-11 07:53:10 (UTC)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [Spotify Wrapped](https://www.youtube.com/watch?v=nvkPfN5ExH8)  
+  ![](https://i.ytimg.com/vi/nvkPfN5ExH8/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-10 15:50:41 (UTC)  
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-11T02:29:20Z_
   **مدت:** حدود 8.8 دقیقه  
   **عنوان:** [What Germans think about Brexit | Easy German 223](https://www.youtube.com/watch?v=wIyxsgQkA-k)  
   ![](https://i.ytimg.com/vi/wIyxsgQkA-k/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-12-06 18:41:51 (UTC)  
-  **مدت:** حدود 7.8 دقیقه  
-  **عنوان:** [Bottle Deposit in Germany | Super Easy German (57)](https://www.youtube.com/watch?v=griX4qjx8JQ)  
-  ![](https://i.ytimg.com/vi/griX4qjx8JQ/hqdefault.jpg)
