@@ -1,14 +1,20 @@
 # آرشیو ویدیوهای کانال Origami☆Man
 
-_آخرین به‌روزرسانی: 2026-12-12T02:20:52Z_
+_آخرین به‌روزرسانی: 2026-12-13T01:02:52Z_
 
 
 **لینک استاندارد کانال:** [Origami☆Man](https://www.youtube.com/channel/UCYLbku4yKjzazuwF89NYC0A)  
 
 
+- **تاریخ انتشار:** 2026-12-12 10:00:20 (UTC)  
+  **مدت:** حدود 29.4 دقیقه  
+  **عنوان:** [56.SKUNK | Two-Tone Origami Animal | スカンクの折り紙【無言の折り紙】](https://www.youtube.com/watch?v=bHx61K1TBnE)  
+  ![](https://i.ytimg.com/vi/bHx61K1TBnE/hqdefault.jpg)
+
+
 - **تاریخ انتشار:** 2026-12-05 10:00:33 (UTC)  
   **مدت:** حدود 47.2 دقیقه  
-  **عنوان:** [5５,KIWI BIRD | Kraft Paper Origami | キーウィの折り紙【無言の折り紙】](https://www.youtube.com/watch?v=ue5TH06r-HY)  
+  **عنوان:** [55,KIWI BIRD | Kraft Paper Origami | キーウィの折り紙【無言の折り紙】](https://www.youtube.com/watch?v=ue5TH06r-HY)  
   ![](https://i.ytimg.com/vi/ue5TH06r-HY/hqdefault.jpg)
 
 

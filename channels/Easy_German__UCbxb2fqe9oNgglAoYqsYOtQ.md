@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-12T02:20:52Z_
+_آخرین به‌روزرسانی: 2026-12-13T01:02:52Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-12 15:52:21 (UTC)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Smalltalk über Freunde 👯‍♂️](https://www.youtube.com/watch?v=Ogc6v30O5Ss)  
+  ![](https://i.ytimg.com/vi/Ogc6v30O5Ss/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-11 07:53:10 (UTC)  
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-12T02:20:52Z_
   **مدت:** حدود 2.4 دقیقه  
   **عنوان:** [20 Sentences with the Verb "gehen" | Super Easy German (58)](https://www.youtube.com/watch?v=9KnEdS8jYW8)  
   ![](https://i.ytimg.com/vi/9KnEdS8jYW8/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-12-10 18:04:44 (UTC)  
-  **مدت:** حدود 8.8 دقیقه  
-  **عنوان:** [What Germans think about Brexit | Easy German 223](https://www.youtube.com/watch?v=wIyxsgQkA-k)  
-  ![](https://i.ytimg.com/vi/wIyxsgQkA-k/hqdefault.jpg)

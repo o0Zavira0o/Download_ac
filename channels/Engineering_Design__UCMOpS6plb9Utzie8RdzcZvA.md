@@ -1,9 +1,27 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-12T02:20:52Z_
+_آخرین به‌روزرسانی: 2026-12-13T01:02:52Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-12 11:39:10 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [How Does AC Work? | Full Process Flow Diagram | Compressor To Evaporator 🤯](https://www.youtube.com/watch?v=n2_SuavCe1E)  
+  ![](https://i.ytimg.com/vi/n2_SuavCe1E/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-12 04:11:39 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Identify This Mechanical Part? | 90% People Answer Wrong | Comment Your Answer](https://www.youtube.com/watch?v=bJsZoAcxXJU)  
+  ![](https://i.ytimg.com/vi/bJsZoAcxXJU/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-12 02:22:58 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Measuring With A Vernier Caliper | Right vs Wrong Method | 90% People Do Wrong 🤯](https://www.youtube.com/watch?v=qzN01zbyg1Q)  
+  ![](https://i.ytimg.com/vi/qzN01zbyg1Q/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-11 11:47:12 (UTC)  
@@ -38,7 +56,7 @@ _آخرین به‌روزرسانی: 2026-12-12T02:20:52Z_
 
 - **تاریخ انتشار:** 2026-12-10 05:51:39 (UTC)  
   **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Bolt Details Explained | M12x1.75x80 Meaning | Bolt Anatomy, Head Marking, Thread & Tap Drill Size](https://www.youtube.com/watch?v=PVMKE9S9-Aw)  
+  **عنوان:** [Are You Using the Right Bolt? Thread Pitch & Anatomy Explained](https://www.youtube.com/watch?v=PVMKE9S9-Aw)  
   ![](https://i.ytimg.com/vi/PVMKE9S9-Aw/hqdefault.jpg)
 
 
@@ -886,21 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-12T02:20:52Z_
   **مدت:** حدود 0.3 دقیقه  
   **عنوان:** [✅Lofted Boss Base Vs Shell Command in Solidworks](https://www.youtube.com/watch?v=eahM8L7th_g)  
   ![](https://i.ytimg.com/vi/eahM8L7th_g/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-07-04 08:24:13 (UTC)  
-  **مدت:** حدود 26.5 دقیقه  
-  **عنوان:** [35+ SOLIDWORKS Hacks to Speed Up Your Workflow (Stop Wasting Time!)](https://www.youtube.com/watch?v=mb2jp6ZOgpg)  
-  ![](https://i.ytimg.com/vi/mb2jp6ZOgpg/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-06-04 02:37:39 (UTC)  
-  **مدت:** حدود 8.2 دقیقه  
-  **عنوان:** [Mechanical CAD Challenge: Model This Gear Shaft in SOLIDWORKS](https://www.youtube.com/watch?v=yHMQ9vgA5AE)  
-  ![](https://i.ytimg.com/vi/yHMQ9vgA5AE/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-06-02 12:54:02 (UTC)  
-  **مدت:** حدود 8.6 دقیقه  
-  **عنوان:** [Design and Assemble a Pulley Expansion Mechanism in Solidworks](https://www.youtube.com/watch?v=tMlD0OW_t_U)  
-  ![](https://i.ytimg.com/vi/tMlD0OW_t_U/hqdefault.jpg)

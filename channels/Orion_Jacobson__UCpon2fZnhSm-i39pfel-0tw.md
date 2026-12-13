@@ -1,9 +1,27 @@
 # آرشیو ویدیوهای کانال Orion Jacobson 
 
-_آخرین به‌روزرسانی: 2026-12-12T02:20:52Z_
+_آخرین به‌روزرسانی: 2026-12-13T01:02:52Z_
 
 
 **لینک استاندارد کانال:** [Orion Jacobson ](https://www.youtube.com/channel/UCpon2fZnhSm-i39pfel-0tw)  
+
+
+- **تاریخ انتشار:** 2026-12-12 02:41:25 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [End mill grinding #machining #machinist](https://www.youtube.com/watch?v=SZ1KxG2boro)  
+  ![](https://i.ytimg.com/vi/SZ1KxG2boro/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-12 02:39:58 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Cold as hell out here #coldweather #colorado](https://www.youtube.com/watch?v=cnzvYmqtrHU)  
+  ![](https://i.ytimg.com/vi/cnzvYmqtrHU/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-12 02:39:20 (UTC)  
+  **مدت:** حدود 1.5 دقیقه  
+  **عنوان:** [Red got destroyed... #wrestling #collegewrestling](https://www.youtube.com/watch?v=B8XGOaZRflY)  
+  ![](https://i.ytimg.com/vi/B8XGOaZRflY/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-06-22 11:53:00 (UTC)  
@@ -886,21 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-12T02:20:52Z_
   **مدت:** حدود 0.6 دقیقه  
   **عنوان:** [Living life Larry #skiing](https://www.youtube.com/watch?v=dcJPdZ83TcU)  
   ![](https://i.ytimg.com/vi/dcJPdZ83TcU/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-12-21 16:14:38 (UTC)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Lady has a bush on the dash and a stocking in the car #automobile #youneverknow](https://www.youtube.com/watch?v=vbSqNeJ1ePg)  
-  ![](https://i.ytimg.com/vi/vbSqNeJ1ePg/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-12-21 13:10:21 (UTC)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Stupid ass](https://www.youtube.com/watch?v=elKd8i0K12M)  
-  ![](https://i.ytimg.com/vi/elKd8i0K12M/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-12-16 15:30:40 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Just a little chairlift hype squad #skiing](https://www.youtube.com/watch?v=19JDuEObb_A)  
-  ![](https://i.ytimg.com/vi/19JDuEObb_A/hqdefault.jpg)
