@@ -1,68 +1,48 @@
 # ویدیوهای CAD Design — ویدیوهای معمولی (بیش از ۴ دقیقه)
 
-_بازه‌ی جستجو: ۲۴ ساعت گذشته تا 2026-12-13T00:19:06Z_
+_بازه‌ی جستجو: ۲۴ ساعت گذشته تا 2026-12-13T23:56:20Z_
 
-- **تاریخ انتشار:** 2026-12-12 17:00:22 (UTC) — **کانال:** [Сделано в деревне](https://www.youtube.com/channel/UCK8mqE72lferM3CSCLd1KyA)  
-  **مدت:** حدود 65.7 دقیقه  
-  **عنوان:** [Планирую электрику в доме: розетки, выключатели и штробы | Дом, милый дом.](https://www.youtube.com/watch?v=Q018qkJ__ks)  
-  ![](https://i.ytimg.com/vi/Q018qkJ__ks/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-13 21:03:41 (UTC) — **کانال:** [kitnet sem segredos](https://www.youtube.com/channel/UCFWLTFrw2SjFln3aFfyHgOQ)  
+  **مدت:** حدود 12.9 دقیقه  
+  **عنوان:** [A Kitnet Loft 4x5 Está Ganhando Forma! Veja Como Está Ficando](https://www.youtube.com/watch?v=Jtu7u2a-JQY)  
+  ![](https://i.ytimg.com/vi/Jtu7u2a-JQY/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-12 16:22:26 (UTC) — **کانال:** [Gusset Plate](https://www.youtube.com/channel/UCDIv5PwFXEMI5FbaAC1sRtA)  
-  **مدت:** حدود 10.9 دقیقه  
-  **عنوان:** [How a Ring of Seals Stalled the World's Widest Tunnel Machine](https://www.youtube.com/watch?v=5cX24dXsWyM)  
-  ![](https://i.ytimg.com/vi/5cX24dXsWyM/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-13 18:46:07 (UTC) — **کانال:** [Barndominium Homes & Plans](https://www.youtube.com/channel/UC9_OkMLcSvREr7-za8AiwvQ)  
+  **مدت:** حدود 14.9 دقیقه  
+  **عنوان:** [2-Story Barndominium With Basement & Garage: 2,000 Sq Ft Plan + 2026 Cost](https://www.youtube.com/watch?v=KhGsfxgkd_w)  
+  ![](https://i.ytimg.com/vi/KhGsfxgkd_w/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-12 13:07:20 (UTC) — **کانال:** [PASHU VIGNANA BADI](https://www.youtube.com/channel/UCDR1h9hTbYHTQ8fxhDn8DqQ)  
-  **مدت:** حدود 6.1 دقیقه  
-  **عنوان:** [Poultry Farm పెట్టాలనుకుంటున్నారా? వీడియో మీకోసమే subsidy for shed construction and Benifits](https://www.youtube.com/watch?v=ZFEcPyuLRIY)  
-  ![](https://i.ytimg.com/vi/ZFEcPyuLRIY/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-13 13:00:23 (UTC) — **کانال:** [Civil Engineer Deepak Kumar](https://www.youtube.com/channel/UCut4AWm6PleokPnB7fxN06w)  
+  **مدت:** حدود 7.8 دقیقه  
+  **عنوان:** [2027 में घर बनवाने से पहले ये 7 खर्चे जरूर जोड़ें, वरना काम रुक जाएगा | Home Budget Guide](https://www.youtube.com/watch?v=vHNooexIDl8)  
+  ![](https://i.ytimg.com/vi/vHNooexIDl8/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-12 13:00:26 (UTC) — **کانال:** [Tariq Tech Info Studio](https://www.youtube.com/channel/UCxXcQWMX-44es5OZd6JcIXg)  
-  **مدت:** حدود 13.8 دقیقه  
-  **عنوان:** [5 Marla Double Story House Construction Cost | December 2026 | Grey Structure + Finishing](https://www.youtube.com/watch?v=HVk0FnN6RDQ)  
-  ![](https://i.ytimg.com/vi/HVk0FnN6RDQ/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-13 12:34:55 (UTC) — **کانال:** [Aron Jones](https://www.youtube.com/channel/UCdASOy8yZ0kBPBkqdDgKTEA)  
+  **مدت:** حدود 9.4 دقیقه  
+  **عنوان:** [No bad siding joints! Planning for windows with Celect siding.](https://www.youtube.com/watch?v=8XGaD_dzSO0)  
+  ![](https://i.ytimg.com/vi/8XGaD_dzSO0/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-12 13:00:09 (UTC) — **کانال:** [Roju natho](https://www.youtube.com/channel/UCnbTn4fUBmIbSSczwuYOS8Q)  
-  **مدت:** حدود 26.6 دقیقه  
-  **عنوان:** [10 లక్షలతో ఇల్లు కడుతున్నారా? మేస్త్రీ చెప్పిన 15 షాకింగ్ నిజాలు! | House Construction Tips Telugu](https://www.youtube.com/watch?v=WNH54sB1avQ)  
-  ![](https://i.ytimg.com/vi/WNH54sB1avQ/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-13 09:00:06 (UTC) — **کانال:** [家づくり せやま大学【ちょうどいい塩梅の家づくり】](https://www.youtube.com/channel/UCgZJW9LqS4KcC2od16C-Rfw)  
+  **مدت:** حدود 32.0 دقیقه  
+  **عنوان:** [【完全攻略】後悔するキッチン間取り10選｜回遊動線・冷蔵庫の位置・通路幅・ゴミ箱・下がり天井【注文住宅/新築/家づくり】](https://www.youtube.com/watch?v=3pM_inDkcgY)  
+  ![](https://i.ytimg.com/vi/3pM_inDkcgY/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-12 11:30:05 (UTC) — **کانال:** [The Building Whisper](https://www.youtube.com/channel/UCg-CkZ67RpMifSrPMLXj-Xw)  
-  **مدت:** حدود 20.2 دقیقه  
-  **عنوان:** [Why Every Construction Detail Matters | Sahaspur Dalli Site Visit](https://www.youtube.com/watch?v=rCLKh4gEBNU)  
-  ![](https://i.ytimg.com/vi/rCLKh4gEBNU/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-13 04:03:01 (UTC) — **کانال:** [BNI Sunrise Chapter ug](https://www.youtube.com/channel/UCubJHcKFnBeZkGs8DsE8Rqw)  
+  **مدت:** حدود 6.6 دقیقه  
+  **عنوان:** [Angiletti Designs Studio – Turning Your Dream Home into a Plan!](https://www.youtube.com/watch?v=BHRmHP-1Ygs)  
+  ![](https://i.ytimg.com/vi/BHRmHP-1Ygs/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-12 10:31:58 (UTC) — **کانال:** [GetCertPrep](https://www.youtube.com/channel/UC69qrtqI0-NayXIaIM_07EQ)  
-  **مدت:** حدود 40.8 دقیقه  
-  **عنوان:** [CMAA Certified Construction Manager Exam Prep 2027 | Full Study Guide — 6 Sections](https://www.youtube.com/watch?v=5CD4xkqvs-w)  
-  ![](https://i.ytimg.com/vi/5CD4xkqvs-w/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-13 03:30:01 (UTC) — **کانال:** [Archprofile](https://www.youtube.com/channel/UCWuObxT7ZUhVvDDACjZoOvg)  
+  **مدت:** حدود 10.4 دقیقه  
+  **عنوان:** [Ch 10: Bar Charts, Milestones & Line of Balance (LOB) | Project Planning & Scheduling](https://www.youtube.com/watch?v=t85lCG7nrzE)  
+  ![](https://i.ytimg.com/vi/t85lCG7nrzE/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-12 10:00:10 (UTC) — **کانال:** [Shelly's World ](https://www.youtube.com/channel/UCmiSjSC_--p97wRE9NSvCXw)  
-  **مدت:** حدود 27.0 دقیقه  
-  **عنوان:** [WINDOW INSTALLATION DAY! 😍 Kitchen Planning Begins on Our Parents' House!](https://www.youtube.com/watch?v=fUSe8MCtURU)  
-  ![](https://i.ytimg.com/vi/fUSe8MCtURU/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-13 02:38:17 (UTC) — **کانال:** [Countdown & Concrete](https://www.youtube.com/channel/UCcv09onum5HKegluAXIxzUA)  
+  **مدت:** حدود 11.7 دقیقه  
+  **عنوان:** [How Do You Build the Tallest Building in History? #BurjKhalifa #Engineering](https://www.youtube.com/watch?v=7SwMiYZrEgc)  
+  ![](https://i.ytimg.com/vi/7SwMiYZrEgc/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-12 09:00:26 (UTC) — **کانال:** [MX工作室](https://www.youtube.com/channel/UCG_OtKrbZKG_tZ0u7pNQxeQ)  
-  **مدت:** حدود 6.0 دقیقه  
-  **عنوان:** [【星布谷地】岛建规划攻略！功能区怎么规划？动线怎么走？碎石树种陨石别乱用！新手建造攻略 种花 地形编辑 星球建设](https://www.youtube.com/watch?v=bwTtaDx3lYo)  
-  ![](https://i.ytimg.com/vi/bwTtaDx3lYo/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-12 08:02:27 (UTC) — **کانال:** [BuildToon](https://www.youtube.com/channel/UCl7-MtBIsKt4rxHcKYf0cyA)  
-  **مدت:** حدود 5.3 دقیقه  
-  **عنوان:** [Ek Building Kaise Banti Hai? | Foundation to Roof Complete Explained in Hindi | Civil Engineering](https://www.youtube.com/watch?v=-5eYDH68RKU)  
-  ![](https://i.ytimg.com/vi/-5eYDH68RKU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-12 05:47:29 (UTC) — **کانال:** [ACHA GHAR VASTU WALE](https://www.youtube.com/channel/UCqL2r8V4NqXJtMOg7yO90HA)  
-  **مدت:** حدود 8.6 دقیقه  
-  **عنوان:** [40×55 House Plan With Vastu Shastra | घर बनाने से पहले ये 5 बातें जरूर देखें | Ghar Ka Naksha](https://www.youtube.com/watch?v=MqfzhuzUhVw)  
-  ![](https://i.ytimg.com/vi/MqfzhuzUhVw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-12 03:12:48 (UTC) — **کانال:** [Curvatecture](https://www.youtube.com/channel/UCnrUnQU97izEOg1f1docI1Q)  
-  **مدت:** حدود 19.2 دقیقه  
-  **عنوان:** [OFF-GRID PLANNING PERMISSION in AUSTRALIA - Developing my block to live and farm on](https://www.youtube.com/watch?v=PCqg2chR39Y)  
-  ![](https://i.ytimg.com/vi/PCqg2chR39Y/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-12 02:45:07 (UTC) — **کانال:** [Strategic Planner](https://www.youtube.com/channel/UCI2-Cetsf8Mi0fw-KPl0sSg)  
-  **مدت:** حدود 8.5 دقیقه  
-  **عنوان:** [Building Construction Step by Step  High Rise G+P+10 from Drawing to Handover  WBS + Critical Path H](https://www.youtube.com/watch?v=tWYRytKaMMg)  
-  ![](https://i.ytimg.com/vi/tWYRytKaMMg/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-13 00:00:23 (UTC) — **کانال:** [Ahmad Sharifi - Construction Project Management](https://www.youtube.com/channel/UCInLsIXR2fB1YivVFOjX6rA)  
+  **مدت:** حدود 4.3 دقیقه  
+  **عنوان:** [From Empty Lot to Move-In: The Life of a Building Project](https://www.youtube.com/watch?v=pS6fSFGzhwk)  
+  ![](https://i.ytimg.com/vi/pS6fSFGzhwk/hqdefault.jpg)
