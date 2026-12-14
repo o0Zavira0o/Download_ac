@@ -1,6 +1,30 @@
-# Last Run: 2026-12-13 15:43 UTC
+# Last Run: 2026-12-14 06:08 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] Why Didn’t Democrats Try to Impeach President Ronald Reagan in 1987?
+Published: 2026-12-14T05:07:41+00:00
+Link: https://foreignpolicy.com/2026/12/14/ronald-reagan-congress-impeachment-iran-contra/
+---
+[New_Yorker_Magazine] “New Year,” by Kaveh Akbar
+Published: 2026-12-13T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/21/new-year-kaveh-akbar-poem
+---
+[New_Yorker_Magazine] “Ecopoetics,” by Tadeusz Dąbrowski
+Published: 2026-12-13T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/21/ecopoetics-tadeusz-dabrowski-poem
+---
+[New_Yorker_Magazine] Presidential Power After Trump
+Published: 2026-12-13T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/21/presidential-power-after-trump
+---
+[New_Yorker_Magazine] “Beginner,” by Ethan Coen
+Published: 2026-12-13T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/21/beginner-fiction-ethan-coen
+---
+[New_Yorker_Magazine] The Making of Martin Luther King, Jr.,’s Dream
+Published: 2026-12-12T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/21/the-making-of-martin-luther-king-jrs-dream
+---
 [Foreign_Policy] Hacker Exposes Security Flaws in Six Countries’ Immigration Systems
 Published: 2026-12-11T21:35:18+00:00
 Link: https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/
@@ -41,6 +65,10 @@ Link: https://foreignpolicy.com/2026/12/11/trump-xi-g-20-summit-china-chips-nvid
 Published: 2026-12-11T13:00:19+00:00
 Link: https://foreignpolicy.com/2026/12/11/mercosur-south-america-trade-tariffs-brazil-argentina-uruguay/
 ---
+[New_Yorker_Magazine] The Worm Turns—Mostly for the Better—in “Dune: Part Three”
+Published: 2026-12-11T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/21/dune-part-three-movie-review
+---
 [Foreign_Affairs] Israel’s New Foreign Policy Should Start in Syria
 Published: 2026-12-11T09:00:00+00:00
 Link: https://www.foreignaffairs.com/israel/israels-new-foreign-policy-should-start-syria
@@ -56,36 +84,4 @@ Link: https://www.foreignaffairs.com/ukraine/how-ukraine-gained-advantage
 [Foreign_Policy] Saudi Arabia Is Trying Shock Therapy With Iran
 Published: 2026-12-11T07:26:20+00:00
 Link: https://foreignpolicy.com/2026/12/11/saudi-arabia-iran-doha-forum-shock-therapy-detente-rapprochement-houthis/
----
-[Foreign_Policy] An Overcorrection in Miami
-Published: 2026-12-11T05:01:53+00:00
-Link: https://foreignpolicy.com/2026/12/11/g20-summit-united-states-trump-agenda-miami/
----
-[Foreign_Policy] Is Eisenkot the Change Israel Needs?
-Published: 2026-12-10T22:32:49+00:00
-Link: https://foreignpolicy.com/2026/12/10/ehud-olmert-gadi-eisenkot-benjamin-netanyahu-israel-change/
----
-[Foreign_Policy] Gaza Remains in Limbo as Eisenkot Takes Over
-Published: 2026-12-10T22:09:26+00:00
-Link: https://foreignpolicy.com/2026/12/10/eisenkot-government-israel-gaza-netanyahu/
----
-[Foreign_Policy] Eisenkot Forms New Coalition Government in Israel
-Published: 2026-12-10T21:50:25+00:00
-Link: https://foreignpolicy.com/2026/12/10/israel-eisenkot-coalition-government-netanyahu-knesset-vote/
----
-[Foreign_Policy] What Eisenkot Must Do to Repair Relations With the United States
-Published: 2026-12-10T20:31:46+00:00
-Link: https://foreignpolicy.com/2026/12/10/israel-eisenkot-united-states-trump-netanyahu-election-iran/
----
-[Foreign_Policy] Sex, Spies, and ‘The Long Watch’
-Published: 2026-12-10T19:57:35+00:00
-Link: https://foreignpolicy.com/2026/12/10/jensen-huang-nvidia-affair-sex-spies-long-watch/
----
-[Foreign_Policy] To End the Iran War, Congress Needs to Cut Funding for Trump’s Blockade
-Published: 2026-12-10T19:21:22+00:00
-Link: https://foreignpolicy.com/2026/12/10/iran-war-congress-trump-blockade/
----
-[Foreign_Policy] Congress Needs to Hold a Reckoning on USAID’s Destruction
-Published: 2026-12-10T18:08:12+00:00
-Link: https://foreignpolicy.com/2026/12/10/usaid-agencies-trump-investigation-accountability-international-aid/
 ---
