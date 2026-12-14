@@ -1,9 +1,27 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-13T01:02:52Z_
+_آخرین به‌روزرسانی: 2026-12-14T00:43:35Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-13 13:23:53 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [12 Measuring Instruments Every Mechanical Engineer Must Know! | You Will Fail Interview Without This](https://www.youtube.com/watch?v=BMQkCcY2X_o)  
+  ![](https://i.ytimg.com/vi/BMQkCcY2X_o/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-13 10:34:47 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Allen Key And Bolt Size Chart | Hex Key Size For Every Bolt | Must Save This Video](https://www.youtube.com/watch?v=8v4gBnr1en8)  
+  ![](https://i.ytimg.com/vi/8v4gBnr1en8/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-13 03:39:57 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [How To Use Vernier Height Gauge? | Height Measurement | #Shorts](https://www.youtube.com/watch?v=agJjGP6my9k)  
+  ![](https://i.ytimg.com/vi/agJjGP6my9k/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-12 11:39:10 (UTC)  
@@ -68,7 +86,7 @@ _آخرین به‌روزرسانی: 2026-12-13T01:02:52Z_
 
 - **تاریخ انتشار:** 2026-12-09 18:25:13 (UTC)  
   **مدت:** حدود 6.5 دقیقه  
-  **عنوان:** [Top 5+ SolidWorks 2027 Commands Every Beginner Must Know! 🤯 | SolidWorks Tutorial](https://www.youtube.com/watch?v=S_1BcJnv-94)  
+  **عنوان:** [SolidWorks 2027 Tutorial: The Only 5 Commands You Need to Start](https://www.youtube.com/watch?v=S_1BcJnv-94)  
   ![](https://i.ytimg.com/vi/S_1BcJnv-94/hqdefault.jpg)
 
 
@@ -886,21 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-13T01:02:52Z_
   **مدت:** حدود 8.6 دقیقه  
   **عنوان:** [✅How to Design a Steel Frame in SolidWorks in 10 Mins!](https://www.youtube.com/watch?v=-RUKw7LqMyM)  
   ![](https://i.ytimg.com/vi/-RUKw7LqMyM/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-07-30 13:17:53 (UTC)  
-  **مدت:** حدود 4.7 دقیقه  
-  **عنوان:** [SOLIDWORKS Tutorial: How to Model a Z-Bracket with Keyhole Slot (Beginner Exercise)](https://www.youtube.com/watch?v=rrEBIdlnA5s)  
-  ![](https://i.ytimg.com/vi/rrEBIdlnA5s/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-07-29 03:03:40 (UTC)  
-  **مدت:** حدود 7.2 دقیقه  
-  **عنوان:** [Model This Mechanical Part: SOLIDWORKS Weldment Project](https://www.youtube.com/watch?v=dW5-mqU6Ya4)  
-  ![](https://i.ytimg.com/vi/dW5-mqU6Ya4/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-07-17 02:44:58 (UTC)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [✅Lofted Boss Base Vs Shell Command in Solidworks](https://www.youtube.com/watch?v=eahM8L7th_g)  
-  ![](https://i.ytimg.com/vi/eahM8L7th_g/hqdefault.jpg)

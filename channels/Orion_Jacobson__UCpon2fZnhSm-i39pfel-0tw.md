@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Orion Jacobson 
 
-_آخرین به‌روزرسانی: 2026-12-13T01:02:52Z_
+_آخرین به‌روزرسانی: 2026-12-14T00:43:35Z_
 
 
 **لینک استاندارد کانال:** [Orion Jacobson ](https://www.youtube.com/channel/UCpon2fZnhSm-i39pfel-0tw)  
+
+
+- **تاریخ انتشار:** 2026-12-13 01:26:30 (UTC)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [subie is having a bad time #subaru #battery](https://www.youtube.com/watch?v=a2OYPqSPDeo)  
+  ![](https://i.ytimg.com/vi/a2OYPqSPDeo/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-12 02:41:25 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-13T01:02:52Z_
   **مدت:** حدود 0.2 دقیقه  
   **عنوان:** [The only way out is up the hill, please wish me luck #automobile #dangerranger](https://www.youtube.com/watch?v=IAOlWHd5ePs)  
   ![](https://i.ytimg.com/vi/IAOlWHd5ePs/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-12-21 16:17:34 (UTC)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Living life Larry #skiing](https://www.youtube.com/watch?v=dcJPdZ83TcU)  
-  ![](https://i.ytimg.com/vi/dcJPdZ83TcU/hqdefault.jpg)

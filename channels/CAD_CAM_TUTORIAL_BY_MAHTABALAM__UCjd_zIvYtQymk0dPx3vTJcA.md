@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-13T01:02:52Z_
+_آخرین به‌روزرسانی: 2026-12-14T00:43:35Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-13 03:30:27 (UTC)  
+  **مدت:** حدود 27.1 دقیقه  
+  **عنوان:** [SolidWorks Tutorial for beginners-Exercise 266](https://www.youtube.com/watch?v=goceq0ZoNNM)  
+  ![](https://i.ytimg.com/vi/goceq0ZoNNM/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-11 03:30:24 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-13T01:02:52Z_
   **مدت:** حدود 5.9 دقیقه  
   **عنوان:** [Solidworks Projects with CAD CAM TUTORIAL](https://www.youtube.com/watch?v=KbFl9zUl-zA)  
   ![](https://i.ytimg.com/vi/KbFl9zUl-zA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-07-26 19:18:41 (UTC)  
-  **مدت:** حدود 7.7 دقیقه  
-  **عنوان:** [Solidworks tutorial | Spring Ball in Solidworks](https://www.youtube.com/watch?v=vWHfoZomsCw)  
-  ![](https://i.ytimg.com/vi/vWHfoZomsCw/hqdefault.jpg)

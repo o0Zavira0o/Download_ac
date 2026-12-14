@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-13T01:02:52Z_
+_آخرین به‌روزرسانی: 2026-12-14T00:43:35Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-13 18:00:05 (UTC)  
+  **مدت:** حدود 15.1 دقیقه  
+  **عنوان:** [Learn German From The Streets of Munich](https://www.youtube.com/watch?v=sw1QmNncWz4)  
+  ![](https://i.ytimg.com/vi/sw1QmNncWz4/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-12 15:52:21 (UTC)  
@@ -44,7 +50,7 @@ _آخرین به‌روزرسانی: 2026-12-13T01:02:52Z_
 
 - **تاریخ انتشار:** 2026-12-06 18:00:29 (UTC)  
   **مدت:** حدود 14.5 دقیقه  
-  **عنوان:** [Life in the Alps, Austrian Dialect & Local Food](https://www.youtube.com/watch?v=9ckIoiTFgAY)  
+  **عنوان:** [Learn German With Me in the Austrian Alps](https://www.youtube.com/watch?v=9ckIoiTFgAY)  
   ![](https://i.ytimg.com/vi/9ckIoiTFgAY/hqdefault.jpg)
 
 
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-13T01:02:52Z_
   **مدت:** حدود 9.5 دقیقه  
   **عنوان:** [German Slang: Krass + Geil | Easy German 224](https://www.youtube.com/watch?v=lUHCd4QGIho)  
   ![](https://i.ytimg.com/vi/lUHCd4QGIho/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-12-13 18:06:38 (UTC)  
-  **مدت:** حدود 2.4 دقیقه  
-  **عنوان:** [20 Sentences with the Verb "gehen" | Super Easy German (58)](https://www.youtube.com/watch?v=9KnEdS8jYW8)  
-  ![](https://i.ytimg.com/vi/9KnEdS8jYW8/hqdefault.jpg)
