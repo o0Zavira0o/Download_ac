@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-14T00:43:35Z_
+_آخرین به‌روزرسانی: 2026-12-15T06:27:42Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-15 02:31:06 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [How to select the approximate size of a beam?](https://www.youtube.com/watch?v=luc5h-8uItk)  
+  ![](https://i.ytimg.com/vi/luc5h-8uItk/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-14 03:33:11 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [How To Read Vernier Caliper in 10 Seconds! | 99% Students Get This Wrong 😱](https://www.youtube.com/watch?v=xZx6iXXgUzk)  
+  ![](https://i.ytimg.com/vi/xZx6iXXgUzk/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-13 13:23:53 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-14T00:43:35Z_
   **مدت:** حدود 0.1 دقیقه  
   **عنوان:** [✅Scotch Yoke | Simple Mechanical Linkages](https://www.youtube.com/watch?v=CUgPqgJkiKU)  
   ![](https://i.ytimg.com/vi/CUgPqgJkiKU/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-06 11:30:06 (UTC)  
-  **مدت:** حدود 4.2 دقیقه  
-  **عنوان:** [Creating a 3D Nested Geometric Cube in SOLIDWORKS 📐](https://www.youtube.com/watch?v=IJjrfimNojQ)  
-  ![](https://i.ytimg.com/vi/IJjrfimNojQ/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-07-31 13:20:50 (UTC)  
-  **مدت:** حدود 8.6 دقیقه  
-  **عنوان:** [✅How to Design a Steel Frame in SolidWorks in 10 Mins!](https://www.youtube.com/watch?v=-RUKw7LqMyM)  
-  ![](https://i.ytimg.com/vi/-RUKw7LqMyM/hqdefault.jpg)

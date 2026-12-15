@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-14T00:43:35Z_
+_آخرین به‌روزرسانی: 2026-12-15T06:27:42Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-14 10:48:08 (UTC)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Was hast du heute vor?](https://www.youtube.com/watch?v=0diK0cFIhbQ)  
+  ![](https://i.ytimg.com/vi/0diK0cFIhbQ/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-13 18:00:05 (UTC)  
@@ -6452,7 +6458,7 @@ _آخرین به‌روزرسانی: 2026-12-14T00:43:35Z_
 
 - **تاریخ انتشار:** 2022-11-23 18:00:13 (UTC)  
   **مدت:** حدود 11.2 دقیقه  
-  **عنوان:** [How to Build Longer German Sentences with Relative Clauses | Super Easy German 214](https://www.youtube.com/watch?v=XchW3E0kTPk)  
+  **عنوان:** [How to Build Longer German Sentences with Relative Clauses](https://www.youtube.com/watch?v=XchW3E0kTPk)  
   ![](https://i.ytimg.com/vi/XchW3E0kTPk/hqdefault.jpg)
 
 
@@ -7100,7 +7106,7 @@ _آخرین به‌روزرسانی: 2026-12-14T00:43:35Z_
 
 - **تاریخ انتشار:** 2022-03-23 18:00:14 (UTC)  
   **مدت:** حدود 12.5 دقیقه  
-  **عنوان:** [This Trick Helps You Structure German Sentences | Super Easy German 196](https://www.youtube.com/watch?v=Rj2_eX1bFcM)  
+  **عنوان:** [This Trick Helps You Structure German Sentences](https://www.youtube.com/watch?v=Rj2_eX1bFcM)  
   ![](https://i.ytimg.com/vi/Rj2_eX1bFcM/hqdefault.jpg)
 
 
@@ -7814,7 +7820,7 @@ _آخرین به‌روزرسانی: 2026-12-14T00:43:35Z_
 
 - **تاریخ انتشار:** 2021-01-06 18:00:09 (UTC)  
   **مدت:** حدود 7.7 دقیقه  
-  **عنوان:** [20 Useful Sentences For Making Phone Calls In German | Super Easy German (157)](https://www.youtube.com/watch?v=96wZCup1-Ws)  
+  **عنوان:** [20 Useful Sentences For Making Phone Calls In German](https://www.youtube.com/watch?v=96wZCup1-Ws)  
   ![](https://i.ytimg.com/vi/96wZCup1-Ws/hqdefault.jpg)
 
 
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-14T00:43:35Z_
   **مدت:** حدود 10.4 دقیقه  
   **عنوان:** [11 Funny German Expressions Explained | Easy German 225](https://www.youtube.com/watch?v=JBUBvonZNI4)  
   ![](https://i.ytimg.com/vi/JBUBvonZNI4/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-12-17 18:02:21 (UTC)  
-  **مدت:** حدود 9.5 دقیقه  
-  **عنوان:** [German Slang: Krass + Geil | Easy German 224](https://www.youtube.com/watch?v=lUHCd4QGIho)  
-  ![](https://i.ytimg.com/vi/lUHCd4QGIho/hqdefault.jpg)

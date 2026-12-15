@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-14T00:43:35Z_
+_آخرین به‌روزرسانی: 2026-12-15T06:27:42Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-15 03:30:12 (UTC)  
+  **مدت:** حدود 34.1 دقیقه  
+  **عنوان:** [SolidWorks 3D Modeling-Exercise 267 (Lofted Boss/Base, Lofted Cut)](https://www.youtube.com/watch?v=wXGUpkMNhok)  
+  ![](https://i.ytimg.com/vi/wXGUpkMNhok/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-14 03:30:31 (UTC)  
+  **مدت:** حدود 15.6 دقیقه  
+  **عنوان:** [Telephone Receiver 3D Modeling in SolidWorks (Lofted Boss/Base)](https://www.youtube.com/watch?v=K2GxUFCBNB8)  
+  ![](https://i.ytimg.com/vi/K2GxUFCBNB8/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-13 03:30:27 (UTC)  
@@ -8992,15 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-14T00:43:35Z_
   **مدت:** حدود 10.4 دقیقه  
   **عنوان:** [Solidworks Pipe Routing Tutorial](https://www.youtube.com/watch?v=gYHXVACn69g)  
   ![](https://i.ytimg.com/vi/gYHXVACn69g/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-07-30 04:26:26 (UTC)  
-  **مدت:** حدود 19.4 دقیقه  
-  **عنوان:** [Solidworks tutorial | Mold Design in Solidworks | Cavity and Core in Solidworks](https://www.youtube.com/watch?v=Pbr6ynP4Aig)  
-  ![](https://i.ytimg.com/vi/Pbr6ynP4Aig/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-07-27 11:49:01 (UTC)  
-  **مدت:** حدود 5.9 دقیقه  
-  **عنوان:** [Solidworks Projects with CAD CAM TUTORIAL](https://www.youtube.com/watch?v=KbFl9zUl-zA)  
-  ![](https://i.ytimg.com/vi/KbFl9zUl-zA/hqdefault.jpg)
