@@ -1433,7 +1433,12 @@ https://foreignpolicy.com/2026/12/11/news-quiz-trump-demand-afd-germany-iran-shu
 https://foreignpolicy.com/2026/12/11/saudi-arabia-iran-doha-forum-shock-therapy-detente-rapprochement-houthis/
 https://foreignpolicy.com/2026/12/11/trump-xi-g-20-summit-china-chips-nvidia-trade-jensen-huang/
 https://foreignpolicy.com/2026/12/11/us-immigration-policy-population-decline-trump-economy/
+https://foreignpolicy.com/2026/12/14/europe-germany-china-shock-eu-economy-electric-cars-quotas-trade/
+https://foreignpolicy.com/2026/12/14/g20-summit-miami-trump-invites-putin-zelensky-russia-ukraine-ramaphosa/
 https://foreignpolicy.com/2026/12/14/ronald-reagan-congress-impeachment-iran-contra/
+https://foreignpolicy.com/2026/12/14/trump-putin-russia-corruption-diesel-deal/
+https://foreignpolicy.com/2026/12/14/trump-rare-earth-mineral-oversight-scrutiny-economic-headwinds/
+https://foreignpolicy.com/2026/12/14/ukraine-winter-war-russia-attacks-infrastructure-will/
 https://www.foreignaffairs.com/afghanistan/afghanistan-reckoning-carter-malkasian
 https://www.foreignaffairs.com/afghanistan/standing-afghan-women
 https://www.foreignaffairs.com/africa/africa-cant-afford-squander-its-demographic-opportunity
@@ -1441,6 +1446,7 @@ https://www.foreignaffairs.com/africa/can-renewables-industrialize-africa
 https://www.foreignaffairs.com/africa/how-latin-america-cartels-are-infiltrating-africa
 https://www.foreignaffairs.com/africa/two-africas
 https://www.foreignaffairs.com/americas/trump-remaking-latin-america
+https://www.foreignaffairs.com/americas/trumps-hollow-sphere-influence
 https://www.foreignaffairs.com/arctic-antarctic/dangerous-game-arctic
 https://www.foreignaffairs.com/arctic-antarctic/price-arctic-ambition-greenland-iris-ferguson
 https://www.foreignaffairs.com/brazil/brazils-economic-impasse
@@ -1615,6 +1621,7 @@ https://www.foreignaffairs.com/russia/putin-will-turn-cease-fire-weapon
 https://www.foreignaffairs.com/russia/putins-new-hostage-bank
 https://www.foreignaffairs.com/russia/putins-strategy-working
 https://www.foreignaffairs.com/russia/putins-strategy-working-michael-mcfaul
+https://www.foreignaffairs.com/russia/real-purpose-russia-sanctions
 https://www.foreignaffairs.com/russia/russias-hybrid-war-has-entered-dangerous-new-phase
 https://www.foreignaffairs.com/saudi-arabia/looming-nuclear-crisis-gulf
 https://www.foreignaffairs.com/senegal/senegal-brink

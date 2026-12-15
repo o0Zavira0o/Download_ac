@@ -1,6 +1,34 @@
-# Last Run: 2026-12-14 06:08 UTC
+# Last Run: 2026-12-15 04:37 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] Empty Chairs Foster Divisions at G-20
+Published: 2026-12-14T22:08:29+00:00
+Link: https://foreignpolicy.com/2026/12/14/g20-summit-miami-trump-invites-putin-zelensky-russia-ukraine-ramaphosa/
+---
+[Foreign_Policy] Europe’s ‘China Shock’ Is Really a German Malaise
+Published: 2026-12-14T15:26:24+00:00
+Link: https://foreignpolicy.com/2026/12/14/europe-germany-china-shock-eu-economy-electric-cars-quotas-trade/
+---
+[Foreign_Policy] The Winter War Is About Ukraine’s Will
+Published: 2026-12-14T14:19:01+00:00
+Link: https://foreignpolicy.com/2026/12/14/ukraine-winter-war-russia-attacks-infrastructure-will/
+---
+[Foreign_Policy] How Corporate America Is Checking Trump’s Foreign Policy
+Published: 2026-12-14T13:06:24+00:00
+Link: https://foreignpolicy.com/2026/12/14/trump-putin-russia-corruption-diesel-deal/
+---
+[Foreign_Policy] Trump’s Mineral Deals Face the Heat
+Published: 2026-12-14T11:00:46+00:00
+Link: https://foreignpolicy.com/2026/12/14/trump-rare-earth-mineral-oversight-scrutiny-economic-headwinds/
+---
+[Foreign_Affairs] Trump’s Hollow Sphere of Influence
+Published: 2026-12-14T09:00:00+00:00
+Link: https://www.foreignaffairs.com/americas/trumps-hollow-sphere-influence
+---
+[Foreign_Affairs] The Real Purpose of Russia Sanctions
+Published: 2026-12-14T09:00:00+00:00
+Link: https://www.foreignaffairs.com/russia/real-purpose-russia-sanctions
+---
 [Foreign_Policy] Why Didn’t Democrats Try to Impeach President Ronald Reagan in 1987?
 Published: 2026-12-14T05:07:41+00:00
 Link: https://foreignpolicy.com/2026/12/14/ronald-reagan-congress-impeachment-iran-contra/
@@ -24,64 +52,4 @@ Link: https://www.newyorker.com/magazine/2026/12/21/beginner-fiction-ethan-coen
 [New_Yorker_Magazine] The Making of Martin Luther King, Jr.,’s Dream
 Published: 2026-12-12T11:00:00+00:00
 Link: https://www.newyorker.com/magazine/2026/12/21/the-making-of-martin-luther-king-jrs-dream
----
-[Foreign_Policy] Hacker Exposes Security Flaws in Six Countries’ Immigration Systems
-Published: 2026-12-11T21:35:18+00:00
-Link: https://foreignpolicy.com/2026/12/11/cyberattacks-hacker-zveare-security-immigration-data-breach-nigeria-uk/
----
-[Foreign_Policy] The Authoritarian AI Paradox
-Published: 2026-12-11T20:00:12+00:00
-Link: https://foreignpolicy.com/2026/12/11/artificial-intelligence-ai-authoritarian-governments-dictatorship-information-problem/
----
-[Foreign_Policy] Here Comes a ‘Dr. Strangelove’ for AI
-Published: 2026-12-11T19:30:46+00:00
-Link: https://foreignpolicy.com/2026/12/11/artificial-movie-review-film-ai-dr-strangelove/
----
-[Foreign_Policy] What in the World?
-Published: 2026-12-11T19:23:04+00:00
-Link: https://foreignpolicy.com/2026/12/11/news-quiz-trump-demand-afd-germany-iran-shutdown-taliban/
----
-[Foreign_Policy] The Jews Who Rejected Zionism
-Published: 2026-12-11T19:00:34+00:00
-Link: https://foreignpolicy.com/2026/12/11/israel-jews-zionism-bund-orthodox-moser-crabapple/
----
-[Foreign_Policy] Why Declining Immigration Is Bad for America
-Published: 2026-12-11T18:45:48+00:00
-Link: https://foreignpolicy.com/2026/12/11/us-immigration-policy-population-decline-trump-economy/
----
-[Foreign_Policy] Trump Is Turning the Screws on Japan (Again)
-Published: 2026-12-11T18:28:20+00:00
-Link: https://foreignpolicy.com/2026/12/11/japan-us-trump-takaichi-defense-spending-trade-alliance-china/
----
-[Foreign_Policy] Latin America’s Prison Fever Is a Security Risk
-Published: 2026-12-11T17:50:40+00:00
-Link: https://foreignpolicy.com/2026/12/11/latin-america-prisons-crime-ecuador-el-salvador-cecot/
----
-[Foreign_Policy] The Chip Cloud Over Trump and Xi
-Published: 2026-12-11T17:11:14+00:00
-Link: https://foreignpolicy.com/2026/12/11/trump-xi-g-20-summit-china-chips-nvidia-trade-jensen-huang/
----
-[Foreign_Policy] Is Mercosur Unraveling?
-Published: 2026-12-11T13:00:19+00:00
-Link: https://foreignpolicy.com/2026/12/11/mercosur-south-america-trade-tariffs-brazil-argentina-uruguay/
----
-[New_Yorker_Magazine] The Worm Turns—Mostly for the Better—in “Dune: Part Three”
-Published: 2026-12-11T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/21/dune-part-three-movie-review
----
-[Foreign_Affairs] Israel’s New Foreign Policy Should Start in Syria
-Published: 2026-12-11T09:00:00+00:00
-Link: https://www.foreignaffairs.com/israel/israels-new-foreign-policy-should-start-syria
----
-[Foreign_Affairs] What’s Really Wrong With Europe’s Economy
-Published: 2026-12-11T09:00:00+00:00
-Link: https://www.foreignaffairs.com/europe/whats-really-wrong-europes-economy
----
-[Foreign_Affairs] How Ukraine Gained the Advantage
-Published: 2026-12-11T09:00:00+00:00
-Link: https://www.foreignaffairs.com/ukraine/how-ukraine-gained-advantage
----
-[Foreign_Policy] Saudi Arabia Is Trying Shock Therapy With Iran
-Published: 2026-12-11T07:26:20+00:00
-Link: https://foreignpolicy.com/2026/12/11/saudi-arabia-iran-doha-forum-shock-therapy-detente-rapprochement-houthis/
 ---
