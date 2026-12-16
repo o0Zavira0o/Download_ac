@@ -1,6 +1,58 @@
-# Last Run: 2026-12-15 04:37 UTC
+# Last Run: 2026-12-16 02:04 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] Trump, Xi Prepare for High-Stakes Trade Talks
+Published: 2026-12-15T21:33:58+00:00
+Link: https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/
+---
+[Foreign_Policy] Xi Brings His Game Face to G-20 Summit
+Published: 2026-12-15T21:23:08+00:00
+Link: https://foreignpolicy.com/2026/12/15/xi-trump-g20-summit-meeting-us-china-trade/
+---
+[Foreign_Policy] The Tough Prospects for World Peace in 2027
+Published: 2026-12-15T20:51:10+00:00
+Link: https://foreignpolicy.com/2026/12/15/world-peace-war-conflict-2027-realism/
+---
+[Foreign_Policy] The Pipeline Threatening Bosnia
+Published: 2026-12-15T18:08:05+00:00
+Link: https://foreignpolicy.com/2026/12/15/bosnia-pipeline-dodik-putin-trump-property/
+---
+[Foreign_Policy] Where Does Myanmar Stand With ASEAN?
+Published: 2026-12-15T16:51:07+00:00
+Link: https://foreignpolicy.com/2026/12/15/myanmar-asean-engagement-singapore-malaysia-icj-ruling/
+---
+[Foreign_Policy] Trump Wants a Stronger Government in Baghdad to Counter Iran—But It Could Backfire
+Published: 2026-12-15T12:00:43+00:00
+Link: https://foreignpolicy.com/2026/12/15/trump-baghdad-iraq-iran-war-kurds-zaidi/
+---
+[Foreign_Affairs] The World Is Re-Risking
+Published: 2026-12-15T05:00:00+00:00
+Link: https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser
+---
+[Foreign_Affairs] India After America
+Published: 2026-12-15T05:00:00+00:00
+Link: https://www.foreignaffairs.com/india/india-after-america-rao
+---
+[Foreign_Affairs] China’s New World Order
+Published: 2026-12-15T05:00:00+00:00
+Link: https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd
+---
+[Foreign_Affairs] After Populist Economics
+Published: 2026-12-15T05:00:00+00:00
+Link: https://www.foreignaffairs.com/united-states/after-populist-economics-clausing
+---
+[Foreign_Affairs] The End of Lebanon
+Published: 2026-12-15T05:00:00+00:00
+Link: https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya
+---
+[Foreign_Affairs] “Thinking Through the China Problem”
+Published: 2026-12-15T05:00:00+00:00
+Link: https://www.foreignaffairs.com/the-back-page/thinking-through-china-problem
+---
+[Foreign_Affairs] The Age of Great-Power Dysfunction
+Published: 2026-12-15T05:00:00+00:00
+Link: https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands
+---
 [Foreign_Policy] Empty Chairs Foster Divisions at G-20
 Published: 2026-12-14T22:08:29+00:00
 Link: https://foreignpolicy.com/2026/12/14/g20-summit-miami-trump-invites-putin-zelensky-russia-ukraine-ramaphosa/
@@ -48,8 +100,4 @@ Link: https://www.newyorker.com/magazine/2026/12/21/presidential-power-after-tru
 [New_Yorker_Magazine] “Beginner,” by Ethan Coen
 Published: 2026-12-13T11:00:00+00:00
 Link: https://www.newyorker.com/magazine/2026/12/21/beginner-fiction-ethan-coen
----
-[New_Yorker_Magazine] The Making of Martin Luther King, Jr.,’s Dream
-Published: 2026-12-12T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/21/the-making-of-martin-luther-king-jrs-dream
 ---

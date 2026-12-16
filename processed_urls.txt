@@ -1439,6 +1439,12 @@ https://foreignpolicy.com/2026/12/14/ronald-reagan-congress-impeachment-iran-con
 https://foreignpolicy.com/2026/12/14/trump-putin-russia-corruption-diesel-deal/
 https://foreignpolicy.com/2026/12/14/trump-rare-earth-mineral-oversight-scrutiny-economic-headwinds/
 https://foreignpolicy.com/2026/12/14/ukraine-winter-war-russia-attacks-infrastructure-will/
+https://foreignpolicy.com/2026/12/15/bosnia-pipeline-dodik-putin-trump-property/
+https://foreignpolicy.com/2026/12/15/myanmar-asean-engagement-singapore-malaysia-icj-ruling/
+https://foreignpolicy.com/2026/12/15/trump-baghdad-iraq-iran-war-kurds-zaidi/
+https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/
+https://foreignpolicy.com/2026/12/15/world-peace-war-conflict-2027-realism/
+https://foreignpolicy.com/2026/12/15/xi-trump-g20-summit-meeting-us-china-trade/
 https://www.foreignaffairs.com/afghanistan/afghanistan-reckoning-carter-malkasian
 https://www.foreignaffairs.com/afghanistan/standing-afghan-women
 https://www.foreignaffairs.com/africa/africa-cant-afford-squander-its-demographic-opportunity
@@ -1472,6 +1478,7 @@ https://www.foreignaffairs.com/china/chinas-hunger-games
 https://www.foreignaffairs.com/china/chinas-legal-weapon
 https://www.foreignaffairs.com/china/chinas-long-twilight-carl-minzner
 https://www.foreignaffairs.com/china/chinas-moment-weakness
+https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd
 https://www.foreignaffairs.com/china/chinas-next-frontier
 https://www.foreignaffairs.com/china/chinas-next-play-south-china-sea
 https://www.foreignaffairs.com/china/chinas-purges-are-working-designed
@@ -1539,6 +1546,7 @@ https://www.foreignaffairs.com/france/how-france-falls-far-right
 https://www.foreignaffairs.com/hungary/how-beat-autocrat
 https://www.foreignaffairs.com/hungary/orbans-fall-and-europes-rise
 https://www.foreignaffairs.com/india/democratic-reckoning-india
+https://www.foreignaffairs.com/india/india-after-america-rao
 https://www.foreignaffairs.com/india/india-sticking-america-now
 https://www.foreignaffairs.com/india/indias-democratic-reckoning
 https://www.foreignaffairs.com/india/why-next-india-pakistan-war-will-escalate
@@ -1590,6 +1598,7 @@ https://www.foreignaffairs.com/japan/japan-giving-united-states-chance-asia
 https://www.foreignaffairs.com/japan/japans-point-no-return
 https://www.foreignaffairs.com/japan/return-japanese-hard-power
 https://www.foreignaffairs.com/latin-america/two-shocks-upending-latin-america
+https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya
 https://www.foreignaffairs.com/libya/libyas-false-peace
 https://www.foreignaffairs.com/mexico/why-mexicos-cartels-are-so-hard-defeat
 https://www.foreignaffairs.com/middle-east/impossible-middle-east
@@ -1642,6 +1651,7 @@ https://www.foreignaffairs.com/taiwan/war-china-might-choose
 https://www.foreignaffairs.com/thailand/end-thailands-long-stalemate
 https://www.foreignaffairs.com/the-back-page/earth-satellites-and-foreign-policy
 https://www.foreignaffairs.com/the-back-page/strategy-terrorism
+https://www.foreignaffairs.com/the-back-page/thinking-through-china-problem
 https://www.foreignaffairs.com/turkey/fantasy-turkish-middle-east
 https://www.foreignaffairs.com/turkey/iran-wars-threat-turkey
 https://www.foreignaffairs.com/turkey/turkeys-quiet-realignment
@@ -1664,6 +1674,8 @@ https://www.foreignaffairs.com/united-kingdom/new-prime-minister-same-problem
 https://www.foreignaffairs.com/united-nations/shrink
 https://www.foreignaffairs.com/united-states/abandoned-order-world-mark-leonard
 https://www.foreignaffairs.com/united-states/after-american-primacy
+https://www.foreignaffairs.com/united-states/after-populist-economics-clausing
+https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands
 https://www.foreignaffairs.com/united-states/ai-and-new-age-bioweapons-sherwood-randall
 https://www.foreignaffairs.com/united-states/ai-autocrat
 https://www.foreignaffairs.com/united-states/ai-choice-imas-el-erian-manyika
@@ -1805,6 +1817,7 @@ https://www.foreignaffairs.com/united-states/why-iran-escalates
 https://www.foreignaffairs.com/united-states/why-saudi-arabia-cant-defend-itself
 https://www.foreignaffairs.com/united-states/why-we-should-fight-kori-schake
 https://www.foreignaffairs.com/united-states/world-giving-america
+https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser
 https://www.foreignaffairs.com/us-chinese-relations/false-promise-us-china-stability
 https://www.foreignaffairs.com/venezuela/americas-bad-bargain-venezuela
 https://www.foreignaffairs.com/war-iran/when-cease-fire-really-stalemate
