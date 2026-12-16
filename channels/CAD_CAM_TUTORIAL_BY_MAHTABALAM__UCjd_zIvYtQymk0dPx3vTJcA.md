@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-15T06:27:42Z_
+_آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-16 03:30:07 (UTC)  
+  **مدت:** حدود 20.4 دقیقه  
+  **عنوان:** [SolidWorks tutorial for beginners-Exercise 268](https://www.youtube.com/watch?v=lTNx13dLglA)  
+  ![](https://i.ytimg.com/vi/lTNx13dLglA/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-15 03:30:12 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-15T06:27:42Z_
   **مدت:** حدود 18.1 دقیقه  
   **عنوان:** [Solidworks tutorial | design of Reamer in Solidworks](https://www.youtube.com/watch?v=pgOl2McpW4o)  
   ![](https://i.ytimg.com/vi/pgOl2McpW4o/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-07-30 19:11:11 (UTC)  
-  **مدت:** حدود 10.4 دقیقه  
-  **عنوان:** [Solidworks Pipe Routing Tutorial](https://www.youtube.com/watch?v=gYHXVACn69g)  
-  ![](https://i.ytimg.com/vi/gYHXVACn69g/hqdefault.jpg)

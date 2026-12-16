@@ -1,9 +1,27 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-15T06:27:42Z_
+_آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-16 04:07:36 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Dial Gauge Parts Name! | 9 Parts Explained in 10 Seconds | ITI / Diploma / SSC JE 😱](https://www.youtube.com/watch?v=Am5Me6lJoZo)  
+  ![](https://i.ytimg.com/vi/Am5Me6lJoZo/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-15 13:04:02 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Can You Read This Vernier Caliper? 😱 | 99% FAIL | ITI Quiz](https://www.youtube.com/watch?v=eY9j7Yq6iqY)  
+  ![](https://i.ytimg.com/vi/eY9j7Yq6iqY/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-15 07:49:46 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Vernier Caliper Reading Trick | Bolt Size Challenge | Engineering Design](https://www.youtube.com/watch?v=BDmvPlwOyS0)  
+  ![](https://i.ytimg.com/vi/BDmvPlwOyS0/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-15 02:31:06 (UTC)  
@@ -886,21 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-15T06:27:42Z_
   **مدت:** حدود 0.1 دقیقه  
   **عنوان:** [✅How a Cam and Sine Mechanism Works! ⚙️ #shorts](https://www.youtube.com/watch?v=4VggmvdQw8o)  
   ![](https://i.ytimg.com/vi/4VggmvdQw8o/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-11 12:30:25 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [✅Spherical Coulisse Mechanism](https://www.youtube.com/watch?v=aUlnYlBLyTA)  
-  ![](https://i.ytimg.com/vi/aUlnYlBLyTA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-10 12:44:28 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [✅90% of people can't name this mechanism! 🤔👇](https://www.youtube.com/watch?v=6Cix8QIXLUI)  
-  ![](https://i.ytimg.com/vi/6Cix8QIXLUI/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-09 13:02:36 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [✅Scotch Yoke | Simple Mechanical Linkages](https://www.youtube.com/watch?v=CUgPqgJkiKU)  
-  ![](https://i.ytimg.com/vi/CUgPqgJkiKU/hqdefault.jpg)

@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال nanoCADcom
 
-_آخرین به‌روزرسانی: 2026-12-15T06:27:42Z_
+_آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
 
 
 **لینک استاندارد کانال:** [nanoCADcom](https://www.youtube.com/channel/UCPnGEuRnpS1evWl39UKjXFQ)  
+
+
+- **تاریخ انتشار:** 2026-12-15 13:30:02 (UTC)  
+  **مدت:** حدود 5.1 دقیقه  
+  **عنوان:** [3D Hacks in nanoCAD Boost Productivity with 5 Tips](https://www.youtube.com/watch?v=VzVrSCSLTks)  
+  ![](https://i.ytimg.com/vi/VzVrSCSLTks/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-08 09:12:08 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-15T06:27:42Z_
   **مدت:** حدود 5.6 دقیقه  
   **عنوان:** [Understanding Text Styles and Justification - Lesson 26](https://www.youtube.com/watch?v=148Oj0WixMM)  
   ![](https://i.ytimg.com/vi/148Oj0WixMM/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2020-06-02 09:58:56 (UTC)  
-  **مدت:** حدود 4.9 دقیقه  
-  **عنوان:** [Writing with MText - Lesson 25](https://www.youtube.com/watch?v=B5PdNO6Emdo)  
-  ![](https://i.ytimg.com/vi/B5PdNO6Emdo/hqdefault.jpg)

@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Malviya CAD Solution
 
-_آخرین به‌روزرسانی: 2026-12-15T06:27:42Z_
+_آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
 
 
 **لینک استاندارد کانال:** [Malviya CAD Solution](https://www.youtube.com/channel/UCDS54PfYTOOgOSexAYc9qbw)  
+
+
+- **تاریخ انتشار:** 2026-12-16 03:49:06 (UTC)  
+  **مدت:** حدود 19.1 دقیقه  
+  **عنوان:** [Solidworks drawing tutorial | How to create isometric drawing with full dimensions in solidworks](https://www.youtube.com/watch?v=wi1UXfWER4w)  
+  ![](https://i.ytimg.com/vi/wi1UXfWER4w/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-10 15:36:42 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-15T06:27:42Z_
   **مدت:** حدود 1.6 دقیقه  
   **عنوان:** [How to apply face fillet in solidworks 😀#shorts #ytshorts #solidworks #cad #malviyacadsolution](https://www.youtube.com/watch?v=OTvLj1EV8dg)  
   ![](https://i.ytimg.com/vi/OTvLj1EV8dg/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-01-06 16:27:39 (UTC)  
-  **مدت:** حدود 1.9 دقیقه  
-  **عنوان:** [How to export dxf file in solidworks 😀 #ytshorts #shorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=P5qNu6UJBaM)  
-  ![](https://i.ytimg.com/vi/P5qNu6UJBaM/hqdefault.jpg)

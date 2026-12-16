@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-15T06:27:42Z_
+_آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-15 18:17:27 (UTC)  
+  **مدت:** حدود 1.1 دقیقه  
+  **عنوان:** [Das erste Easy German Video 🌟](https://www.youtube.com/watch?v=1MsuOjz9qa4)  
+  ![](https://i.ytimg.com/vi/1MsuOjz9qa4/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-14 10:48:08 (UTC)  
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-15T06:27:42Z_
   **مدت:** حدود 4.0 دقیقه  
   **عنوان:** [We will be traveling to Vietnam 😊](https://www.youtube.com/watch?v=G1K-WtNsi6k)  
   ![](https://i.ytimg.com/vi/G1K-WtNsi6k/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-12-24 17:51:47 (UTC)  
-  **مدت:** حدود 10.4 دقیقه  
-  **عنوان:** [11 Funny German Expressions Explained | Easy German 225](https://www.youtube.com/watch?v=JBUBvonZNI4)  
-  ![](https://i.ytimg.com/vi/JBUBvonZNI4/hqdefault.jpg)

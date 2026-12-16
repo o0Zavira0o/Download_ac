@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال SolidWorks With Aryan Fallahi
 
-_آخرین به‌روزرسانی: 2026-12-15T06:27:42Z_
+_آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
 
 
 **لینک استاندارد کانال:** [SolidWorks With Aryan Fallahi](https://www.youtube.com/channel/UCRmLnVaHsSAH0HkXfeoxG6w)  
+
+
+- **تاریخ انتشار:** 2026-12-15 16:45:50 (UTC)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Protect this egg, win $7000 - Episode 2 Tomorrow](https://www.youtube.com/watch?v=_yVaHCkFv18)  
+  ![](https://i.ytimg.com/vi/_yVaHCkFv18/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-15 13:54:35 (UTC)  
+  **مدت:** حدود 0.0 دقیقه  
+  **عنوان:** [Protect the Egg, Win $7,000](https://www.youtube.com/watch?v=iSaNNrQABN0)  
+  ![](https://i.ytimg.com/vi/iSaNNrQABN0/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-08 18:00:35 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-15T06:27:42Z_
   **مدت:** حدود 1.0 دقیقه  
   **عنوان:** [SOLIDWORKS Intersect Tip #solidworks2023](https://www.youtube.com/watch?v=HEv0SnrUTkI)  
   ![](https://i.ytimg.com/vi/HEv0SnrUTkI/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2023-11-17 21:08:36 (UTC)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [SOLIDWORKS - Copy with Mates - Assembly #solidworks2023](https://www.youtube.com/watch?v=8zzv8LJSK_M)  
-  ![](https://i.ytimg.com/vi/8zzv8LJSK_M/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2023-11-14 23:00:36 (UTC)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [How to assemble a chain in SOLIDWORKS #solidworks](https://www.youtube.com/watch?v=suexBLfbjG4)  
-  ![](https://i.ytimg.com/vi/suexBLfbjG4/hqdefault.jpg)
