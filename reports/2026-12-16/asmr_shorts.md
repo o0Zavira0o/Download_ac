@@ -1,1208 +1,1238 @@
 # ویدیوهای ASMR — ویدیوهای کوتاه (Shorts، کمتر از 60 ثانیه)
 
-_بازه‌ی جستجو: ۲۴ ساعت گذشته تا 2026-12-16T03:49:15Z_
+_بازه‌ی جستجو: ۲۴ ساعت گذشته تا 2026-12-16T19:01:06Z_
 
-- **تاریخ انتشار:** 2026-12-16 03:30:30 (UTC) — **کانال:** [MEHBUB ASMR](https://www.youtube.com/channel/UCmHt2XTljGVR3A8XV7xoMCQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Let the magical sounds relax your mind. Enjoyfoilvideo❤ #FoilASMR #Foil #ASMR #Satisfying #Relaxing](https://www.youtube.com/watch?v=SyYlyxEqHk8)  
-  ![](https://i.ytimg.com/vi/SyYlyxEqHk8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 03:19:21 (UTC) — **کانال:** [Keeruhh ASMR ](https://www.youtube.com/channel/UCO26VbfoBDcjakEvmrkjIjw)  
+- **تاریخ انتشار:** 2026-12-16 18:12:26 (UTC) — **کانال:** [Satisfying Grains](https://www.youtube.com/channel/UC1PxH_oaVbKxqmiU1FtlWEg)  
   **مدت:** حدود 0.0 دقیقه  
-  **عنوان:** [🔴ASMR BUT ONLY FOR COOL PPL](https://www.youtube.com/watch?v=u5mjf2cSQEY)  
-  ![](https://i.ytimg.com/vi/u5mjf2cSQEY/hqdefault.jpg?v=6b2203ad)
+  **عنوان:** [LIVE 118 🔴: Lentils & Rice Sorting ASMR | Chopstick Sound | No Talking](https://www.youtube.com/watch?v=OXF1DzpecW0)  
+  ![](https://i.ytimg.com/vi/OXF1DzpecW0/hqdefault.jpg?v=6b22d4b6)
 
-- **تاریخ انتشار:** 2026-12-16 03:03:06 (UTC) — **کانال:** [ApronW](https://www.youtube.com/channel/UC2M9thZTAcjupzysQjHWiMA)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Cozy Winter Camping in Heavy Snow ❄️ (ASMR, No Talking)](https://www.youtube.com/watch?v=pUPubEzTBBI)  
-  ![](https://i.ytimg.com/vi/pUPubEzTBBI/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 18:10:54 (UTC) — **کانال:** [SHAZZAD](https://www.youtube.com/channel/UCZ02Pd9pARJhTtid9Wr2iUw)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Oddly Satisfying Blue Sand Texture ASMR | No Talking Relaxation](https://www.youtube.com/watch?v=y_8n--dvMUg)  
+  ![](https://i.ytimg.com/vi/y_8n--dvMUg/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-16 03:00:19 (UTC) — **کانال:** [Best Relaxing Videos](https://www.youtube.com/channel/UCd4u6EVAiPPmVM9vfh9hSTA)  
-  **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [Matcha Texture ASMR – No Talking](https://www.youtube.com/watch?v=rRdaPTAGevY)  
-  ![](https://i.ytimg.com/vi/rRdaPTAGevY/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 18:00:21 (UTC) — **کانال:** [Quiet Kitchen Home](https://www.youtube.com/channel/UCdFoS0KXGgWy1tJyhOrQI_A)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Tidy Cutlery Drawer Reset ✨ No Talking #shorts](https://www.youtube.com/watch?v=lelrkDpeqes)  
+  ![](https://i.ytimg.com/vi/lelrkDpeqes/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-16 03:00:05 (UTC) — **کانال:** [トレンチライフ](https://www.youtube.com/channel/UCnUrlinawmkNf4YkH3XLm2w)  
-  **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [ASMRは難しいっす！なっちゃんの挑戦 #車好き #音フェチ](https://www.youtube.com/watch?v=TvDtSPh1Uhg)  
-  ![](https://i.ytimg.com/vi/TvDtSPh1Uhg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 02:55:36 (UTC) — **کانال:** [Relaxation & Sleep Focus](https://www.youtube.com/channel/UC0sVALY4VmBQ4DTTl-HR02Q)  
+- **تاریخ انتشار:** 2026-12-16 17:59:33 (UTC) — **کانال:** [AwanZada ASMR](https://www.youtube.com/channel/UCzSNR853ELMakbmyKkI7Vsg)  
   **مدت:** حدود 0.0 دقیقه  
-  **عنوان:** [Rice Sorting ASMR 38 - Relaxation & Sleep Focus!](https://www.youtube.com/watch?v=PdFNiqMRFoM)  
-  ![](https://i.ytimg.com/vi/PdFNiqMRFoM/hqdefault.jpg?v=6b21fde9)
+  **عنوان:** [AwanZada ASMR is live](https://www.youtube.com/watch?v=MI0-qk2la60)  
+  ![](https://i.ytimg.com/vi/MI0-qk2la60/hqdefault.jpg?v=6b22d199)
 
-- **تاریخ انتشار:** 2026-12-16 02:46:01 (UTC) — **کانال:** [★ngel](https://www.youtube.com/channel/UCUnY3aapDpe6hWiU-8iIVCw)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Asmr emoji food |#eatingsounds #mukbang #food #asmr #fyp @DangbeeEATING.](https://www.youtube.com/watch?v=2TKtIyuvXKw)  
-  ![](https://i.ytimg.com/vi/2TKtIyuvXKw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 02:45:11 (UTC) — **کانال:** [zxr dipankar](https://www.youtube.com/channel/UC-JNnBZBESAL2SBIsHx79jA)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Random Pink Food ASMR Mukbang #3 🌸🦑💋 #shorts #mukbang #asmr #eating](https://www.youtube.com/watch?v=9jDSn9Og-R0)  
-  ![](https://i.ytimg.com/vi/9jDSn9Og-R0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 02:45:08 (UTC) — **کانال:** [Oddly Satisfying Chocolate ](https://www.youtube.com/channel/UCxq35ry2DYpmLOkuK--SGvA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Popular Gummy Candy & Jelly Sweets 🌈 No Talking ASMR #shorts #chocolate #satisfying #asmr](https://www.youtube.com/watch?v=_-FiSPd6inM)  
-  ![](https://i.ytimg.com/vi/_-FiSPd6inM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 02:39:35 (UTC) — **کانال:** [Kavya’s mini kitchen](https://www.youtube.com/channel/UC73Ruk1PDTvWvjxwfIL1eZQ)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [🔪 Satisfying Miniature Vegetable Chopping ASMR](https://www.youtube.com/watch?v=m694YCj_PTw)  
-  ![](https://i.ytimg.com/vi/m694YCj_PTw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 02:37:51 (UTC) — **کانال:** [Loisa ASMR 🌙](https://www.youtube.com/channel/UCWMM-Agj4-zUbQMHqRT08AQ)  
-  **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [How many did I get right? Be honest 😌 #asmr #asmrsounds #sleep #relax](https://www.youtube.com/watch?v=-DtdQ4vf82c)  
-  ![](https://i.ytimg.com/vi/-DtdQ4vf82c/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 02:30:33 (UTC) — **کانال:** [5-Minute Experiments](https://www.youtube.com/channel/UC-ozHO1FxFRKS2QTyZuXJXQ)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Amazing Colorful 3D Tetris #shorts #asmr #satisfyingvideos](https://www.youtube.com/watch?v=z2xcNwy1MVM)  
-  ![](https://i.ytimg.com/vi/z2xcNwy1MVM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 02:23:23 (UTC) — **کانال:** [Marbles Beads Satisfying](https://www.youtube.com/channel/UCVWrfH7BtbEWEwBn5FLbwHA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Satisfying Unspilling Blue Pink Yellow Beads ASMR 🩷✨💙 (Reverse Video)](https://www.youtube.com/watch?v=9R5OyZEOKkc)  
-  ![](https://i.ytimg.com/vi/9R5OyZEOKkc/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 02:19:48 (UTC) — **کانال:** [Tadka 🍕🍟 Kitchen ](https://www.youtube.com/channel/UCU77rr9hF7GXSp54qlJVm5A)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [World's Tiniest Cheesy Masala Maggi ASMR! 🍜🧀🔥 No Talking Miniature Cooking #shorts #tadkakitchen](https://www.youtube.com/watch?v=jQHL6PwiYZo)  
-  ![](https://i.ytimg.com/vi/jQHL6PwiYZo/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 02:11:27 (UTC) — **کانال:** [Tiny World Tale](https://www.youtube.com/channel/UCsmWI44mI5QTkzTPGDY71Zg)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🥣 ASMR Satisfying: Cascading Ceramic Beads #shorts #asmr](https://www.youtube.com/watch?v=atRhXjqA6Gw)  
-  ![](https://i.ytimg.com/vi/atRhXjqA6Gw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 02:05:59 (UTC) — **کانال:** [DarTak_ASMR](https://www.youtube.com/channel/UCslQw8YTX8Ow89GvUw1wVug)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Satisfying Cooking ASMR — Wagyu, Tuna, Syrup & Bread](https://www.youtube.com/watch?v=5Dz_tsSrFAE)  
-  ![](https://i.ytimg.com/vi/5Dz_tsSrFAE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 02:00:38 (UTC) — **کانال:** [Grains Calm ASMR](https://www.youtube.com/channel/UCwR2G-7BPoG-5wKAZEyXV0Q)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Shorts 64 : 🌾 Lentils & Rice Sorting ASMR | Chopstick Sound | No Talking #shorts](https://www.youtube.com/watch?v=vVDPhLDaLXg)  
-  ![](https://i.ytimg.com/vi/vVDPhLDaLXg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 02:00:30 (UTC) — **کانال:** [M3T83OR GAM3PLAY](https://www.youtube.com/channel/UC-3AeQ5Ru1E421BBHC4W75w)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** ["I Guess He's Not Talking Now" 💀🍗 GTA 6 #shorts #gta6 #ps5](https://www.youtube.com/watch?v=Xxf78ew8vQw)  
-  ![](https://i.ytimg.com/vi/Xxf78ew8vQw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 02:00:06 (UTC) — **کانال:** [RAVI ASMR](https://www.youtube.com/channel/UCjb91i2bJi09bikIORAR-NQ)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [😱 Satisfying Dal & Rice Sorting ASMR 🥢 | Relaxing Sounds | No Talking #ASMR](https://www.youtube.com/watch?v=pkW4ZWIMg4Q)  
-  ![](https://i.ytimg.com/vi/pkW4ZWIMg4Q/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:47:36 (UTC) — **کانال:** [Evimiz Vlog ](https://www.youtube.com/channel/UCjBpHKyPXgRefOQFheR0n4w)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [#asmr #mcdonalds #homealone](https://www.youtube.com/watch?v=qgniLbniI0s)  
-  ![](https://i.ytimg.com/vi/qgniLbniI0s/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:45:19 (UTC) — **کانال:** [Anshu fruit cut ](https://www.youtube.com/channel/UChZznUpup46n4LK1ywBWWOQ)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [satisfying ASMR Fruit Cutting 🍉🤤 | Relaxing Crunchy Sounds | No Talking #shorts](https://www.youtube.com/watch?v=3YOVRmgUYfI)  
-  ![](https://i.ytimg.com/vi/3YOVRmgUYfI/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:40:33 (UTC) — **کانال:** [Lara Sand Art](https://www.youtube.com/channel/UC4OY7uoE_kce9UugqmDFXag)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Most Satisfying ⚒️ Sand Cake Breaking Relaxing ASMR Multiple Sand  #shorts #youtube #viral](https://www.youtube.com/watch?v=kR85zeoj1cA)  
-  ![](https://i.ytimg.com/vi/kR85zeoj1cA/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:40:24 (UTC) — **کانال:** [Zuvi Sand Art](https://www.youtube.com/channel/UC5886Lan9uYi49fhta3Cblg)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [Most Satisfying ⚒️ Sand Cake Breaking Relaxing ASMR Multiple Sand  #shorts #youtube #viral](https://www.youtube.com/watch?v=spB8DmhwIVU)  
-  ![](https://i.ytimg.com/vi/spB8DmhwIVU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:40:23 (UTC) — **کانال:** [Gris Asmr](https://www.youtube.com/channel/UCcE-tbOwfmSq1c45e2KiiPw)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [Asmr si digo tu nombre te suscribes #asmr #asmrvisual #asmrwhisper #susurros #relax #viralshort #fyp](https://www.youtube.com/watch?v=gGPBpRzbqoQ)  
-  ![](https://i.ytimg.com/vi/gGPBpRzbqoQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:33:53 (UTC) — **کانال:** [SACHI TV](https://www.youtube.com/channel/UCjvjMwsnG0ELuY8gmhApO5w)  
+- **تاریخ انتشار:** 2026-12-16 17:59:04 (UTC) — **کانال:** [Asmr Golden Mix](https://www.youtube.com/channel/UCdVMH4FuScyGUpVseQCXv-Q)  
   **مدت:** حدود 0.0 دقیقه  
-  **عنوان:** [RAW EGG PEELING LIVE](https://www.youtube.com/watch?v=OPmwi2zmCdA)  
-  ![](https://i.ytimg.com/vi/OPmwi2zmCdA/hqdefault.jpg?v=6b21eb0f)
+  **عنوان:** [Satisfying ASMR Live #asmr #shorts #satisfying #oddlysatisfying](https://www.youtube.com/watch?v=6EEqsc2xFK8)  
+  ![](https://i.ytimg.com/vi/6EEqsc2xFK8/hqdefault.jpg?v=6b22d1af)
 
-- **تاریخ انتشار:** 2026-12-16 01:30:28 (UTC) — **کانال:** [SANAEdits 1M](https://www.youtube.com/channel/UC8B-tcYodkUSP6VlqKJeJqQ)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [1M Kinder Joy Chocolate Egg Surprise 😍🥚 | Satisfying Opening ASMR 🍫 #shorts #viral @SANAEdits 1M](https://www.youtube.com/watch?v=yOL-5Fo23I0)  
-  ![](https://i.ytimg.com/vi/yOL-5Fo23I0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:25:57 (UTC) — **کانال:** [Zero](https://www.youtube.com/channel/UC2Jjd04akwnyjVkb502nE0g)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [​Separating Mixed Grains & Whole Spices — Calm No-Talking ASMR #asmr #rice #satisfying](https://www.youtube.com/watch?v=Xyf4bRcko8E)  
-  ![](https://i.ytimg.com/vi/Xyf4bRcko8E/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:24:14 (UTC) — **کانال:** [Razan Mtz](https://www.youtube.com/channel/UCcAVFXc-FbsDV-SLYsSzihA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [No talking, just pure nighttime relaxation. 🌙 #sleepasmr #waxpeeling #notalking #calm #satisfying](https://www.youtube.com/watch?v=V4iynA-XyAw)  
-  ![](https://i.ytimg.com/vi/V4iynA-XyAw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:11:16 (UTC) — **کانال:** [AsmrBriJolie](https://www.youtube.com/channel/UCt30dwDjyquTkICd_sa36OA)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [i WASN’T expecting that 🤯😌 #asmr #explore #satisfying](https://www.youtube.com/watch?v=Nwb4JCo7EZg)  
-  ![](https://i.ytimg.com/vi/Nwb4JCo7EZg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:09:18 (UTC) — **کانال:** [Aylaa Diary](https://www.youtube.com/channel/UC3sQgeQLjBJ_q3bUzpwFa6g)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Satisfying Unboxing Super Mario Bros | Review ASMR Mario Compilation](https://www.youtube.com/watch?v=xkZuYVuliE4)  
-  ![](https://i.ytimg.com/vi/xkZuYVuliE4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:08:20 (UTC) — **کانال:** [Elora Diary](https://www.youtube.com/channel/UCslJ4dh4MdBlej7IW9TA99Q)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Satisfying Unboxing Super Mario Bros | Review ASMR Mario Compilation](https://www.youtube.com/watch?v=6J1OQE96Deg)  
-  ![](https://i.ytimg.com/vi/6J1OQE96Deg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:06:33 (UTC) — **کانال:** [Wina Diary](https://www.youtube.com/channel/UChgTO-6R0cQJjXZJY8BxOMg)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Satisfying Unboxing Super Mario Bros | Review ASMR Mario Compilation](https://www.youtube.com/watch?v=ZkJHyZnActQ)  
-  ![](https://i.ytimg.com/vi/ZkJHyZnActQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:04:10 (UTC) — **کانال:** [Hikmah Yuktin](https://www.youtube.com/channel/UCzqHi8FaIpzIbQFOk5PlaJA)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [No music, no talking…#PureASMR #RubberTree #SatisfyingSounds #NaturalSounds #ASMRRelaxation](https://www.youtube.com/watch?v=w9xXv8aJMr8)  
-  ![](https://i.ytimg.com/vi/w9xXv8aJMr8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:01:18 (UTC) — **کانال:** [OgBrentBTAGaming](https://www.youtube.com/channel/UCfw8sJrkhdiDOaUAF6v8Wmg)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [#gta #gta6 #rockstargames #viral #gaming #likeandsubscribe No talking Just Sliding🤫](https://www.youtube.com/watch?v=mkd2DOK4nBw)  
-  ![](https://i.ytimg.com/vi/mkd2DOK4nBw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:00:36 (UTC) — **کانال:** [Crunchy Bites ASMR](https://www.youtube.com/channel/UC6cYRdBB4Oj-tXMrkUIOveA)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Spicy Korean Fire Noodles Crunch ASMR 🌶️🎧 No Talking](https://www.youtube.com/watch?v=1Jwp00vvp34)  
-  ![](https://i.ytimg.com/vi/1Jwp00vvp34/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:00:27 (UTC) — **کانال:** [Bridgett Val](https://www.youtube.com/channel/UC4JqMpJhQy394aPUVpyVlcQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [The sound of a clean start. #wax #asmr #decompress #clean #start #fresh](https://www.youtube.com/watch?v=X3cApKGd6b8)  
-  ![](https://i.ytimg.com/vi/X3cApKGd6b8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:00:21 (UTC) — **کانال:** [SimuLab](https://www.youtube.com/channel/UCqkinAEpDZ7wL981xzPtyhw)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [1 to 1,000 Cuts Rainbow Bismuth Crystal ASMR 🌈🔪 #shorts #asmr](https://www.youtube.com/watch?v=kuZsLXytoxY)  
-  ![](https://i.ytimg.com/vi/kuZsLXytoxY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 01:00:20 (UTC) — **کانال:** [Asmr Experiment](https://www.youtube.com/channel/UCsEKtCA_VBdg6FvjLW7m7Fg)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [ASMR for Deep Sleep in 10 Minutes 😴 (99% Fall Asleep)](https://www.youtube.com/watch?v=NoUNNxOyLl0)  
-  ![](https://i.ytimg.com/vi/NoUNNxOyLl0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 00:30:15 (UTC) — **کانال:** [Sazqi Toys](https://www.youtube.com/channel/UCu-sPSyTXv8GLP3uZKdInnw)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Surprise Dumpling Blind Box ASMR Unboxing | No Talking #shorts](https://www.youtube.com/watch?v=hyNEW4OnWlo)  
-  ![](https://i.ytimg.com/vi/hyNEW4OnWlo/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 00:20:36 (UTC) — **کانال:** [Yoo Asmr](https://www.youtube.com/channel/UCYW5v7AHpfiRKQRig6g-I1w)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Gatorade + Milk in a Unique Glass | No Talking ASMR](https://www.youtube.com/watch?v=W2-aW8UlGS8)  
-  ![](https://i.ytimg.com/vi/W2-aW8UlGS8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 00:17:03 (UTC) — **کانال:** [Rainfold Camp](https://www.youtube.com/channel/UC4Vtju4HFT59Hv910DcOBAQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [A Forest Walk to a Quiet Seat by the Lake | No Talking #shorts](https://www.youtube.com/watch?v=KDfcrv3lUL4)  
-  ![](https://i.ytimg.com/vi/KDfcrv3lUL4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 00:12:42 (UTC) — **کانال:** [StoryRush1267](https://www.youtube.com/channel/UCphaM_48MVa__NrrftycSog)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [NO PHONES, NO GAMES, NO TALKING?! 😭Would you survive in this classroom?YES OR NO? 👇#roblox #shorts](https://www.youtube.com/watch?v=4wZhibniF50)  
-  ![](https://i.ytimg.com/vi/4wZhibniF50/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 00:09:55 (UTC) — **کانال:** [ASMRVISORA](https://www.youtube.com/channel/UCmzLLpyjvOlKSyVG0PVLr1Q)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [ASMR Toy Story Advent Calendar Unboxing | Relaxing Sounds, No Talking #toystory #asmr](https://www.youtube.com/watch?v=CtDU2I1KVvc)  
-  ![](https://i.ytimg.com/vi/CtDU2I1KVvc/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 00:05:09 (UTC) — **کانال:** [Wifiwoo](https://www.youtube.com/channel/UCBL0H-S50ogbRC1eCoKmn5A)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [10-second videos, no face, no talking. Here's how it works](https://www.youtube.com/watch?v=yszHbogAA68)  
-  ![](https://i.ytimg.com/vi/yszHbogAA68/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 00:00:33 (UTC) — **کانال:** [pure crunch](https://www.youtube.com/channel/UCDN7RZBsDjV72oWi1UmSJHg)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Wafer Roll ASMR  No Talking (No Music) #Shorts](https://www.youtube.com/watch?v=vx5I51faRg0)  
-  ![](https://i.ytimg.com/vi/vx5I51faRg0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 00:00:25 (UTC) — **کانال:** [aLustyCrustacean](https://www.youtube.com/channel/UCduVyxDmm9tS0XI28iVFihA)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [The most satisfying 3D print I’ve ever made #asmr #3dprinting](https://www.youtube.com/watch?v=AC8Z-Y5D8H4)  
-  ![](https://i.ytimg.com/vi/AC8Z-Y5D8H4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 00:00:21 (UTC) — **کانال:** [VB Texture ASMR](https://www.youtube.com/channel/UCgrkMHbomfJUr6Ixu_uYGlw)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Festive ASMR Triggers: Foam, Tape & Rocking Horse (No Talking) #ASMR #Shorts](https://www.youtube.com/watch?v=TBNqqRYmFGQ)  
-  ![](https://i.ytimg.com/vi/TBNqqRYmFGQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 00:00:10 (UTC) — **کانال:** [Acalma Aí ASMR](https://www.youtube.com/channel/UCI6P-AW6Zw57pRO4j6QEW5g)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🍓 ASMR DE MORANGO DE VIDRO ✨ | GLASS STRAWBERRY ASMR 💗🎧](https://www.youtube.com/watch?v=PWKL4HcWKL4)  
-  ![](https://i.ytimg.com/vi/PWKL4HcWKL4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 23:57:12 (UTC) — **کانال:** [Chandan__Yadav](https://www.youtube.com/channel/UCnLo6m8RypcK3rvuzKHdl9A)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🥣 Satisfying Ceramic Bead Cascade ASMR](https://www.youtube.com/watch?v=JzTDR2lA32E)  
-  ![](https://i.ytimg.com/vi/JzTDR2lA32E/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 23:10:48 (UTC) — **کانال:** [Jack and Lily](https://www.youtube.com/channel/UCdg9vgVDc_-J37X-bmDVTuQ)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Fixing a Broken Vintage Chair | No Talking Woodworking ASMR](https://www.youtube.com/watch?v=aBWgy_XwEOA)  
-  ![](https://i.ytimg.com/vi/aBWgy_XwEOA/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 23:06:55 (UTC) — **کانال:** [Relaxing ASMR](https://www.youtube.com/channel/UCAcDi61WIgf5J9ghhn-tsDw)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Satisfying Crunch: Sesame Bread & Feta ASMR (No Talking)](https://www.youtube.com/watch?v=qxogOdJaiEI)  
-  ![](https://i.ytimg.com/vi/qxogOdJaiEI/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 23:01:06 (UTC) — **کانال:** [Pink Serenity ASMR](https://www.youtube.com/channel/UCSlMH-S_ZZT0vSUzHAIoXNQ)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Popping Pink Bubble Wrap + Glitter Nails ASMR 🫧🩷 No Talking #asmr #pinkasmr #bubblewrap #satisfyin](https://www.youtube.com/watch?v=5ko3yT1HFRA)  
-  ![](https://i.ytimg.com/vi/5ko3yT1HFRA/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 23:00:23 (UTC) — **کانال:** [Rainbow Sand ASMR Official](https://www.youtube.com/channel/UCrETwRtG59F1YzKhYdDab9g)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Christmas Honeycomb ASMR 🍯 Satisfying Crunchy Honey | No Talking](https://www.youtube.com/watch?v=rBJatiU2pzk)  
-  ![](https://i.ytimg.com/vi/rBJatiU2pzk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 23:00:19 (UTC) — **کانال:** [danmehtube](https://www.youtube.com/channel/UCyYWxZZZSMfhA0yXi3XVkdQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [BATTERY 🪫🔋 #asmr #satisfying #fun](https://www.youtube.com/watch?v=S6IWyZG_8nQ)  
-  ![](https://i.ytimg.com/vi/S6IWyZG_8nQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 23:00:18 (UTC) — **کانال:** [Crystal Slice ASMR](https://www.youtube.com/channel/UCsWnBUle7CurmBoiFwtBuog)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Glass Dragon Fruit Cutting ASMR for Sleep 😴 🐉 No Talking, Satisfying Sounds to Fall Asleep #shorts](https://www.youtube.com/watch?v=rhY13eN2ehI)  
-  ![](https://i.ytimg.com/vi/rhY13eN2ehI/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 23:00:11 (UTC) — **کانال:** [Cars Toy ASMR](https://www.youtube.com/channel/UCRygfJb7SkT5-ehKeMYs5Og)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Organizing ASMR Lightning McQueen | No Talking #shorts #cars #satisfying #tomica #unboxing](https://www.youtube.com/watch?v=S9DlUCHlFrk)  
-  ![](https://i.ytimg.com/vi/S9DlUCHlFrk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 23:00:01 (UTC) — **کانال:** [คุณยายหลุยส์](https://www.youtube.com/channel/UCekqIhqwcWxpg12oSSBnxjg)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [พิมสุขกี่โมง #asmr #disney #asmr #disney #lifeisbutadream #food](https://www.youtube.com/watch?v=rXMIRwUJAlE)  
-  ![](https://i.ytimg.com/vi/rXMIRwUJAlE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 22:33:43 (UTC) — **کانال:** [gumoochie](https://www.youtube.com/channel/UC_jxlZOv3N2bBwkj2ezPvew)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [hey, don't say that! #asmr #connections](https://www.youtube.com/watch?v=8h__sZgu2p8)  
-  ![](https://i.ytimg.com/vi/8h__sZgu2p8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 22:00:38 (UTC) — **کانال:** [NamizzyTV Games](https://www.youtube.com/channel/UC85JdOnIpBBYZ5g5DJ-VU5Q)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Aint no time for talking Mendez #grandtheftauto6](https://www.youtube.com/watch?v=F4fhRhU3QwE)  
-  ![](https://i.ytimg.com/vi/F4fhRhU3QwE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 22:00:38 (UTC) — **کانال:** [TeacherExamHQ](https://www.youtube.com/channel/UCDavzV3WaanABNgM04D7v8Q)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Praxis practice test at home: no talking | Teacher Reflex](https://www.youtube.com/watch?v=f1QvQkGuvNE)  
-  ![](https://i.ytimg.com/vi/f1QvQkGuvNE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 22:00:25 (UTC) — **کانال:** [Senesenes Garan](https://www.youtube.com/channel/UCdmgZ5RkuO5coD-WZiPjgvg)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Gentle peeling sounds wash away your anxiety. ☁️ #asmr #waxjugasmr #notalking #anxietyrelief #soft](https://www.youtube.com/watch?v=4I-zsc2OQpw)  
-  ![](https://i.ytimg.com/vi/4I-zsc2OQpw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 22:00:01 (UTC) — **کانال:** [Cozy Paint Room | Paint by Numbers ASMR](https://www.youtube.com/channel/UCVu9EpdGl2BRI0qyfOK_IXA)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [Warm Tones, Calm Mind 🍂 Paint by Numbers ASMR (No Talking) #shorts](https://www.youtube.com/watch?v=vzrjCbeeZHg)  
-  ![](https://i.ytimg.com/vi/vzrjCbeeZHg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 21:35:34 (UTC) — **کانال:** [LittleTingle](https://www.youtube.com/channel/UCkDCFl-mx2FykYf2h-CUOOw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Tracing ASMR Guess the Word✒️ Random Satisfying No talking #shorts  #notalking #asmr  #tracing](https://www.youtube.com/watch?v=H5VRPagB_MU)  
-  ![](https://i.ytimg.com/vi/H5VRPagB_MU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 21:32:22 (UTC) — **کانال:** [Emily Askin](https://www.youtube.com/channel/UCgrPjre5JS5KG9VdM2PkhgA)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [*ASMR* FONDUE RESTOCK! #asmr #restock #fondue #chocolate #chocolatefondue #snacks #snacktray](https://www.youtube.com/watch?v=6kpKRVJI0JE)  
-  ![](https://i.ytimg.com/vi/6kpKRVJI0JE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 21:26:25 (UTC) — **کانال:** [hibarbiegirls ASMR](https://www.youtube.com/channel/UClw5MyyRXAgpnyC3HyhpSCA)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [ASMR ADVENT DAY 15 🐬🌺🐚 ZARA LARSSON POP REVEAL BARBIE #asmr](https://www.youtube.com/watch?v=Z04irg0t4fM)  
-  ![](https://i.ytimg.com/vi/Z04irg0t4fM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 21:14:41 (UTC) — **کانال:** [The Halim](https://www.youtube.com/channel/UCewfjAhogdfSYMwaeJXv4iw)  
-  **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [Lentils & Rice Sorting ASMR |Chopstick Sounds (No Talking)](https://www.youtube.com/watch?v=DWT2AZqhDDQ)  
-  ![](https://i.ytimg.com/vi/DWT2AZqhDDQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 21:12:26 (UTC) — **کانال:** [Razan Mtz](https://www.youtube.com/channel/UCcAVFXc-FbsDV-SLYsSzihA)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [No talking, just pure nighttime relaxation. 🌙 #sleepasmr #waxpeeling #notalking #calm #satisfying](https://www.youtube.com/watch?v=ZlpBBZPinb4)  
-  ![](https://i.ytimg.com/vi/ZlpBBZPinb4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 21:09:14 (UTC) — **کانال:** [Gris Asmr](https://www.youtube.com/channel/UCcE-tbOwfmSq1c45e2KiiPw)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Asmr te canto una canción para que te duermas #asmr #asmrvisual #asmrwhisper #relax #viralshort #fyp](https://www.youtube.com/watch?v=AJBhRq-24No)  
-  ![](https://i.ytimg.com/vi/AJBhRq-24No/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 21:00:16 (UTC) — **کانال:** [Rest & Relax](https://www.youtube.com/channel/UCJRKMrYySoIJ8KEQTKtqKCw)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Skirting board by the plug socket – no talking cleaning ASMR](https://www.youtube.com/watch?v=0ZiUhrOCLfU)  
-  ![](https://i.ytimg.com/vi/0ZiUhrOCLfU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 21:00:10 (UTC) — **کانال:** [Mari Velours](https://www.youtube.com/channel/UCEqtvRqpNq29hGmXYptZxEQ)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Concert Night Smokey Eye 🖤 Silent GRWM, No Talking](https://www.youtube.com/watch?v=Jq2-rJOgBUc)  
-  ![](https://i.ytimg.com/vi/Jq2-rJOgBUc/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 21:00:06 (UTC) — **کانال:** [Jojo's ASMR](https://www.youtube.com/channel/UCjyi6by44TTH0j_U3vXEGpA)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [trying the “coconut crack” trigger! 🥥 #asmr](https://www.youtube.com/watch?v=DteEDDtdOhk)  
-  ![](https://i.ytimg.com/vi/DteEDDtdOhk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 21:00:03 (UTC) — **کانال:** [WoodTap ASMR](https://www.youtube.com/channel/UCLd6lViqWAGyK42F-k0YSZA)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Gentle Wooden Taps ASMR Calming Color Sort | No Talking](https://www.youtube.com/watch?v=QKgy9eeIPDw)  
-  ![](https://i.ytimg.com/vi/QKgy9eeIPDw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 20:55:38 (UTC) — **کانال:** [Quiet Transformations ASMR](https://www.youtube.com/channel/UCOyXjvUtx3uFmEBP8Uu1zvw)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [The Amber Lock | No Talking ASMR](https://www.youtube.com/watch?v=sTbICHuMGeg)  
-  ![](https://i.ytimg.com/vi/sTbICHuMGeg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 20:47:19 (UTC) — **کانال:** [Layna’s Toys](https://www.youtube.com/channel/UCa9M_l2nO6L8M2o4qMPkgDg)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Omg I wouldn’t react like that!😱 #asmr #slime #fidget #needoh #squishy #fidgettoys #toys](https://www.youtube.com/watch?v=24FQYuOCigk)  
-  ![](https://i.ytimg.com/vi/24FQYuOCigk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 20:36:22 (UTC) — **کانال:** [Quietude ASMR](https://www.youtube.com/channel/UCD2NXaApgceJyb6fNt3NdYA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [One More Brush Before Bed 🌙 ASMR No Talking](https://www.youtube.com/watch?v=UtmPB5vFe7c)  
-  ![](https://i.ytimg.com/vi/UtmPB5vFe7c/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 20:16:25 (UTC) — **کانال:** [Sophi waxcraft](https://www.youtube.com/channel/UCKuoIO5f-ObTfnnvlOWfO1w)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Crisp Wax Scraping ASMR 💚 💙 🧡 💛 (No Talking)​#asmr #waxasmr #satisfying #oddlysatisfying #craftasmr](https://www.youtube.com/watch?v=8HBgkBu_IY0)  
-  ![](https://i.ytimg.com/vi/8HBgkBu_IY0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 20:15:27 (UTC) — **کانال:** [Bibi the Builder](https://www.youtube.com/channel/UClqZX3ooxcYcdguK-SnGZXA)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Bibi Builds a Tiny Swiss Village 🦫 | Cozy Miniature ASMR (No Talking)](https://www.youtube.com/watch?v=VrjdnXL_P0Y)  
-  ![](https://i.ytimg.com/vi/VrjdnXL_P0Y/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 20:00:57 (UTC) — **کانال:** [Rai Master Official](https://www.youtube.com/channel/UC4cp_hS67Qod9W9dl1L20gQ)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [No Talking. Just Acting! 🎄 100 Christmas Charades Cards #Shorts](https://www.youtube.com/watch?v=IA59Re7d9Hs)  
-  ![](https://i.ytimg.com/vi/IA59Re7d9Hs/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 20:00:21 (UTC) — **کانال:** [[ASMR] Quiet Mind](https://www.youtube.com/channel/UCpJRGSItyBal1klZtsJcrYQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Meteorite ASMR 🎧 No Talking for Deep Sleep](https://www.youtube.com/watch?v=5zKpT_jPUl4)  
-  ![](https://i.ytimg.com/vi/5zKpT_jPUl4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 19:54:34 (UTC) — **کانال:** [Noctiva ASMR](https://www.youtube.com/channel/UCNMCNL0CAw12V7zz-jswqAA)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Satisfying Soap Cutting ASMR 🧼 | No Talking](https://www.youtube.com/watch?v=obNIWrQX1dk)  
-  ![](https://i.ytimg.com/vi/obNIWrQX1dk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 19:43:55 (UTC) — **کانال:** [ANDrea](https://www.youtube.com/channel/UCZfErS43KEJCm8pAPz0jq8g)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Christmas Magic ASMR ✨ No Talking, Just Relaxation](https://www.youtube.com/watch?v=fHibjASlZPM)  
-  ![](https://i.ytimg.com/vi/fHibjASlZPM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 19:36:15 (UTC) — **کانال:** [Charles Visual Studio](https://www.youtube.com/channel/UCIZ9WcPN3r6Nu52QUvHzxhg)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Soap Opening | Noise ASMR | Satisfying Video | ASMR No talking 🧼🩷 #meditation #Relax #asmr](https://www.youtube.com/watch?v=RcK_bPIqgko)  
-  ![](https://i.ytimg.com/vi/RcK_bPIqgko/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 19:34:24 (UTC) — **کانال:** [Francis Jackson](https://www.youtube.com/channel/UC-sldNVXmLKtXecck51xi8A)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [Text To Speech 🍰 ASMR Cake Storytime @alfredolarin #cake #asmr #story #fyp #gracioso #risas](https://www.youtube.com/watch?v=VVDSmdRSxzw)  
-  ![](https://i.ytimg.com/vi/VVDSmdRSxzw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 19:32:34 (UTC) — **کانال:** [PAPRYL | The Recipe Is on the Paper](https://www.youtube.com/channel/UCDuod104AhOq7G1nHIBSksQ)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Ravioli… without boiling water? 👀 #cooking #easyrecipe #asmr #papryl](https://www.youtube.com/watch?v=yMWfZ-NCKR0)  
-  ![](https://i.ytimg.com/vi/yMWfZ-NCKR0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 19:15:24 (UTC) — **کانال:** [CheonsaASMR](https://www.youtube.com/channel/UChZGg1LXFwt-YylzAXOzvvA)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [❄️ASMR❄️Unboxing du calendrier squishy J-15 ! #asmr #christmas #noel](https://www.youtube.com/watch?v=JezpimjwC5w)  
-  ![](https://i.ytimg.com/vi/JezpimjwC5w/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 19:07:10 (UTC) — **کانال:** [Lume & Layer](https://www.youtube.com/channel/UCV2pYb293u6y1kSDD8aaU3g)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [I 3D Printed the COOLEST RPM Gauge Key Holder! 🏎️🔑#3dprinting #asmr #satisfying](https://www.youtube.com/watch?v=mBWC0foneBI)  
-  ![](https://i.ytimg.com/vi/mBWC0foneBI/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 19:04:10 (UTC) — **کانال:** [Contractor Breakthrough Painting](https://www.youtube.com/channel/UC8F1uZ5vN9L-URhoxhXAqwg)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [No Talking, Just the Work: Wide Roller Painter POV | Interior Painting in Chagrin Falls, OH](https://www.youtube.com/watch?v=ebj6HvzF7G4)  
-  ![](https://i.ytimg.com/vi/ebj6HvzF7G4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 19:01:00 (UTC) — **کانال:** [Lastaaii](https://www.youtube.com/channel/UCU8uyVAkM0etB7iFd0tZ91Q)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🍍 Satisfying ASMR Slicing of a Microbead Pineapple #asmr #cuttingfruit #shorts](https://www.youtube.com/watch?v=GOmU51FoC8g)  
-  ![](https://i.ytimg.com/vi/GOmU51FoC8g/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 19:00:17 (UTC) — **کانال:** [Food Factory ASMR](https://www.youtube.com/channel/UCXfURmz2Y22k004QgZp999w)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Oreo & Hazelnut Spread ASMR Shake 🍪🍫 | #shorts #asmr](https://www.youtube.com/watch?v=Y1PttjnekVM)  
-  ![](https://i.ytimg.com/vi/Y1PttjnekVM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 19:00:12 (UTC) — **کانال:** [Rainbow Sand ASMR Official](https://www.youtube.com/channel/UCrETwRtG59F1YzKhYdDab9g)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Crystal White Roses ASMR ❄️ Satisfying Glass Flowers | No Talking](https://www.youtube.com/watch?v=0RZ8WrqTUSI)  
-  ![](https://i.ytimg.com/vi/0RZ8WrqTUSI/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:58:39 (UTC) — **کانال:** [CANDY CHUPPA](https://www.youtube.com/channel/UCA2CwgOlGMVwPKUkgVVx98A)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Melting Twix Caramel Drip ASMR 🍫🍪 (No Talking) #shorts](https://www.youtube.com/watch?v=Zd7bGdmxiaE)  
-  ![](https://i.ytimg.com/vi/Zd7bGdmxiaE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:47:13 (UTC) — **کانال:** [Mimi Blox](https://www.youtube.com/channel/UCkEaz7j0yUouMRSeav5TmmA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [100 Tree Cookies Chain Reaction ASMR ⚡😱 #roblox #shorts #stealanegg #usa](https://www.youtube.com/watch?v=pdPGx6AhXKo)  
-  ![](https://i.ytimg.com/vi/pdPGx6AhXKo/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:47:07 (UTC) — **کانال:** [gaeun](https://www.youtube.com/channel/UC-zfUskZ_AcoKGuwvxSGpMA)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [my quiet night skincare routine (no talking) | skincare asmr](https://www.youtube.com/watch?v=x7Ok9h4SVEc)  
-  ![](https://i.ytimg.com/vi/x7Ok9h4SVEc/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:34:23 (UTC) — **کانال:** [SIPOLOGY ASMR](https://www.youtube.com/channel/UCcsBAD1GQzJG9IjgTl4kNuA)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [ASMR Raspberry Lemon Cocktail 🍋 Smirnoff Ice | No Talking 🍹🤤👌](https://www.youtube.com/watch?v=VS4fU9320gA)  
-  ![](https://i.ytimg.com/vi/VS4fU9320gA/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:30:34 (UTC) — **کانال:** [Big Dude Golf Shorts](https://www.youtube.com/channel/UCLyTM6Q3zHddjLSnh5EKUgA)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [The Golf Shot That Broke My No-Talking Rule #Shorts](https://www.youtube.com/watch?v=Pganzsux1nI)  
-  ![](https://i.ytimg.com/vi/Pganzsux1nI/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:29:12 (UTC) — **کانال:** [Anime Food World](https://www.youtube.com/channel/UCSlzwv3lAgZ-WN6hvslUzwQ)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Steamed Garlic Herb Buns (Bao) | Calm Solo Anime Cooking ASMR (No Talking) #animecooking](https://www.youtube.com/watch?v=4228KRlFeSY)  
-  ![](https://i.ytimg.com/vi/4228KRlFeSY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:15:13 (UTC) — **کانال:** [Silent Screen](https://www.youtube.com/channel/UCLtrwAOTbUV90hmpSQk_E_w)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Remove Any Object in Photopea (No Talking)](https://www.youtube.com/watch?v=S67MZH_pULg)  
-  ![](https://i.ytimg.com/vi/S67MZH_pULg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:15:07 (UTC) — **کانال:** [Candy Crinkle ASMR ](https://www.youtube.com/channel/UC7uvvV6Pwxv42mjvjggSx2w)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Orbit Gum Unboxing ASMR ✨ Crinkle, Tap & Open Sounds No Talking #asmr #asmrsleep #shorts](https://www.youtube.com/watch?v=Of5xoDiVSTU)  
-  ![](https://i.ytimg.com/vi/Of5xoDiVSTU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:12:36 (UTC) — **کانال:** [Max Unbox](https://www.youtube.com/channel/UC4OPlRUh8az0fKG4bTxmDFA)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Chose a black pencil ✏️](https://www.youtube.com/watch?v=qSobXr4tD6w)  
-  ![](https://i.ytimg.com/vi/qSobXr4tD6w/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:08:46 (UTC) — **کانال:** [Toy Cut World](https://www.youtube.com/channel/UC8DSwJ6QjLLPLmXXBnuK8Ow)  
+- **تاریخ انتشار:** 2026-12-16 17:58:42 (UTC) — **کانال:** [Satisfying ASMR Studio](https://www.youtube.com/channel/UCl-o7VAXH_-xFYZlIGwN9oQ)  
   **مدت:** حدود 0.0 دقیقه  
-  **عنوان:** [Pure Crispy Toy Fruit & Pizza Cutting ASMR (No Talking) 🍓🍉🍍🥭](https://www.youtube.com/watch?v=2e1T_vP2aO8)  
-  ![](https://i.ytimg.com/vi/2e1T_vP2aO8/hqdefault.jpg?v=6b2206d7)
+  **عنوان:** [LIVE 🎈 Satisfying Balloon Pumping ASMR | Colorful Balloons & Relaxing Sounds](https://www.youtube.com/watch?v=TrDl8quy4X8)  
+  ![](https://i.ytimg.com/vi/TrDl8quy4X8/hqdefault.jpg?v=6b22d181)
 
-- **تاریخ انتشار:** 2026-12-15 18:08:38 (UTC) — **کانال:** [CRYSTAL FRUIT ASMR](https://www.youtube.com/channel/UCwB2-Zv9pO8tpw05Uslwpzg)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Satisfying Glass Watermelon ASMR | No Talking 🍉💎](https://www.youtube.com/watch?v=44rTbEw0UrI)  
-  ![](https://i.ytimg.com/vi/44rTbEw0UrI/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:06:51 (UTC) — **کانال:** [Hands of Asia](https://www.youtube.com/channel/UCYFgtqIfgxCiL9Z1ZHjj7OA)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Soft Bristles on Star Anise | No Talking ASMR](https://www.youtube.com/watch?v=dschLijpW7w)  
-  ![](https://i.ytimg.com/vi/dschLijpW7w/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:00:38 (UTC) — **کانال:** [SuckItUp](https://www.youtube.com/channel/UCgRtlvaN6Oqb7uV9PbyScFw)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Yellow VS Orange🍊💛 fluffy lines vacuuming😍 #asmr #satisfying #art #shorts #vita](https://www.youtube.com/watch?v=Cb0lWQVODRs)  
-  ![](https://i.ytimg.com/vi/Cb0lWQVODRs/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:00:38 (UTC) — **کانال:** [Cooking ASMR AI](https://www.youtube.com/channel/UCWp9eYqbyGF8YNTok0tOftw)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Indonesian Seblak (Spicy viral)  ASMR Cooking | No Talking ✨ #shorts  #asmr  #cookingvideo](https://www.youtube.com/watch?v=OG0I3BUeNdc)  
-  ![](https://i.ytimg.com/vi/OG0I3BUeNdc/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:00:31 (UTC) — **کانال:** [Candy Ball Trucks](https://www.youtube.com/channel/UChyUxIBMZ3Q2vNv70O71XEw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🩷 ASMR Orbit Gum Opening Soft Sounds (No Talking) #shorts #gum #orbit](https://www.youtube.com/watch?v=QKoTWr9KeOo)  
-  ![](https://i.ytimg.com/vi/QKoTWr9KeOo/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:00:29 (UTC) — **کانال:** [flavia nogueira](https://www.youtube.com/channel/UCkk0F9rAttbZ_kts_z9Ldig)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Cozy Evening Home Reset 🌙 No Talking #shorts](https://www.youtube.com/watch?v=IxL27Nk2Wiw)  
-  ![](https://i.ytimg.com/vi/IxL27Nk2Wiw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:00:29 (UTC) — **کانال:** [OMG Mode](https://www.youtube.com/channel/UCiuny2KIs-sIxN_wchcC6iw)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Unboxing the Black iPhone 18 Pro Max 🖤 No Talking | ASMR #Shorts](https://www.youtube.com/watch?v=y1Iz7IQzsuc)  
-  ![](https://i.ytimg.com/vi/y1Iz7IQzsuc/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:00:25 (UTC) — **کانال:** [Era Calm Ambient ](https://www.youtube.com/channel/UCx0NIN5VlQ_wkTCZwgmTTBQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [No talking, just pure nature & culture 🍃🏔️ #shorts #asmr #nature](https://www.youtube.com/watch?v=OqYRCRljn8c)  
-  ![](https://i.ytimg.com/vi/OqYRCRljn8c/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:00:18 (UTC) — **کانال:** [Hn Asmr](https://www.youtube.com/channel/UCJTOaa3JzqxDIvOPQC3lBsw)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Soothing Magnetic Board Drawing ASMR ✨ No Talking | Oddly Satisfying Sounds 🎧#asmr #shorts](https://www.youtube.com/watch?v=rvOrNJEYjmI)  
-  ![](https://i.ytimg.com/vi/rvOrNJEYjmI/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:00:12 (UTC) — **کانال:** [Mangamelo ASMR](https://www.youtube.com/channel/UCPoCHW1gmNi9mSx7Gu2Swtg)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [ASMR No Talking 😴 Ice Crushing Triggers for Deep Sleep #asmr #shorts](https://www.youtube.com/watch?v=ilym67sat7g)  
-  ![](https://i.ytimg.com/vi/ilym67sat7g/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:00:07 (UTC) — **کانال:** [Manna for Your ASMR](https://www.youtube.com/channel/UC3JBKlyn1oD1pQh0X0zy2gQ)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [🎧 No Talking ASMR 🥝🍌 Long Kiwi & Banana Gummy Candy! | Soft Chewing Sounds #shorts #asmr](https://www.youtube.com/watch?v=espKMhsz_vM)  
-  ![](https://i.ytimg.com/vi/espKMhsz_vM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:58:02 (UTC) — **کانال:** [Zup ASMR](https://www.youtube.com/channel/UCDUNS1wsgjWz-o4cZmhUhKA)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [🔥🤣 KINETIC SAND ADVENTURE  ASMR #shorts#live#stream#no talking](https://www.youtube.com/watch?v=Gl6Ro6SadFk)  
-  ![](https://i.ytimg.com/vi/Gl6Ro6SadFk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:56:50 (UTC) — **کانال:** [Iiris Nik ](https://www.youtube.com/channel/UCWtQbbolXC-4Owwb4s-fmHg)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [asmr after ballet routine 🤍🩰 #asmr #ballet #cleangirl #afterballet #pinterestaesthetic](https://www.youtube.com/watch?v=sPar6lAURyE)  
-  ![](https://i.ytimg.com/vi/sPar6lAURyE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:56:26 (UTC) — **کانال:** [Loffredo Bassler](https://www.youtube.com/channel/UC3hmz_lKn92M5eq3Fcs4fpg)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Watch the edge lift. #asmr #satisfying #shortvideo #wax #peeling #oddlysatisfying](https://www.youtube.com/watch?v=7ragC02oWAI)  
-  ![](https://i.ytimg.com/vi/7ragC02oWAI/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:32:42 (UTC) — **کانال:** [Tadka 🍕🍟 Kitchen ](https://www.youtube.com/channel/UCU77rr9hF7GXSp54qlJVm5A)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [World's Tiniest Cheesy Pav Bhaji ASMR! 🧈🧀 No Talking Miniature Street Food #shorts #miniaturecooking](https://www.youtube.com/watch?v=SWPmd8o7R7M)  
-  ![](https://i.ytimg.com/vi/SWPmd8o7R7M/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:30:39 (UTC) — **کانال:** [Fraly ASMR ](https://www.youtube.com/channel/UCCiCorq4TrDMaBG70l202cQ)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [ASMR • AVEC LES 5 DERNIERS EMOJI QUE J'AI UTILISER DANS MON TELEPHONE !  #asmrfrançais #asmr](https://www.youtube.com/watch?v=oFGBvSzjdwU)  
-  ![](https://i.ytimg.com/vi/oFGBvSzjdwU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:30:35 (UTC) — **کانال:** [Random Unboxing Videos](https://www.youtube.com/channel/UCllRoRpaA4O2hUc5CvP-BpQ)  
-  **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [Asus Vivobook Go E510 Unboxing (No Talking)](https://www.youtube.com/watch?v=ZpPSVnsGntU)  
-  ![](https://i.ytimg.com/vi/ZpPSVnsGntU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:23:22 (UTC) — **کانال:** [Roxane ASMR](https://www.youtube.com/channel/UCch2QsWwwdRaLcAGWEUBRhw)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [The sounds of Kyoto 🍡 #asmr #relax #triggersforsleep](https://www.youtube.com/watch?v=JOQeBT5seZg)  
-  ![](https://i.ytimg.com/vi/JOQeBT5seZg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:15:38 (UTC) — **کانال:** [Relax Satisfying ma](https://www.youtube.com/channel/UCpilzkSNHJzg4g3I0XArI-A)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [ASMR Beads Crispy Crunchy Sounds No Talking 🌿✨ #asmrsounds #satisfying #beads](https://www.youtube.com/watch?v=rHegpHcQG7U)  
-  ![](https://i.ytimg.com/vi/rHegpHcQG7U/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:15:08 (UTC) — **کانال:** [ASMRisLife](https://www.youtube.com/channel/UC-I1x0fdq_9HTeIqvZa-4tA)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [First Snow at the Post Office Window ❄️ | No Talking ASMR](https://www.youtube.com/watch?v=ipl1z5kHKvg)  
-  ![](https://i.ytimg.com/vi/ipl1z5kHKvg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:13:30 (UTC) — **کانال:** [Sacred Frames](https://www.youtube.com/channel/UCaJrNTP6N7Vm0QPHwY4pbxg)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Stone Fruit ASMR - It Snaps (No Talking)](https://www.youtube.com/watch?v=0d3I-TUDibE)  
-  ![](https://i.ytimg.com/vi/0d3I-TUDibE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:12:27 (UTC) — **کانال:** [Gernot Bauer](https://www.youtube.com/channel/UCkr-STFyT5u_bAMvmOeEX8Q)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [The most peaceful scrape. #asmr #satisfying #shortvideo #wax #peaceful #scraping](https://www.youtube.com/watch?v=T501rDnFOUE)  
-  ![](https://i.ytimg.com/vi/T501rDnFOUE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:02:23 (UTC) — **کانال:** [GUM UNWRAP ASMR](https://www.youtube.com/channel/UCrAI8T7P4JeWO-Rc3QZ-sYQ)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Oddly Satisfying Gum Unwrapping! 😍 No Talking  #asmr #satisfying #shorts #chewing #gum #bubble](https://www.youtube.com/watch?v=iDGrzDJiPZo)  
-  ![](https://i.ytimg.com/vi/iDGrzDJiPZo/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:02:04 (UTC) — **کانال:** [HENRIQUE & GABI](https://www.youtube.com/channel/UCJpZQT1sBAVAZpGQVpP7TyQ)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [H&G REACT Você consegue ADIVINHAR a COR? #satisfatorio #desafio #asmr  #shorts](https://www.youtube.com/watch?v=C_ipehGbyzY)  
-  ![](https://i.ytimg.com/vi/C_ipehGbyzY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:00:37 (UTC) — **کانال:** [Bridgett Val](https://www.youtube.com/channel/UC4JqMpJhQy394aPUVpyVlcQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [The sound of a clean start. #wax #asmr #decompress #clean #start #fresh](https://www.youtube.com/watch?v=cYw990J1qNI)  
-  ![](https://i.ytimg.com/vi/cYw990J1qNI/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:00:33 (UTC) — **کانال:** [LiL Casey](https://www.youtube.com/channel/UCt3bfyGUaB2a6z5jD7oXpoQ)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [GTA 6 – Car Service | Chapter 3: Tits Ass Drug Money | No Commentary 🌴](https://www.youtube.com/watch?v=2peGgWeZYW0)  
-  ![](https://i.ytimg.com/vi/2peGgWeZYW0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:00:26 (UTC) — **کانال:** [Tingle Cuts](https://www.youtube.com/channel/UC9XdRzL6Nlo5KXhGNxPTLxw)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Artichoke Cutting ASMR | Snappy Leaves, Layered Halves & Tender Hearts (No Talking)](https://www.youtube.com/watch?v=eodZH_7V5O4)  
-  ![](https://i.ytimg.com/vi/eodZH_7V5O4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:00:23 (UTC) — **کانال:** [AKI CANDY](https://www.youtube.com/channel/UCAcTsaEoE7ouPKTCPgVIfVw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [​ASMR Candy Unboxing: Rodeo Soft Caramel & Nougat (No Talking) #shorts](https://www.youtube.com/watch?v=EYsppT99-f0)  
-  ![](https://i.ytimg.com/vi/EYsppT99-f0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:00:21 (UTC) — **کانال:** [LOOR ASMR](https://www.youtube.com/channel/UC6qNKaK6NUGoixeUdNU4wrw)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Close Your Eyes for 20 Seconds | Sleep ASMR (No Talking)](https://www.youtube.com/watch?v=3UZaktTeosM)  
-  ![](https://i.ytimg.com/vi/3UZaktTeosM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:00:18 (UTC) — **کانال:** [HushCraft](https://www.youtube.com/channel/UC-9YiZfd12TzwX9YGrmFsPA)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Oddly Satisfying Coconut Peeling ASMR - No Talking](https://www.youtube.com/watch?v=GFds2o23-QY)  
-  ![](https://i.ytimg.com/vi/GFds2o23-QY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:00:17 (UTC) — **کانال:** [Michael Heberle](https://www.youtube.com/channel/UCRVaPOmA9D2nLdtQJxtJlVg)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Crunchy Wax Peeling: Honeycomb Edition! #oddlysatisfying #asmr #asmrsounds #asmrnotalking #clean](https://www.youtube.com/watch?v=mRBQiKuR7TY)  
-  ![](https://i.ytimg.com/vi/mRBQiKuR7TY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:00:08 (UTC) — **کانال:** [Slice Heaven ASMR](https://www.youtube.com/channel/UCCCjxp4w10xnmyQNedui71g)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Watermelon Cutting Oddly Satisfying ASMR #shorts](https://www.youtube.com/watch?v=jE5UKSaS7JU)  
-  ![](https://i.ytimg.com/vi/jE5UKSaS7JU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:00:08 (UTC) — **کانال:** [Senesenes Garan](https://www.youtube.com/channel/UCdmgZ5RkuO5coD-WZiPjgvg)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Gentle peeling sounds wash away your anxiety. ☁️ #asmr #waxjugasmr #notalking #anxietyrelief #soft](https://www.youtube.com/watch?v=KEWLBb5MkF4)  
-  ![](https://i.ytimg.com/vi/KEWLBb5MkF4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:00:07 (UTC) — **کانال:** [ASMR Crinkle & Scrape](https://www.youtube.com/channel/UCqIjZLa3f3NNGUDzFw87sDw)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Watch These Foil Rings Glow Different Colors ✨ | No Talking ASMR #shorts  #satisfying](https://www.youtube.com/watch?v=cF06qKrax7Y)  
-  ![](https://i.ytimg.com/vi/cF06qKrax7Y/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:00:05 (UTC) — **کانال:** [Mandi Does Diamond Art](https://www.youtube.com/channel/UC8OsaExdMfaVn_TCK_OoZog)  
+- **تاریخ انتشار:** 2026-12-16 17:35:49 (UTC) — **کانال:** [Calm Sorter ASMR](https://www.youtube.com/channel/UC7LDcAlafErua32iJeizPAA)  
   **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [ASMR Make Market Outdoor Tree 30 #Shorts #diamondart #ASMR #notalking  #satisfying](https://www.youtube.com/watch?v=6pOdsc2OqI8)  
-  ![](https://i.ytimg.com/vi/6pOdsc2OqI8/hqdefault.jpg)
+  **عنوان:** [Calm Grain Sorting ASMR | No Talking #asmr #satisfying ​#sortingasmr​ #gains #satisfying​ #relaxing](https://www.youtube.com/watch?v=A3ZyY2eSCBc)  
+  ![](https://i.ytimg.com/vi/A3ZyY2eSCBc/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 16:50:45 (UTC) — **کانال:** [Pashox Food](https://www.youtube.com/channel/UCdNzkVPWkJd_o2bdXbIB3Nw)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [ASMR: HONEY JELLY FLAG MUKBANG #asmr #food #mukbang](https://www.youtube.com/watch?v=LaMO61Fj_K4)  
-  ![](https://i.ytimg.com/vi/LaMO61Fj_K4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:49:25 (UTC) — **کانال:** [Durie Sokolik](https://www.youtube.com/channel/UCiF99Qeylh3yvm1NS9IQn2A)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [The audio alone is worth it. #asmr #satisfying #shortvideo #wax #tingles #scraping](https://www.youtube.com/watch?v=u-ldMoFmZCQ)  
-  ![](https://i.ytimg.com/vi/u-ldMoFmZCQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:45:13 (UTC) — **کانال:** [Ruksa Ghibli vibes ](https://www.youtube.com/channel/UC0rHKZlxka0X1R736kuj_sA)  
+- **تاریخ انتشار:** 2026-12-16 17:28:43 (UTC) — **کانال:** [ASMR Scraping ](https://www.youtube.com/channel/UCPESDR16xiqCYSBRDHiV_Dg)  
   **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [Japanese Seaside Seafood Feast 🦐🦑 | Grilled Seafood ASMR | No Talking](https://www.youtube.com/watch?v=f7nZ8Et82Ik)  
-  ![](https://i.ytimg.com/vi/f7nZ8Et82Ik/hqdefault.jpg)
+  **عنوان:** [No talking, just pure nighttime  relaxation.#sleepasmr#waxpeeling#nottalking#calm#satisfying](https://www.youtube.com/watch?v=q1u8yArrNEk)  
+  ![](https://i.ytimg.com/vi/q1u8yArrNEk/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 16:43:19 (UTC) — **کانال:** [VB Texture ASMR](https://www.youtube.com/channel/UCgrkMHbomfJUr6Ixu_uYGlw)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Satisfying ASMR Tapping & Buttons | No Talking #ASMR #Shorts](https://www.youtube.com/watch?v=zVKw9iXzuxg)  
-  ![](https://i.ytimg.com/vi/zVKw9iXzuxg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:42:56 (UTC) — **کانال:** [Tangerine Butterfly](https://www.youtube.com/channel/UCPCnA-hvDD-inKSr44sDGlg)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Amber Crystal Tangerine & Translucent Butterfly ASMR 🦋🍊 No Talking #asmrshorts #notalkingasmr #asmr](https://www.youtube.com/watch?v=rcme-VIbmBo)  
-  ![](https://i.ytimg.com/vi/rcme-VIbmBo/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:41:38 (UTC) — **کانال:** [Hobbs House](https://www.youtube.com/channel/UCKi1JchFjKUlqnPXqPAvPqA)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [ASMR Christmas Dumpling Taba Squishy Fidgeting Crunchy Cracking Stocking Gift No Talking Squishies](https://www.youtube.com/watch?v=uZnfuhpjyGU)  
-  ![](https://i.ytimg.com/vi/uZnfuhpjyGU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:40:05 (UTC) — **کانال:** [Razan Mtz](https://www.youtube.com/channel/UCcAVFXc-FbsDV-SLYsSzihA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [No talking, just pure nighttime relaxation. 🌙 #sleepasmr #waxpeeling #notalking #calm #satisfying](https://www.youtube.com/watch?v=aNUS5QW2aBY)  
-  ![](https://i.ytimg.com/vi/aNUS5QW2aBY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:38:42 (UTC) — **کانال:** [FACTS POPPY](https://www.youtube.com/channel/UCQOEfP2mz-o5WDPJ3UHyZyw)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [No Battery, No Talking 😳🤯](https://www.youtube.com/watch?v=8QELgDCOajM)  
-  ![](https://i.ytimg.com/vi/8QELgDCOajM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:31:39 (UTC) — **کانال:** [candyAsmrfgf](https://www.youtube.com/channel/UCTSMgqGhya74xl2jd3i82-g)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [🍫 NYC Chocolate ASMR! Dairy Milk Crunchy Sounds 😍 | No Talking #Shorts](https://www.youtube.com/watch?v=vtN9qXUtx4A)  
-  ![](https://i.ytimg.com/vi/vtN9qXUtx4A/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:31:00 (UTC) — **کانال:** [Sensorae Satisfying](https://www.youtube.com/channel/UCMyMCj3Whs2auwt9Bm5_69A)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [No talking, clean wax scrape & peel ✨🕯️ #shorts #notalking](https://www.youtube.com/watch?v=qLY-Db0Qs1U)  
-  ![](https://i.ytimg.com/vi/qLY-Db0Qs1U/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:30:36 (UTC) — **کانال:** [Cleaning home](https://www.youtube.com/channel/UCFI5kpghD_HiwL4eauAIJNQ)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [After Dinner Table Clean Up ASMR 🍽️🫧 No Talking #tablecleaning #afterdinner #kitchenreset #](https://www.youtube.com/watch?v=OBW4dMh51ik)  
-  ![](https://i.ytimg.com/vi/OBW4dMh51ik/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:28:01 (UTC) — **کانال:** [Wood Elaya Studio](https://www.youtube.com/channel/UCG5ogvHf2d2i6M2vmWJcAUw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Deep Tissue Shoulder Massage ASMR](https://www.youtube.com/watch?v=tpTa7HbUXQ8)  
-  ![](https://i.ytimg.com/vi/tpTa7HbUXQ8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:26:09 (UTC) — **کانال:** [ZuzuCrave ASMR](https://www.youtube.com/channel/UC7GkyIyqb16PxLuwzjaPVOg)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Orbit Winterfresh Gum ASMR 🧊❄️ So Satisfying! No Talking #shorts #asmr](https://www.youtube.com/watch?v=btDZhp-4k_Q)  
-  ![](https://i.ytimg.com/vi/btDZhp-4k_Q/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:23:30 (UTC) — **کانال:** [World of Relaxing ASMR](https://www.youtube.com/channel/UCG4CPKX4CrICeSmEuRLTkJA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [FUFUSQUISHY ASMR🧈🧈Butters#asmr#satisfying](https://www.youtube.com/watch?v=1p9z9lmxJ94)  
-  ![](https://i.ytimg.com/vi/1p9z9lmxJ94/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:16:26 (UTC) — **کانال:** [Silent Nail Lessons](https://www.youtube.com/channel/UCM2v-1350lGupa2ZmIayXoQ)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Russian Manicure Session 024 — 08 Dec 2026, Short 1 (Short, No Talking)](https://www.youtube.com/watch?v=s3qPl4WFBYw)  
-  ![](https://i.ytimg.com/vi/s3qPl4WFBYw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:15:17 (UTC) — **کانال:** [Rainbow Sand ASMR Official](https://www.youtube.com/channel/UCrETwRtG59F1YzKhYdDab9g)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Crystal Fig Cutting ASMR ✨ Satisfying Glass Fruit | No Talking](https://www.youtube.com/watch?v=iBqHAo9C_dQ)  
-  ![](https://i.ytimg.com/vi/iBqHAo9C_dQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:11:54 (UTC) — **کانال:** [Human Asmr](https://www.youtube.com/channel/UCVMzBBhxQc3dWMNVR3ZN04g)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Satisfying Toenail ASMR 👣✨ Relaxing Nail Care Sounds | No Talking](https://www.youtube.com/watch?v=z6ShFUniVtU)  
-  ![](https://i.ytimg.com/vi/z6ShFUniVtU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:03:11 (UTC) — **کانال:** [Brand ASMR](https://www.youtube.com/channel/UCQPMHt7MV5vE8IrUIDKXRKQ)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Peach Pink + Brown Slime ASMR | Satisfying Slime Mixing | No Talking #slime #satisfying #asmr](https://www.youtube.com/watch?v=nJfBFjV-1no)  
-  ![](https://i.ytimg.com/vi/nJfBFjV-1no/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:00:39 (UTC) — **کانال:** [Grains Calm ASMR](https://www.youtube.com/channel/UCwR2G-7BPoG-5wKAZEyXV0Q)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Shorts 59 : 🌾 Lentils & Rice Sorting ASMR | Chopstick Sound | No Talking #shorts](https://www.youtube.com/watch?v=KPU4brllpec)  
-  ![](https://i.ytimg.com/vi/KPU4brllpec/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:00:33 (UTC) — **کانال:** [eZosh diamond ](https://www.youtube.com/channel/UC83fn7FglT6J_JIUVeGvO2g)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Satisfying Candy ASMR 🍬 | Relaxing No Talking Sounds #Shorts](https://www.youtube.com/watch?v=kV7IyU3tmOk)  
-  ![](https://i.ytimg.com/vi/kV7IyU3tmOk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:00:13 (UTC) — **کانال:** [Candy Lineup ASMR](https://www.youtube.com/channel/UCfhnyrl_1IDF2T8X6qsdE0w)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [KitKat Chunky Hazelnut & Twix ASMR 🍫 Crunchy Candy Unboxing (No Talking) #asmr #candyunboxing](https://www.youtube.com/watch?v=TCMI2F5TUvk)  
-  ![](https://i.ytimg.com/vi/TCMI2F5TUvk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:00:04 (UTC) — **کانال:** [Marreel Soron](https://www.youtube.com/channel/UC4iF40Drb9daG0tunrx7mXQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Restoring Old Wax: The Ultimate Deep Clean! #satisfying #Decompress #relaxing #oddlysatisfying #asmr](https://www.youtube.com/watch?v=iDp9Gz-tHxg)  
-  ![](https://i.ytimg.com/vi/iDp9Gz-tHxg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:00:01 (UTC) — **کانال:** [FamKam ASMR](https://www.youtube.com/channel/UCaaF_YfkTUAfQONNgiJdNAw)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [ASMR Tapping and Crinkling Mushroom Coffee Bag (No Talking)](https://www.youtube.com/watch?v=KmAiFc7nwUY)  
-  ![](https://i.ytimg.com/vi/KmAiFc7nwUY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:48:22 (UTC) — **کانال:** [MrFarmer](https://www.youtube.com/channel/UCl_i2Njp88UgRDb0-dlfnJw)  
+- **تاریخ انتشار:** 2026-12-16 17:23:40 (UTC) — **کانال:** [Satisfying Strands ASMR](https://www.youtube.com/channel/UCGGqc8WU4u0kGY2FU0QzLIQ)  
   **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [🔊 ASMR | New Holland T7.315 Heavy Duty 🚜](https://www.youtube.com/watch?v=YwHL7Kc5L_I)  
-  ![](https://i.ytimg.com/vi/YwHL7Kc5L_I/hqdefault.jpg)
+  **عنوان:** [Pure Beard Plucking ASMR (No Talking) 🎧](https://www.youtube.com/watch?v=LbpEy6q1FEk)  
+  ![](https://i.ytimg.com/vi/LbpEy6q1FEk/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 15:44:40 (UTC) — **کانال:** [Knife Ninja](https://www.youtube.com/channel/UC3Rf2bKkqIC9hDkj-yU4CMw)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Dia 371 cortando comida até virar pasta 🔪🍫 #asmr #kitkat](https://www.youtube.com/watch?v=HC6Kz018PHg)  
-  ![](https://i.ytimg.com/vi/HC6Kz018PHg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:38:39 (UTC) — **کانال:** [Katie’s Nails ](https://www.youtube.com/channel/UCjvt48MCuwaO-s_Ur0i4V5A)  
-  **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [candy cane ASMR self care pt. 1 🎀♥️ #asmr #nails #selfcare](https://www.youtube.com/watch?v=mC3yxcjZ6Kg)  
-  ![](https://i.ytimg.com/vi/mC3yxcjZ6Kg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:18:14 (UTC) — **کانال:** [Lice Hunt](https://www.youtube.com/channel/UCSDjpXDweSDjHw3JDsimF1Q)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Removing Lice From Her Scalp Close Up! #lice #liceremoval #asmr #shorts](https://www.youtube.com/watch?v=U0FAXa_NsMc)  
-  ![](https://i.ytimg.com/vi/U0FAXa_NsMc/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:16:36 (UTC) — **کانال:** [American Vibes](https://www.youtube.com/channel/UCcb9oVfVFt8RPDKNShrqJwA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🍉 Satisfying ASMR: Slicing a Glass Watermelon](https://www.youtube.com/watch?v=sNxqGSogNI8)  
-  ![](https://i.ytimg.com/vi/sNxqGSogNI8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:15:39 (UTC) — **کانال:** [Magic Tiles](https://www.youtube.com/channel/UClDmXWSvYsTOgxTwLY5Deug)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Satisfying Unboxing Super Mario Bros | Review ASMR Mario Compilation](https://www.youtube.com/watch?v=ZYnZrKdMYow)  
-  ![](https://i.ytimg.com/vi/ZYnZrKdMYow/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:15:29 (UTC) — **کانال:** [MR----BIDYUT---777 ](https://www.youtube.com/channel/UCf56ikAjNGxcQzzr6rKSDuQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🔪 Ultimate Fruit Slicing ASMR Experience](https://www.youtube.com/watch?v=aDzcn7lBMMk)  
-  ![](https://i.ytimg.com/vi/aDzcn7lBMMk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:09:25 (UTC) — **کانال:** [Crochet  By Meva](https://www.youtube.com/channel/UCN69U_gH9ctOPIkBsQeceYA)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [so cute crochet idea #crochet #knitting #asmr](https://www.youtube.com/watch?v=NSSBwW7He8A)  
-  ![](https://i.ytimg.com/vi/NSSBwW7He8A/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:05:48 (UTC) — **کانال:** [Gulki pix](https://www.youtube.com/channel/UCl368R6XrOTily-n7cxQl0Q)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Slicing & Crushing This Pastel Layered Block Hits Different 😍✨ #ASMR #OddlySatisfying #Shorts #trend](https://www.youtube.com/watch?v=y9dmPyWxPWc)  
-  ![](https://i.ytimg.com/vi/y9dmPyWxPWc/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:00:40 (UTC) — **کانال:** [WyRichi](https://www.youtube.com/channel/UCHq6hNer4NWGGit7mukJi2Q)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [[ASMR] ICH zeichne eure Profilbilder: Smiley 🙂 (#shorts)](https://www.youtube.com/watch?v=c12UjKuqrWc)  
-  ![](https://i.ytimg.com/vi/c12UjKuqrWc/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:00:32 (UTC) — **کانال:** [ASMR Crack & Crush](https://www.youtube.com/channel/UCCXSmfX-lMYUh5iesA7AuAQ)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [🎈Crushing Crunchy & Soft Things ! Breaking Glass Bottles 🔥 #asmr #satisfyingvideos](https://www.youtube.com/watch?v=6vtZciqib3U)  
-  ![](https://i.ytimg.com/vi/6vtZciqib3U/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:00:29 (UTC) — **کانال:** [Zin Cars & Truck](https://www.youtube.com/channel/UC7y_JVR2ywTu2Cvfw-zy-7w)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [3 Alloy Fire Truck Models 🚒🔥 | Satisfying ASMR Unboxing & Review #toys #automobile #firetruck](https://www.youtube.com/watch?v=dtHKDtBmp94)  
-  ![](https://i.ytimg.com/vi/dtHKDtBmp94/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:00:21 (UTC) — **کانال:** [Palette Forge](https://www.youtube.com/channel/UCFm-iPapnNySqnalxTotFwg)  
+- **تاریخ انتشار:** 2026-12-16 17:23:39 (UTC) — **کانال:** [Relax Satisfying ma](https://www.youtube.com/channel/UCpilzkSNHJzg4g3I0XArI-A)  
   **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Matcha Ceremony Green + Himalayan Pink Salt = ??? 🍵🌸🧘 #Shorts #ASMR #ColorMixing #ViralShorts #fyp](https://www.youtube.com/watch?v=yKZzC4weXCI)  
-  ![](https://i.ytimg.com/vi/yKZzC4weXCI/hqdefault.jpg)
+  **عنوان:** [Satisfying Small Beads ASMR No Talking 💎🎧 #satisfying #asmr #beadsorting](https://www.youtube.com/watch?v=teK_aFfioW0)  
+  ![](https://i.ytimg.com/vi/teK_aFfioW0/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 15:00:18 (UTC) — **کانال:** [Miki skills](https://www.youtube.com/channel/UCFJmDlnbv1_MyCed4JzrTIA)  
-  **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [Epic Asmr Balloon Catch Challenge With Diy Emoji!🎈💥](https://www.youtube.com/watch?v=KpkjXHRFv0c)  
-  ![](https://i.ytimg.com/vi/KpkjXHRFv0c/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:00:05 (UTC) — **کانال:** [XyloLab](https://www.youtube.com/channel/UCH2i0ctJP6iKUGvqPN58yOQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [#ASMR Wooden Percussion With an Unconventional Twist](https://www.youtube.com/watch?v=LVOWzaWGhgM)  
-  ![](https://i.ytimg.com/vi/LVOWzaWGhgM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:00:03 (UTC) — **کانال:** [Luna Toy World](https://www.youtube.com/channel/UC7gGPBlsw2cAK6xxsrHf0zg)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Satisfying with Unboxing & Review Peppa Pig Slide Assembly #asmr #unboxing #peppapig #toyhouse](https://www.youtube.com/watch?v=vJyFjSjY2tw)  
-  ![](https://i.ytimg.com/vi/vJyFjSjY2tw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:50:38 (UTC) — **کانال:** [Letsgetpurdymaybe](https://www.youtube.com/channel/UCK6IfZHq0hJnju5SxJdgSwQ)  
+- **تاریخ انتشار:** 2026-12-16 17:22:44 (UTC) — **کانال:** [Lentils & Rice ASMR Live](https://www.youtube.com/channel/UCeP72uaQ-jEW-yPbR6qt10w)  
   **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [#lipbalm #lipbalmcollection #collection #lipgloss #lipmask #beautyproducts #lipcare #asmr #sounds](https://www.youtube.com/watch?v=xGs9193Mc2c)  
-  ![](https://i.ytimg.com/vi/xGs9193Mc2c/hqdefault.jpg)
+  **عنوان:** [Satisfying Grain Sorting ASMR No Talking](https://www.youtube.com/watch?v=CDZzk0zdkck)  
+  ![](https://i.ytimg.com/vi/CDZzk0zdkck/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 14:47:36 (UTC) — **کانال:** [Mustard Ranks](https://www.youtube.com/channel/UCb2dm_RVMpw_aHzQVqOyJqw)  
+- **تاریخ انتشار:** 2026-12-16 17:18:19 (UTC) — **کانال:** [TᴀᴍɪLɑɴ Gᴀᴍɪɴɢ](https://www.youtube.com/channel/UCaFYpT4DZ163tX35x3wyM-g)  
+  **مدت:** حدود 0.0 دقیقه  
+  **عنوان:** [🙈 hide and seek cat escape Is Live #verticallive #asmr #tamilangaming](https://www.youtube.com/watch?v=POZlVJ6P5IM)  
+  ![](https://i.ytimg.com/vi/POZlVJ6P5IM/hqdefault.jpg?v=6b22c7db)
+
+- **تاریخ انتشار:** 2026-12-16 17:16:31 (UTC) — **کانال:** [Bobobi_ASMR](https://www.youtube.com/channel/UC-dKdS1-8Rh4a8Xv3NaE90A)  
   **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Ranking Funniest ASMR Fails 😭](https://www.youtube.com/watch?v=g1nGurS-UKU)  
-  ![](https://i.ytimg.com/vi/g1nGurS-UKU/hqdefault.jpg)
+  **عنوان:** [ASMR Pop Tubes Stretching & Popping Sounds (No Talking) #ASMR #PopTubes #OddlySatisfying](https://www.youtube.com/watch?v=RKBrj8mOXDQ)  
+  ![](https://i.ytimg.com/vi/RKBrj8mOXDQ/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 14:44:35 (UTC) — **کانال:** [Chuppachup](https://www.youtube.com/channel/UCJyoOEeLtvjSgZhw3M7WncQ)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Which color labubu next?#asmr #funny](https://www.youtube.com/watch?v=GcXfcjT5X4c)  
-  ![](https://i.ytimg.com/vi/GcXfcjT5X4c/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:37:33 (UTC) — **کانال:** [Tanaka ASMR](https://www.youtube.com/channel/UCXqA-xDqLTS0EpLxfbEnzlA)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [全方位から貫通するASMR🗿👂🔄↕️](https://www.youtube.com/watch?v=Enf2KMBCxRA)  
-  ![](https://i.ytimg.com/vi/Enf2KMBCxRA/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:36:25 (UTC) — **کانال:** [GourmetGhetto](https://www.youtube.com/channel/UC3Xi-jtl82V4gJ-GvzRZAsg)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Fruit & Nut Chocolate Bites #asmr #food #easyrecipes](https://www.youtube.com/watch?v=b73yYbDSXcU)  
-  ![](https://i.ytimg.com/vi/b73yYbDSXcU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:35:30 (UTC) — **کانال:** [Alexa Stress](https://www.youtube.com/channel/UCAc7fQrI5-vma9PDw9uWS2A)  
+- **تاریخ انتشار:** 2026-12-16 17:11:44 (UTC) — **کانال:** [Pour & Sip Asmr](https://www.youtube.com/channel/UC-lZE1L8f_iA4vR93f0kVZQ)  
   **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Coloring Slime With Makeup 🩷 #asmr #odlysatisfying #slime #satisfying](https://www.youtube.com/watch?v=XRFIcotT6KM)  
-  ![](https://i.ytimg.com/vi/XRFIcotT6KM/hqdefault.jpg)
+  **عنوان:** [Fresh Pomegranate Juice ASMR 🍷 | No Talking, Pure Crunch & Pouring Sounds](https://www.youtube.com/watch?v=Q_Hd1ek_aKw)  
+  ![](https://i.ytimg.com/vi/Q_Hd1ek_aKw/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 14:32:30 (UTC) — **کانال:** [AI World Brand](https://www.youtube.com/channel/UCktd-7cAgejZhTTCWKkLiRw)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Miniature Tool Box Unboxing 🔧 | Satisfying Tiny Garage ASMR](https://www.youtube.com/watch?v=CvbAdcQmc8k)  
-  ![](https://i.ytimg.com/vi/CvbAdcQmc8k/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 17:08:38 (UTC) — **کانال:** [VORUNARA FOOD 🥝](https://www.youtube.com/channel/UC5tZoNaAaoplDQB5bhXxdYA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Mango Almond Protein Smoothie ASMR 🥤 No Talking, Only Hands #shorts](https://www.youtube.com/watch?v=Bjg-eWD_y24)  
+  ![](https://i.ytimg.com/vi/Bjg-eWD_y24/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 14:32:29 (UTC) — **کانال:** [CARSWONWHEEL](https://www.youtube.com/channel/UCPREdpoWqBHtaN61VU-yIVg)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Unboxing and Review Lightning McQueen, Truck Containers Toys, ASMR No Talking #review #mcqueen #asmr](https://www.youtube.com/watch?v=QyOpKeHGkOw)  
-  ![](https://i.ytimg.com/vi/QyOpKeHGkOw/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 17:03:34 (UTC) — **کانال:** [MILEHUSH](https://www.youtube.com/channel/UCDESM_8N4SmmZdT3t9WY6Jg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [No talking. Just the machine. 🏍️🧨#Milehush](https://www.youtube.com/watch?v=gdiuu1XV4lU)  
+  ![](https://i.ytimg.com/vi/gdiuu1XV4lU/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 14:31:34 (UTC) — **کانال:** [Y Music 2](https://www.youtube.com/channel/UCIDodw56OlbUMglSxZDskHA)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Crayon Face Mask ASMR #asmr #shorts](https://www.youtube.com/watch?v=QEy_kfwLKPk)  
-  ![](https://i.ytimg.com/vi/QEy_kfwLKPk/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 17:00:34 (UTC) — **کانال:** [Eva - Frisson Hypnotique](https://www.youtube.com/channel/UCRgxYG50CJhwnQ9zghZxx2A)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Tu vas m’appeler « Ma Reine »… 🖤 ASMR Hypnose](https://www.youtube.com/watch?v=qPQ0phHkOyo)  
+  ![](https://i.ytimg.com/vi/qPQ0phHkOyo/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 14:30:16 (UTC) — **کانال:** [Miracl Rug Cleaning Shorts](https://www.youtube.com/channel/UCOsAORcoNKaRRZvs9Gs2sPQ)  
+- **تاریخ انتشار:** 2026-12-16 16:59:41 (UTC) — **کانال:** [Fruit Cutting Kitchen](https://www.youtube.com/channel/UCbRUUbduY53ljGjXeTflBfQ)  
   **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Extreme Carpet Washing! Satisfying Deep Cleaning & Foam ASMR #Shorts](https://www.youtube.com/watch?v=Z54vf0eD0TA)  
-  ![](https://i.ytimg.com/vi/Z54vf0eD0TA/hqdefault.jpg)
+  **عنوان:** [1 MINUTE Cutting Plastic & Wooden Fruit and Vegetable/ ASMR no talking](https://www.youtube.com/watch?v=OxeHpKCfJpc)  
+  ![](https://i.ytimg.com/vi/OxeHpKCfJpc/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 14:29:02 (UTC) — **کانال:** [Madhevi ki duniya ](https://www.youtube.com/channel/UCJf-7guE91gn28vGEr6-GBQ)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [will you eat this ? #asmr #food #shorts](https://www.youtube.com/watch?v=9e5rrY7N03k)  
-  ![](https://i.ytimg.com/vi/9e5rrY7N03k/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:21:56 (UTC) — **کانال:** [EGM Cigars](https://www.youtube.com/channel/UCUtQOhAutW1AHu5wGcCaoSA)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [#asmr lunch at Franco’s 🍂🍝😍](https://www.youtube.com/watch?v=CQG-Ka0g-sM)  
-  ![](https://i.ytimg.com/vi/CQG-Ka0g-sM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:07:21 (UTC) — **کانال:** [Fun With İlkim ](https://www.youtube.com/channel/UC5fK2cNsXPDp9snwVYJYrXw)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Olay #keşfet #keşfethilesi #vlog #okul #amerika #asmr #itzy #midzy #funwithilkim #yeniyıl #christmas](https://www.youtube.com/watch?v=o-2-msNZVkE)  
-  ![](https://i.ytimg.com/vi/o-2-msNZVkE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:01:35 (UTC) — **کانال:** [Oddlyness](https://www.youtube.com/channel/UC9cZqb4iiHgtDdyYgjzZuPQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Ultimate Reverse Beads - Mesmerizing ASMR Loop ✨](https://www.youtube.com/watch?v=02KIMjkbNeE)  
-  ![](https://i.ytimg.com/vi/02KIMjkbNeE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:00:27 (UTC) — **کانال:** [Food Factory ASMR](https://www.youtube.com/channel/UCXfURmz2Y22k004QgZp999w)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Nutella Biscuits, Feastables & Frappuccino ASMR Shake 🍪☕ | #shorts #asmr](https://www.youtube.com/watch?v=SuzJOpUn_ow)  
-  ![](https://i.ytimg.com/vi/SuzJOpUn_ow/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:00:25 (UTC) — **کانال:** [Bheem ASMR](https://www.youtube.com/channel/UCBUwrWWFsxR9gF6JLfgh_pA)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Bollywood Ka Comfort Recipe #shorts #asmr #asmreating #asmrsounds #food #cooking #recipe #viral](https://www.youtube.com/watch?v=axMN--ImMWQ)  
-  ![](https://i.ytimg.com/vi/axMN--ImMWQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:00:25 (UTC) — **کانال:** [Tiny Feast Films](https://www.youtube.com/channel/UCoaoZfb7LMMFD1gWlJjHhbw)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [I Tried the RED RAMEN Challenge! 🍜🔥 | Cozy Anime Cooking ASMR](https://www.youtube.com/watch?v=7J-aEkpoiEY)  
-  ![](https://i.ytimg.com/vi/7J-aEkpoiEY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:00:24 (UTC) — **کانال:** [TamyShhh](https://www.youtube.com/channel/UCWk8sTV1LznI6MU0B-Em0jQ)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [ASMR ¿Qué squishy te duerme antes: 1, 2 o 3? 😴 #asmrespañol #asmrparadormir](https://www.youtube.com/watch?v=sOgGsie2XyY)  
-  ![](https://i.ytimg.com/vi/sOgGsie2XyY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:00:21 (UTC) — **کانال:** [Satisfying Shorts](https://www.youtube.com/channel/UCmEboYJCJ6UdD4iWURmj6Aw)  
-  **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [Never Throw Away Empty Lip Jars Again 🛑 #shorts#cosmeticrepair#satisfying#asmr#oddlysatisfying](https://www.youtube.com/watch?v=CeYTUpb4HUA)  
-  ![](https://i.ytimg.com/vi/CeYTUpb4HUA/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:00:07 (UTC) — **کانال:** [Su Creative](https://www.youtube.com/channel/UCuHCRKknKOfo8EuFh7sDNJw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Amazing harvest ASMR #harvest #fruit #garden # #fruitcutting #asmr](https://www.youtube.com/watch?v=RxtXK1dLcnA)  
-  ![](https://i.ytimg.com/vi/RxtXK1dLcnA/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:00:05 (UTC) — **کانال:** [Art Journal Comics](https://www.youtube.com/channel/UCgxX4Y7aLy6u8ROONCKLZUw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [POV: your braids are itchy and your bestie has long nails 😭💗 ASMR](https://www.youtube.com/watch?v=e3QXHACwQm8)  
-  ![](https://i.ytimg.com/vi/e3QXHACwQm8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:00:03 (UTC) — **کانال:** [ChalkZing ASMR](https://www.youtube.com/channel/UCpAyFgcrxrlmtzYKRNEus8g)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [#clay #claycrushing #satisfying #asmr #chillwell](https://www.youtube.com/watch?v=m-bu43EZ9iE)  
-  ![](https://i.ytimg.com/vi/m-bu43EZ9iE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:55:23 (UTC) — **کانال:** [JUMEE ASMR](https://www.youtube.com/channel/UCJYn0fdj3ul-n60XQIJIMUg)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [ASMR Eating Freeze Dried Candy With Braces 🍬🤤 | Crunchy Eating Sounds](https://www.youtube.com/watch?v=CNq2SHtVpE0)  
-  ![](https://i.ytimg.com/vi/CNq2SHtVpE0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:54:53 (UTC) — **کانال:** [ASMR Mind Space ](https://www.youtube.com/channel/UCoNVwubZz2LuqE3d6Q_Hoiw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [smooth makeup sounds that give me chills 🩷🎧 #asmr #makeup #trending #viral](https://www.youtube.com/watch?v=kgwhwYBkTl0)  
-  ![](https://i.ytimg.com/vi/kgwhwYBkTl0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:50:06 (UTC) — **کانال:** [Tiny Feast Films](https://www.youtube.com/channel/UCoaoZfb7LMMFD1gWlJjHhbw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Anime Cooking 🍜|Creamy Buldak Carbonara Ramen ASMR #shorts #asmr #ghibli #ghiblistyle #anime #viral](https://www.youtube.com/watch?v=FgpRdCLh5dE)  
-  ![](https://i.ytimg.com/vi/FgpRdCLh5dE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:49:59 (UTC) — **کانال:** [KRIS_ASMR_SOAP](https://www.youtube.com/channel/UCER4ZWd6ZX8bPThIsZZyxOA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [ASMR SOAP #asmrsoap #asmr #soap](https://www.youtube.com/watch?v=6ZAcpmT2-RY)  
-  ![](https://i.ytimg.com/vi/6ZAcpmT2-RY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:44:20 (UTC) — **کانال:** [ASMR_KRIS26](https://www.youtube.com/channel/UCm8n1hi07ob6iLdiTMPV89w)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [ASMR soap #asmrsoap #asmr #soap](https://www.youtube.com/watch?v=KvRMwL_Vvws)  
-  ![](https://i.ytimg.com/vi/KvRMwL_Vvws/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:37:08 (UTC) — **کانال:** [Bar Crush](https://www.youtube.com/channel/UCCn9rjy7ghXLPHFKzzW3g7w)  
+- **تاریخ انتشار:** 2026-12-16 16:43:59 (UTC) — **کانال:** [Layna’s Toys](https://www.youtube.com/channel/UCa9M_l2nO6L8M2o4qMPkgDg)  
   **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Bar Crush vs ButterScotch Cone🍦☺️#asmr #oddlysatisfying #shorts](https://www.youtube.com/watch?v=SzNTW1zUGqM)  
-  ![](https://i.ytimg.com/vi/SzNTW1zUGqM/hqdefault.jpg)
+  **عنوان:** [Does it count?😱 #asmr #slime #fidget #fidgettoys #toys #squishy #needoh #buttersquishy #shorts](https://www.youtube.com/watch?v=v1R_62anW7s)  
+  ![](https://i.ytimg.com/vi/v1R_62anW7s/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:36:39 (UTC) — **کانال:** [Terra Nascosta](https://www.youtube.com/channel/UCqb3XKyNwGsglUaHGDeHTrQ)  
+- **تاریخ انتشار:** 2026-12-16 16:34:58 (UTC) — **کانال:** [Calm Sounds ASMR ](https://www.youtube.com/channel/UCclh_sk1f0f7qdulespgKUA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Bamboo Wind Chimes ASMR | Gentle Breeze Sounds | No Talking](https://www.youtube.com/watch?v=PRUDjQdrxlM)  
+  ![](https://i.ytimg.com/vi/PRUDjQdrxlM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 16:31:01 (UTC) — **کانال:** [Sensorae Satisfying](https://www.youtube.com/channel/UCMyMCj3Whs2auwt9Bm5_69A)  
   **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Come creare una melagrana di cera 🍎✨ #handmade #candlemaking #asmr](https://www.youtube.com/watch?v=LVcHwK0-THc)  
-  ![](https://i.ytimg.com/vi/LVcHwK0-THc/hqdefault.jpg)
+  **عنوان:** [No talking, scraping away the overthinking ✨🕯️ #shorts #notalking](https://www.youtube.com/watch?v=b98d112BnUY)  
+  ![](https://i.ytimg.com/vi/b98d112BnUY/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:36:11 (UTC) — **کانال:** [satisfying vs](https://www.youtube.com/channel/UCx5__nTgxtdPOyN6sAV3nkA)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Cute Black White Gum 🎉 #pineapple #asmr #satisfying](https://www.youtube.com/watch?v=W37Q9CIb2D8)  
-  ![](https://i.ytimg.com/vi/W37Q9CIb2D8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:35:19 (UTC) — **کانال:** [AV AI](https://www.youtube.com/channel/UC3WnanmeI7TkDTFPsiWhuwQ)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [♥️Red and golden soap crushing 🧼 #satisfying #asmr #shorts](https://www.youtube.com/watch?v=vl0uZX9eKA0)  
-  ![](https://i.ytimg.com/vi/vl0uZX9eKA0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:30:32 (UTC) — **کانال:** [freshpourasmr](https://www.youtube.com/channel/UCSaPQdBbUSehhbaE2uBbauQ)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Emerald Glacier Kiss 💚💙 | Mesmerizing Blue to Green Drink ASMR#shorts](https://www.youtube.com/watch?v=rADe3C0pD7Q)  
-  ![](https://i.ytimg.com/vi/rADe3C0pD7Q/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:30:30 (UTC) — **کانال:** [Mr.chef96](https://www.youtube.com/channel/UClL2U_p-4A4dC8y00LWufdQ)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Layered Meat & Fat Napolyon Shashlik ASMR | Charcoal Grilling](https://www.youtube.com/watch?v=Gj1DhAMvIZo)  
-  ![](https://i.ytimg.com/vi/Gj1DhAMvIZo/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:27:09 (UTC) — **کانال:** [Gloss & Swirl Nails⁠](https://www.youtube.com/channel/UCEWgBrPD3rtb8FlpLrqbqIA)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Warm Terracotta & Gold Marble Nails ✨🤎 #shorts #nailart #marblenails #asmr  #nailsinspo](https://www.youtube.com/watch?v=2FJ4Tr0QSC8)  
-  ![](https://i.ytimg.com/vi/2FJ4Tr0QSC8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:24:20 (UTC) — **کانال:** [Hokitoy 호키토이](https://www.youtube.com/channel/UCsWl_rWEy0VX2b9CVvjR-8Q)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Satisfying ASMR ; Making Miniature School Lunchbox🍔🍟 #asmr #toys #satisfying](https://www.youtube.com/watch?v=wNmEU4u8m3E)  
-  ![](https://i.ytimg.com/vi/wNmEU4u8m3E/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:24:04 (UTC) — **کانال:** [Hala Vibes](https://www.youtube.com/channel/UC4izBrhy2C94TlSrdAZCNUg)  
+- **تاریخ انتشار:** 2026-12-16 16:18:47 (UTC) — **کانال:** [Knife Ninja](https://www.youtube.com/channel/UC3Rf2bKkqIC9hDkj-yU4CMw)  
   **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [أطيب ساندويش شاورما🌯#shorts #asmr #shawarma #short #shortvideo #اكسبلور #explore #اكلات #اكلتك #طبخ](https://www.youtube.com/watch?v=5A83L7s6TjE)  
-  ![](https://i.ytimg.com/vi/5A83L7s6TjE/hqdefault.jpg)
+  **عنوان:** [Dia 374 cortando comida até virar pasta🔪🥜 #asmr](https://www.youtube.com/watch?v=T7o1Vq4-068)  
+  ![](https://i.ytimg.com/vi/T7o1Vq4-068/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:21:22 (UTC) — **کانال:** [Beauty_Brain](https://www.youtube.com/channel/UCWrjvYOZpkWVbL4K0d0LuCQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🍨 Satisfying Chocolate Ice Cream ASMR Preparation](https://www.youtube.com/watch?v=hD9YGVOckrI)  
-  ![](https://i.ytimg.com/vi/hD9YGVOckrI/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 16:10:05 (UTC) — **کانال:** [michellebreax](https://www.youtube.com/channel/UCCUfQHKpz6ylKyPi63grExA)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [*ASMR* DIY CHRISTMAS CHOCOLATE BARK! #christmas #asmr #chocolate #easyrecipe #diy #giftideas #shorts](https://www.youtube.com/watch?v=ou1aEXcMzMU)  
+  ![](https://i.ytimg.com/vi/ou1aEXcMzMU/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:17:31 (UTC) — **کانال:** [Aydın Gökşin](https://www.youtube.com/channel/UCZPVgnevTPCymfVfLX_QzAw)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [YENİ KAMERAMI ASMR ŞEKLİNDE AÇIYORUM!*tanıtım](https://www.youtube.com/watch?v=TyPsg0mu-p4)  
-  ![](https://i.ytimg.com/vi/TyPsg0mu-p4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:15:47 (UTC) — **کانال:** [World of Relaxing ASMR](https://www.youtube.com/channel/UCG4CPKX4CrICeSmEuRLTkJA)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [FUFUSQUISHY ASMR💗💗Heart#asmr#satisfying](https://www.youtube.com/watch?v=lVPXcXtrsXY)  
-  ![](https://i.ytimg.com/vi/lVPXcXtrsXY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:15:21 (UTC) — **کانال:** [Res ASMRR](https://www.youtube.com/channel/UC3IuSHhRD_Zt-js0WvwZ6xQ)  
+- **تاریخ انتشار:** 2026-12-16 16:09:46 (UTC) — **کانال:** [Tasty Crunch ASMR](https://www.youtube.com/channel/UCd3ePncE8RL0-tffGr486Tg)  
   **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [You Won't Believe This! 😱🔥Watch Until the End! #asmr #asmrvideo #shorts](https://www.youtube.com/watch?v=Tv62GUxQd5k)  
-  ![](https://i.ytimg.com/vi/Tv62GUxQd5k/hqdefault.jpg)
+  **عنوان:** [Unboxing & Breaking Delicious Chocolate Bars 🍫 ASMR | No Talking](https://www.youtube.com/watch?v=jleyRyhAfgk)  
+  ![](https://i.ytimg.com/vi/jleyRyhAfgk/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:15:11 (UTC) — **کانال:** [Saddamify](https://www.youtube.com/channel/UCOcM6TAlm90AU71VxzcPwzQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Foil paper asmr crinkle sounds for sleep 💤 #foilasmr #relaxing #satisfyingvideo #saddamify #asmr](https://www.youtube.com/watch?v=6mVTVGVuHAM)  
-  ![](https://i.ytimg.com/vi/6mVTVGVuHAM/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 16:04:19 (UTC) — **کانال:** [eZosh diamond ](https://www.youtube.com/channel/UC83fn7FglT6J_JIUVeGvO2g)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [Satisfying Candy Sounds 🍬 | No Talking ASMR #shorts](https://www.youtube.com/watch?v=Fufi6Es1hTY)  
+  ![](https://i.ytimg.com/vi/Fufi6Es1hTY/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:15:06 (UTC) — **کانال:** [SAHIL ASMR](https://www.youtube.com/channel/UC53zqW3YM60FwRgZ6rufoGA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Foil Paper Magic ASMR 🤩 #foilasmr#satisfyingvideo#relaxing#asmrsounds](https://www.youtube.com/watch?v=1K_BdVcb3tg)  
-  ![](https://i.ytimg.com/vi/1K_BdVcb3tg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:14:07 (UTC) — **کانال:** [Fruité ASMR](https://www.youtube.com/channel/UCcw3FEW66w4fuL8gIC4Rbww)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Satisfying 3D Fruit Cube Animation 🍍🥝 #asmr #oddlysatisfying](https://www.youtube.com/watch?v=d7KPnXGNbTU)  
-  ![](https://i.ytimg.com/vi/d7KPnXGNbTU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:07:57 (UTC) — **کانال:** [AUREON_](https://www.youtube.com/channel/UCaPjYMJSCeNloD1W_WUdD3A)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [⚽🎈 Insane Football Skills & ASMR Balloon Catch Challenge! 🤯🔥 #shorts #viral](https://www.youtube.com/watch?v=hEBEG2a03Lw)  
-  ![](https://i.ytimg.com/vi/hEBEG2a03Lw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:06:33 (UTC) — **کانال:** [New Relaxation](https://www.youtube.com/channel/UCza-JAxGoWLNx4tlq_3mReg)  
+- **تاریخ انتشار:** 2026-12-16 16:00:35 (UTC) — **کانال:** [Tiny Cozy ASMR](https://www.youtube.com/channel/UCvIad2UyC7O47Bfg7DitBrQ)  
   **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [that very relaxing sound #asmr #vibes #relaxing](https://www.youtube.com/watch?v=aGjbVdqwOTU)  
-  ![](https://i.ytimg.com/vi/aGjbVdqwOTU/hqdefault.jpg)
+  **عنوان:** [ASMR Pizza Cheese Pull 🍕 Stretchy Cheese & Bite Sounds (No Talking) #shorts](https://www.youtube.com/watch?v=gOnPP_2VLQ8)  
+  ![](https://i.ytimg.com/vi/gOnPP_2VLQ8/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:04:21 (UTC) — **کانال:** [Jenny USA🇺🇸 ](https://www.youtube.com/channel/UCFuOYKujY-ARbds6KQF-0wQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [SODA BRAND UNDER-EYE PATCHES?!](https://www.youtube.com/watch?v=st8k1cIbypY)  
-  ![](https://i.ytimg.com/vi/st8k1cIbypY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:03:29 (UTC) — **کانال:** [Crushify ](https://www.youtube.com/channel/UCeoUFAWQjWJCBhCowGVsI2Q)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [⚙️🗜️#asmr #oddlysatisfying #squeezer](https://www.youtube.com/watch?v=T9OSgBC9W4A)  
-  ![](https://i.ytimg.com/vi/T9OSgBC9W4A/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:02:05 (UTC) — **کانال:** [HENRIQUE & GABI](https://www.youtube.com/channel/UCJpZQT1sBAVAZpGQVpP7TyQ)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Impossível Alguém ADIVINHAR! GRUPO DOS ROSA OU RAFA & LUIZ? #satisfatório #asmr #shorts](https://www.youtube.com/watch?v=QaxM-a8AkKc)  
-  ![](https://i.ytimg.com/vi/QaxM-a8AkKc/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:00:38 (UTC) — **کانال:** [Cute Stickers ASMR💗](https://www.youtube.com/channel/UCJbn-uuV5TsoGzAlHupcOdQ)  
+- **تاریخ انتشار:** 2026-12-16 16:00:30 (UTC) — **کانال:** [Silent Nail Lessons](https://www.youtube.com/channel/UCM2v-1350lGupa2ZmIayXoQ)  
   **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Poppy playtime ✨Paper DIY stickers 🖨️ #asmr #poppyplaytime #huggywuggy #shorts](https://www.youtube.com/watch?v=9UUvQH6RTRw)  
-  ![](https://i.ytimg.com/vi/9UUvQH6RTRw/hqdefault.jpg)
+  **عنوان:** [Russian Manicure Session 027 — 08 Dec 2026, Short 1 (Short, No Talking)](https://www.youtube.com/watch?v=bup7e1PXZAQ)  
+  ![](https://i.ytimg.com/vi/bup7e1PXZAQ/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:00:38 (UTC) — **کانال:** [MehSonic](https://www.youtube.com/channel/UCRvyZdf-mu-5VjN9kJH1N7Q)  
+- **تاریخ انتشار:** 2026-12-16 16:00:16 (UTC) — **کانال:** [Candy Lineup ASMR](https://www.youtube.com/channel/UCfhnyrl_1IDF2T8X6qsdE0w)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [Kinder Joy ASMR 🥚 Crunchy Chocolate Balls & Surprise Unboxing (No Talking) #asmr #candyunboxing](https://www.youtube.com/watch?v=gDLbXUn9Q3k)  
+  ![](https://i.ytimg.com/vi/gDLbXUn9Q3k/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 16:00:06 (UTC) — **کانال:** [POPO TOYS](https://www.youtube.com/channel/UCmmT4AUHYXDM0UoSAm9-fiw)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [Organizing ASMR Lightning McQueen | No Talking #shorts #satisfying #cars #mattel #unboxing #tomica](https://www.youtube.com/watch?v=e8lxf8urlAc)  
+  ![](https://i.ytimg.com/vi/e8lxf8urlAc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 16:00:04 (UTC) — **کانال:** [Silent Nail Lessons](https://www.youtube.com/channel/UCM2v-1350lGupa2ZmIayXoQ)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Russian Manicure Session 027 — 08 Dec 2026, Short 2 (Short, No Talking)](https://www.youtube.com/watch?v=yZUZlJTM4is)  
+  ![](https://i.ytimg.com/vi/yZUZlJTM4is/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:49:02 (UTC) — **کانال:** [Sneha art 11](https://www.youtube.com/channel/UCG0HyrEbkvqLFczNlklZtGg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [satisfying colour mixing 💙❤️ #art #asmr #subscribe](https://www.youtube.com/watch?v=S1sKzN8X0Oc)  
+  ![](https://i.ytimg.com/vi/S1sKzN8X0Oc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:45:55 (UTC) — **کانال:** [Julia](https://www.youtube.com/channel/UCwqObmys7wKA3885sakoKSA)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [ăn vụng đêm hôm phần 751  #mukbang #eating #review #food  #trendingshorts #asmr #viral](https://www.youtube.com/watch?v=D3zwAjpmzZM)  
+  ![](https://i.ytimg.com/vi/D3zwAjpmzZM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:33:21 (UTC) — **کانال:** [Shahzi Gamer](https://www.youtube.com/channel/UCSUXbYPAtVby4Z1W4wj4meg)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [💕Foil paper,sweet sounds, beautiful feelings. #FoilASMR #AluminiumFoilASMR #ASMR #Satisfy #Relaxing](https://www.youtube.com/watch?v=OTwHD-5Tb4A)  
-  ![](https://i.ytimg.com/vi/OTwHD-5Tb4A/hqdefault.jpg)
+  **عنوان:** [Most Satisfying Pop It Ever ASMR No Talking Pop It Ever ASMR No Talking Pop 👑👑#popit #popchat #games](https://www.youtube.com/watch?v=2KIJ-YO-jyw)  
+  ![](https://i.ytimg.com/vi/2KIJ-YO-jyw/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:00:34 (UTC) — **کانال:** [Mr. Lee ASMR](https://www.youtube.com/channel/UCU_06qjzuictUkp0Pyn1BGw)  
+- **تاریخ انتشار:** 2026-12-16 15:32:36 (UTC) — **کانال:** [Vikram Funs 09](https://www.youtube.com/channel/UCYbNOBuUVd39SRfEL2Puo6A)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [बिना बोले Vlog कैसे बनाएं? 😱 | No Talking Vlogging Tips | Silent Vlog Editing](https://www.youtube.com/watch?v=68_hhwUQdq8)  
+  ![](https://i.ytimg.com/vi/68_hhwUQdq8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:17:09 (UTC) — **کانال:** [Shahzi Gamer](https://www.youtube.com/channel/UCSUXbYPAtVby4Z1W4wj4meg)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Most Satisfying Pop It Ever ASMR No Talking Pop 👑👑 #popchat #fidgettoysplus #popit #lifeisbutadream](https://www.youtube.com/watch?v=0F3IJsNOBkc)  
+  ![](https://i.ytimg.com/vi/0F3IJsNOBkc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:05:56 (UTC) — **کانال:** [Shahzi Gamer](https://www.youtube.com/channel/UCSUXbYPAtVby4Z1W4wj4meg)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Most Satisfying Pop It Ever ASMR No Talking Pop 👑👑👑 #popit #popchat #games #popchat](https://www.youtube.com/watch?v=Rj7uQcxWCmA)  
+  ![](https://i.ytimg.com/vi/Rj7uQcxWCmA/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:05:36 (UTC) — **کانال:** [Tanaka ASMR](https://www.youtube.com/channel/UCXqA-xDqLTS0EpLxfbEnzlA)  
+  **مدت:** حدود 0.0 دقیقه  
+  **عنوان:** [【KU100❌🗿3Dio】９つの神マイクで寝落ちさせるASMR配信](https://www.youtube.com/watch?v=gGhWpT3DB4c)  
+  ![](https://i.ytimg.com/vi/gGhWpT3DB4c/hqdefault.jpg?v=6b22a8c2)
+
+- **تاریخ انتشار:** 2026-12-16 15:05:33 (UTC) — **کانال:** [Shahzi Gamer](https://www.youtube.com/channel/UCSUXbYPAtVby4Z1W4wj4meg)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Most Satisfying Pop It Ever ASMR No Talking Pop 👑👑 #popchat #fidgettoysplus #popchat #fidgettoysplus](https://www.youtube.com/watch?v=-O3hG90vc10)  
+  ![](https://i.ytimg.com/vi/-O3hG90vc10/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:03:56 (UTC) — **کانال:** [Fun Experiments](https://www.youtube.com/channel/UCYHEsHAhLP3c0yxJ-RYPUiA)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [HOW MANY PAPER LAYERS CAN KEEP THIS OBJECT AFLOAT? 😱 #asmr #experiements #satisfying #shortsvideo](https://www.youtube.com/watch?v=uYx5tuTxCeg)  
+  ![](https://i.ytimg.com/vi/uYx5tuTxCeg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:00:25 (UTC) — **کانال:** [Ronnyby-thefire ](https://www.youtube.com/channel/UCS_II8C3k2TDBFUEPQ7yNSA)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Pouring Fresh Campfire Coffee in the Norwegian Woods ☕🔥 (No Talking) #shorts](https://www.youtube.com/watch?v=bAWJwYKVnpE)  
+  ![](https://i.ytimg.com/vi/bAWJwYKVnpE/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:00:23 (UTC) — **کانال:** [INBIN asmr 인빈](https://www.youtube.com/channel/UCUNz-mW4VUEOdrWeMKjY5hg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [ASMR🎧 packing my minibag](https://www.youtube.com/watch?v=shGmkiGeXeQ)  
+  ![](https://i.ytimg.com/vi/shGmkiGeXeQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:00:15 (UTC) — **کانال:** [ASMR Makeup Set](https://www.youtube.com/channel/UCiF2wo0uHGo4KW1czfEUvyA)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [ASMR Makeup Set gloss  #asmr #makeupset #asmrmakeup #asmrvideo #asmrsounds](https://www.youtube.com/watch?v=vRZZW1lECzE)  
+  ![](https://i.ytimg.com/vi/vRZZW1lECzE/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:00:04 (UTC) — **کانال:** [Tactile Tonic](https://www.youtube.com/channel/UCWc_D3BbGVbxTQmYuxqEUcA)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Fawn Candy ASMR | Sweet Crinkles & Satisfying Sounds, No Talking](https://www.youtube.com/watch?v=lkREsNqqkqU)  
+  ![](https://i.ytimg.com/vi/lkREsNqqkqU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:00:02 (UTC) — **کانال:** [Grains Calm ASMR](https://www.youtube.com/channel/UCwR2G-7BPoG-5wKAZEyXV0Q)  
   **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Sour Blue Raspberry #asmr #sleep](https://www.youtube.com/watch?v=qJPDJ_CU7Ew)  
-  ![](https://i.ytimg.com/vi/qJPDJ_CU7Ew/hqdefault.jpg)
+  **عنوان:** [Shorts 68 : 🌾 Lentils & Rice Sorting ASMR | Chopstick Sound | No Talking #shorts](https://www.youtube.com/watch?v=djKDtLv8D_s)  
+  ![](https://i.ytimg.com/vi/djKDtLv8D_s/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:00:31 (UTC) — **کانال:** [MEHBUB ASMR](https://www.youtube.com/channel/UCmHt2XTljGVR3A8XV7xoMCQ)  
+- **تاریخ انتشار:** 2026-12-16 14:39:31 (UTC) — **کانال:** [Razan Mtz](https://www.youtube.com/channel/UCcAVFXc-FbsDV-SLYsSzihA)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Foil paper every crinkle whispers romance. #FoilASMR #AluminiumFoilASMR #ASMR #Satisfying #Relaxing](https://www.youtube.com/watch?v=fuOlR2PpP3Y)  
-  ![](https://i.ytimg.com/vi/fuOlR2PpP3Y/hqdefault.jpg)
+  **عنوان:** [Zero residue, 100% satisfaction guaranteed. #asmr #satisfying #shortvideo #decompress #waxcracking](https://www.youtube.com/watch?v=J5HUrGYv0QM)  
+  ![](https://i.ytimg.com/vi/J5HUrGYv0QM/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:00:26 (UTC) — **کانال:** [喻子墨Monica](https://www.youtube.com/channel/UCUZgyn4sV4s-vMozASANflQ)  
+- **تاریخ انتشار:** 2026-12-16 14:24:26 (UTC) — **کانال:** [Us Candy](https://www.youtube.com/channel/UCQXn2YOXVVEkqJEpSyi1tAA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🩷ASMR Orbit Gum Opening Soft Sounds (No Talking) #asmr #shorts🍭🩷🍬](https://www.youtube.com/watch?v=tY4qU9qsZdQ)  
+  ![](https://i.ytimg.com/vi/tY4qU9qsZdQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:18:17 (UTC) — **کانال:** [Jelly Makeup Things](https://www.youtube.com/channel/UC5CB3TVxItaA2lPfyQndnYg)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [I Made Ball Face Mask #asmr #asmrforsleep #relaxing #sleep #tingles #facemask](https://www.youtube.com/watch?v=DstFFf7se-Y)  
+  ![](https://i.ytimg.com/vi/DstFFf7se-Y/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:13:11 (UTC) — **کانال:** [What If You...](https://www.youtube.com/channel/UCiTApMMzJ6GRWagxE0hR6nA)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [No Talking For A Whole Year?! 🤫 #shorts](https://www.youtube.com/watch?v=QwqX9zD04tI)  
+  ![](https://i.ytimg.com/vi/QwqX9zD04tI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:08:24 (UTC) — **کانال:** [beautybyayeshh](https://www.youtube.com/channel/UCTxblNH2EhJonU8NfafDZMQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Winter essentials ❄️🧴 Part 3 ft @vaseline_pakistan  | No Talking ASMR](https://www.youtube.com/watch?v=PQX-jYT1sEU)  
+  ![](https://i.ytimg.com/vi/PQX-jYT1sEU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:06:07 (UTC) — **کانال:** [TRI ASMR](https://www.youtube.com/channel/UCMQfO9NIqKcNGVF6OLUeRNg)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [🔥 Insanely Satisfying Metal Tube Rolling ASMR 🤯 | No Talking! #Shorts](https://www.youtube.com/watch?v=Td2d8M_BJfc)  
+  ![](https://i.ytimg.com/vi/Td2d8M_BJfc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:00:24 (UTC) — **کانال:** [Cute Stickers ASMR💗](https://www.youtube.com/channel/UCJbn-uuV5TsoGzAlHupcOdQ)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Poppy playtime ✨Stickers ASMR #poppyplaytime #huggywuggy #shorts #sticker](https://www.youtube.com/watch?v=abCRljHAiU8)  
+  ![](https://i.ytimg.com/vi/abCRljHAiU8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:00:21 (UTC) — **کانال:** [Lolly Hush](https://www.youtube.com/channel/UCX4hLQBuuKnEEbriJvhmQYg)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [Satisfying ASMR Giant Kinder Surprise Maxi Christmas Egg Unboxing / No Talking](https://www.youtube.com/watch?v=gU7vnswSD48)  
+  ![](https://i.ytimg.com/vi/gU7vnswSD48/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:00:18 (UTC) — **کانال:** [Yum Yum Bites ](https://www.youtube.com/channel/UCzwJ3RU6OurJtT_6wvMqnlw)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Crushing & Unwrapping BIG Opus Chocolate ASMR! 🍫🍯 (No Talking) #shorts #candy #satisfying](https://www.youtube.com/watch?v=z67Q-AgxHRk)  
+  ![](https://i.ytimg.com/vi/z67Q-AgxHRk/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:00:16 (UTC) — **کانال:** [SHADOW PLAY 77](https://www.youtube.com/channel/UCs43GQ7Q3o7zQcYOzKbkXsg)  
   **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [ASMR沉浸式卸拉丁大浓妆🤣 #沉浸式卸妆 #国标舞妆容与发型 #ASMR  #喻子墨 #eLL卸妆油](https://www.youtube.com/watch?v=yUepShPPPyE)  
-  ![](https://i.ytimg.com/vi/yUepShPPPyE/hqdefault.jpg)
+  **عنوان:** [Need for Speed 🔥 | Satisfying Keyboard & Mouse Sounds ASMR (No Talking)](https://www.youtube.com/watch?v=DL_VoOic9Oc)  
+  ![](https://i.ytimg.com/vi/DL_VoOic9Oc/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:00:21 (UTC) — **کانال:** [Foil ASMR Painting ](https://www.youtube.com/channel/UCFbwZhEPP6Ijb3WHnPXLaUQ)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Moon & Stars Foil Art 🌙✨ #FoilArt #ASMR #RelaxingArt #SatisfyingDrawing #Shorts](https://www.youtube.com/watch?v=qv8gcB1nliE)  
-  ![](https://i.ytimg.com/vi/qv8gcB1nliE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:00:15 (UTC) — **کانال:** [Sound Lab ASMR](https://www.youtube.com/channel/UCCDIf5bGYFgliZUQWtmSM_w)  
+- **تاریخ انتشار:** 2026-12-16 14:00:13 (UTC) — **کانال:** [Quiet Kitchen Home](https://www.youtube.com/channel/UCdFoS0KXGgWy1tJyhOrQI_A)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [#ASMR No Beat Added, Just the Sound of Real Movement](https://www.youtube.com/watch?v=u971oG51-ZI)  
-  ![](https://i.ytimg.com/vi/u971oG51-ZI/hqdefault.jpg)
+  **عنوان:** [Quiet Plant Watering 🌿 Hands Only, No Talking #shorts](https://www.youtube.com/watch?v=vloNDiZLT_E)  
+  ![](https://i.ytimg.com/vi/vloNDiZLT_E/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:00:13 (UTC) — **کانال:** [ProCaseWorld](https://www.youtube.com/channel/UChLMkmkp7csNATvKTiGYvHg)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [ASMR Choosing My iPad Case 💜🤍 | Purple or White iPad Case With Nail Tapping](https://www.youtube.com/watch?v=gsMeVVZxxL8)  
-  ![](https://i.ytimg.com/vi/gsMeVVZxxL8/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 14:00:06 (UTC) — **کانال:** [Mayya Cooks](https://www.youtube.com/channel/UCGxullSemDhrqEDU3CDCKcg)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [Egg Curry Recipe - Rich and Spicy! | Silent Cooking ASMR | No Talking](https://www.youtube.com/watch?v=SzjpU7b5G-U)  
+  ![](https://i.ytimg.com/vi/SzjpU7b5G-U/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:00:12 (UTC) — **کانال:** [KronoLab ](https://www.youtube.com/channel/UC0wqzqXgMwy6n_l15aI9uCg)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Anneme leğen ve çatalla uyku ASMR'ı 😂](https://www.youtube.com/watch?v=N8rswSQTaDA)  
-  ![](https://i.ytimg.com/vi/N8rswSQTaDA/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:00:06 (UTC) — **کانال:** [EMRE DEMİRTÜRK](https://www.youtube.com/channel/UCTBa8nI9a7K8eLBcdoAeTFQ)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Puma Orbita Cup PL 📦⚽️  #asmr #unboxing](https://www.youtube.com/watch?v=thNvuOu2K3Q)  
-  ![](https://i.ytimg.com/vi/thNvuOu2K3Q/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:00:06 (UTC) — **کانال:** [TOMMIPOP](https://www.youtube.com/channel/UC7Q20ohBN_liCXqjByAwAjQ)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Sonic tissues #trend #toys #asmr #experiment #papernapkin #shorts #fyp #babyshark #labubu #sonic](https://www.youtube.com/watch?v=MEcrbpIc09E)  
-  ![](https://i.ytimg.com/vi/MEcrbpIc09E/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:59:42 (UTC) — **کانال:** [Joshua Beaumont](https://www.youtube.com/channel/UCap3yNoR4I18e2m0KWTxwxw)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Hike ready with YETI Skala Backpack 32 🏔️ #asmr #yeti  #unboxing #mountains #backpack](https://www.youtube.com/watch?v=-rg7V9u2BH8)  
-  ![](https://i.ytimg.com/vi/-rg7V9u2BH8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:58:46 (UTC) — **کانال:** [ChocoSonic Bites ](https://www.youtube.com/channel/UCv0De2Tcsvy-kv_O7pZBD3g)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Opening Colorful Candy Balls Packs ASMR 🍬🌈✨ #shorts](https://www.youtube.com/watch?v=vwtOnStxoRQ)  
-  ![](https://i.ytimg.com/vi/vwtOnStxoRQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:55:09 (UTC) — **کانال:** [Beauty satisfying Asmr](https://www.youtube.com/channel/UCq7_BlezPvPsolgCkXERXmw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [shimmering blushing cheeks ASMR satisfying #asmr #viral](https://www.youtube.com/watch?v=7aFTn6R8LDo)  
-  ![](https://i.ytimg.com/vi/7aFTn6R8LDo/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:50:12 (UTC) — **کانال:** [Satin Grain](https://www.youtube.com/channel/UCyas6d6QEX-bwcy80XkeT2A)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [0% vs 100% Softness: Satisfying Golden Star Perfect Fit Physics | 3D ASMR #asmr](https://www.youtube.com/watch?v=LNjtHRO5cHE)  
-  ![](https://i.ytimg.com/vi/LNjtHRO5cHE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:50:09 (UTC) — **کانال:** [Multanimitticrush03c ](https://www.youtube.com/channel/UC-jdbk1E8e-HUWMOafY9Hbw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [⚪ Crushing Solid Chalk Into Fine Powder](https://www.youtube.com/watch?v=4pKqn62RqtI)  
-  ![](https://i.ytimg.com/vi/4pKqn62RqtI/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:50:00 (UTC) — **کانال:** [Aadi XYZ](https://www.youtube.com/channel/UCHPG9A22eKZDYxvrPfhanng)  
+- **تاریخ انتشار:** 2026-12-16 13:52:44 (UTC) — **کانال:** [Ayush's asmr](https://www.youtube.com/channel/UCqPt7GbxF0WT5-I2zKZ4_uA)  
   **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Panipuri || #viral #funny #vinestar #comedy #satisfying #asmr #reels #shorts](https://www.youtube.com/watch?v=uSSQI_12Dgw)  
-  ![](https://i.ytimg.com/vi/uSSQI_12Dgw/hqdefault.jpg)
+  **عنوان:** [🔴 LIVE 4: Lentil Sorting ASMR | Relaxing Chopstick Sounds | No Talking #asmr](https://www.youtube.com/watch?v=CTkGdW969JE)  
+  ![](https://i.ytimg.com/vi/CTkGdW969JE/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 12:48:59 (UTC) — **کانال:** [AHZ Gaming](https://www.youtube.com/channel/UCK7jxVukZsDWHg7AQLGWf1w)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Satisfying Unboxing Super Mario Bros | Review ASMR Mario Compilation](https://www.youtube.com/watch?v=-yECx0SzCnI)  
-  ![](https://i.ytimg.com/vi/-yECx0SzCnI/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 13:49:01 (UTC) — **کانال:** [Good Place To Relax](https://www.youtube.com/channel/UCnDPEwwRG_Mim0AQQt0Lexw)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Slow Ice Water ASMR for Sleep & Relaxation 🌙 No Talking #asmr #shorts](https://www.youtube.com/watch?v=1QJp1XHHX78)  
+  ![](https://i.ytimg.com/vi/1QJp1XHHX78/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 12:43:38 (UTC) — **کانال:** [Multanimitticrush03c ](https://www.youtube.com/channel/UC-jdbk1E8e-HUWMOafY9Hbw)  
+- **تاریخ انتشار:** 2026-12-16 13:46:19 (UTC) — **کانال:** [fruit asmr](https://www.youtube.com/channel/UC5ITMq2kEgKvQR9pqMmgAxg)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏺 Satisfying Clay Crushing ASMR](https://www.youtube.com/watch?v=r11Tz8--HBs)  
-  ![](https://i.ytimg.com/vi/r11Tz8--HBs/hqdefault.jpg)
+  **عنوان:** [Satisfying Fruit Cutting ASMR 🫜 | No Talking #ASMR #FruitCutting #Shorts](https://www.youtube.com/watch?v=SyWjhdNIiyg)  
+  ![](https://i.ytimg.com/vi/SyWjhdNIiyg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:39:41 (UTC) — **کانال:** [SuperCute1006](https://www.youtube.com/channel/UC01m4ij7a4tSwREerMNu6wg)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Cucumber Chopping ASMR | No Talking #ASMR #Shorts](https://www.youtube.com/watch?v=Lr7wCxqoOWY)  
+  ![](https://i.ytimg.com/vi/Lr7wCxqoOWY/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:35:12 (UTC) — **کانال:** [AV AI](https://www.youtube.com/channel/UC3WnanmeI7TkDTFPsiWhuwQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Orange and  brown soap crushing 🫠🧼 #satisfying #asmr #shorts](https://www.youtube.com/watch?v=N-BgYdwe7ok)  
+  ![](https://i.ytimg.com/vi/N-BgYdwe7ok/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:33:25 (UTC) — **کانال:** [ASMRDelight](https://www.youtube.com/channel/UCSpTWnkk2_e513AfdLSULog)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Relaxing Cooking ASMR | No Talking#RelaxingASMR #NoTalkingASMR #KitchenASMR](https://www.youtube.com/watch?v=HMknPS3I_s8)  
+  ![](https://i.ytimg.com/vi/HMknPS3I_s8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:30:50 (UTC) — **کانال:** [ASMR HAIR](https://www.youtube.com/channel/UCTYycm26c3JHlyNvQWZqZPg)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [No Talking Hair Salon ASMR 💆‍♀️ Relaxing Hair Brushing & Gentle Combing | Satisfying Sounds](https://www.youtube.com/watch?v=-LhY9uG5YIQ)  
+  ![](https://i.ytimg.com/vi/-LhY9uG5YIQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:29:22 (UTC) — **کانال:** [The Flavor India](https://www.youtube.com/channel/UCPh4GrQ4NjImgXRhdr_UGzg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Crispy Bread Egg Puffs 🥚 | ASMR Cooking](https://www.youtube.com/watch?v=YlZTC203gmI)  
+  ![](https://i.ytimg.com/vi/YlZTC203gmI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:27:47 (UTC) — **کانال:** [FPS](https://www.youtube.com/channel/UCE4kghdxL2taqenW7HBlong)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [ASMR | To Create Is To Explore 👨‍🎨 #asmr #art #shorts](https://www.youtube.com/watch?v=ffh79kr41c4)  
+  ![](https://i.ytimg.com/vi/ffh79kr41c4/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:26:13 (UTC) — **کانال:** [mystyle](https://www.youtube.com/channel/UC5EWXpuo9Jx-mvVdBHE0Qbg)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Make mini hot pot with me🥘🥩 #asmr #hotpot #shorts #ramen](https://www.youtube.com/watch?v=_tY5Ql0Xhtk)  
+  ![](https://i.ytimg.com/vi/_tY5Ql0Xhtk/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:25:28 (UTC) — **کانال:** [RelaxingAsmr4u](https://www.youtube.com/channel/UCl2HGeBVdgLi2BeRCBC-f8Q)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Yellow Kinetic Sand CuttingASMR - No Talking](https://www.youtube.com/watch?v=_W3EebQF1_I)  
+  ![](https://i.ytimg.com/vi/_W3EebQF1_I/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:25:00 (UTC) — **کانال:** [Daily Satisfying](https://www.youtube.com/channel/UCP4Gh6bq9Sz-x9tt0eMkLVQ)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [The Beautiful Satisfying sand cake relaxing Asmr 😳 #short#virl#asmr](https://www.youtube.com/watch?v=HvpO948yOB0)  
+  ![](https://i.ytimg.com/vi/HvpO948yOB0/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:15:39 (UTC) — **کانال:** [Wania’s Kitchen ASMR](https://www.youtube.com/channel/UCh_wR9VtOTNHZZ60hzZla7w)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [• Super Crispy Air Fryer Sweet Potato Fries 🍠🍟 [ASMR No Talking] #shorts #airfryer #foodasmr](https://www.youtube.com/watch?v=c2NuTipso2I)  
+  ![](https://i.ytimg.com/vi/c2NuTipso2I/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:14:43 (UTC) — **کانال:** [Flavour plates ASMR](https://www.youtube.com/channel/UCT4kodY56LUGjqytSgWR_IQ)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Chocolate milk jelly cake #asmr #chocolatemilkjelly #asmrvideos](https://www.youtube.com/watch?v=h4JmbFJjNBw)  
+  ![](https://i.ytimg.com/vi/h4JmbFJjNBw/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:10:26 (UTC) — **کانال:** [Plumber Seichan](https://www.youtube.com/channel/UC8U46boPJOHyhTwyQIwv9hw)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Marking PVC pipes with a gauge | No talking, just work sounds](https://www.youtube.com/watch?v=5wAC-Ow1-GY)  
+  ![](https://i.ytimg.com/vi/5wAC-Ow1-GY/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:06:13 (UTC) — **کانال:** [Madison Elrick](https://www.youtube.com/channel/UCp40k1IUI92PoGGuQmd6X0w)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Icescrew ASMR #winter #mountains #banff #canada #alberta #asmr](https://www.youtube.com/watch?v=HErTzvMpsi4)  
+  ![](https://i.ytimg.com/vi/HErTzvMpsi4/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:02:48 (UTC) — **کانال:** [Character Comedy Lab](https://www.youtube.com/channel/UCLIgDkRxJjH5VWVl0mGA3Vw)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Text To Speech 🍔 ASMR Cake Storytime @gabrielafloresv_ #cake #asmr #story #fyp #gracioso #risas](https://www.youtube.com/watch?v=9vMk5fOvbeM)  
+  ![](https://i.ytimg.com/vi/9vMk5fOvbeM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:02:18 (UTC) — **کانال:** [New Relaxation](https://www.youtube.com/channel/UCza-JAxGoWLNx4tlq_3mReg)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [that very relaxing sound #asmr #vibes #relaxing](https://www.youtube.com/watch?v=QCwsBa-yfNE)  
+  ![](https://i.ytimg.com/vi/QCwsBa-yfNE/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:00:38 (UTC) — **کانال:** [ProCaseWorld](https://www.youtube.com/channel/UChLMkmkp7csNATvKTiGYvHg)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [CHRISTMAS iPad CASE UNWRAPPING ASMR 🎄🎁 | Blue or Grey?](https://www.youtube.com/watch?v=RdXrxfqkmv8)  
+  ![](https://i.ytimg.com/vi/RdXrxfqkmv8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:00:28 (UTC) — **کانال:** [[ASMR] Quiet Mind](https://www.youtube.com/channel/UCpJRGSItyBal1klZtsJcrYQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Honey ASMR 🎧 No Talking for Deep Sleep](https://www.youtube.com/watch?v=pi3aFA089CU)  
+  ![](https://i.ytimg.com/vi/pi3aFA089CU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:00:17 (UTC) — **کانال:** [MEHBUB ASMR](https://www.youtube.com/channel/UCmHt2XTljGVR3A8XV7xoMCQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Relax, listen, and enjoy the satisfying foil sounds. #OddlySatisfying #ASMR #Relaxation #Satisfying](https://www.youtube.com/watch?v=9ME8--IGpnM)  
+  ![](https://i.ytimg.com/vi/9ME8--IGpnM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:00:12 (UTC) — **کانال:** [Asmr iba](https://www.youtube.com/channel/UCQNsWpuVNxC1Ei9WEsqFszQ)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [Painting ASMR 🎨 Satisfying Sounds (No Talking) part10 #shorts](https://www.youtube.com/watch?v=ypEO0A5ts1M)  
+  ![](https://i.ytimg.com/vi/ypEO0A5ts1M/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:00:12 (UTC) — **کانال:** [Pawse & Panic](https://www.youtube.com/channel/UCYxv2DbTyS0nF_zFvF7v3QQ)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [She Said No Talking. So We Sang. 😹 #Shorts](https://www.youtube.com/watch?v=GHSONc9yl6k)  
+  ![](https://i.ytimg.com/vi/GHSONc9yl6k/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:00:03 (UTC) — **کانال:** [Slime World](https://www.youtube.com/channel/UCxM9C5QwuB8MEIclpKhXEjw)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [What ASMR slime will be like 🧶🦁🍑 #slimeworld #slime #asmr](https://www.youtube.com/watch?v=iU-KhylTnVA)  
+  ![](https://i.ytimg.com/vi/iU-KhylTnVA/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:58:03 (UTC) — **کانال:** [Lastochka](https://www.youtube.com/channel/UCm2yoCjrEceJiz32J6MpEqg)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [ASMR:CHRISTMAS CHOCOLATE #food #mukbang #asmr](https://www.youtube.com/watch?v=qsuCZPCGC38)  
+  ![](https://i.ytimg.com/vi/qsuCZPCGC38/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:57:06 (UTC) — **کانال:** [World of Relaxing ASMR](https://www.youtube.com/channel/UCG4CPKX4CrICeSmEuRLTkJA)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [FUFUSQUISHY SHOWCASE 🥜🥜Peanut#asmr#satisfying](https://www.youtube.com/watch?v=fZb_G52HLS8)  
+  ![](https://i.ytimg.com/vi/fZb_G52HLS8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:54:40 (UTC) — **کانال:** [Meme Vibe](https://www.youtube.com/channel/UCTKxx7KXA9vwh0N3VwAdTyA)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Text To Speech 🍋 ASMR Cake Storytime @alfredolarin #cake #asmr #story #fyp #gracioso #risas](https://www.youtube.com/watch?v=62so-GMkd2A)  
+  ![](https://i.ytimg.com/vi/62so-GMkd2A/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:53:16 (UTC) — **کانال:** [LUMI ASMR ](https://www.youtube.com/channel/UCUc2WOku0IQnXg8sjuEPGzw)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [🔴Live 2 | Lentil Sorting ASMR | Relaxing Chopstick Sounds | No Talking](https://www.youtube.com/watch?v=qlZ3axJ1PAM)  
+  ![](https://i.ytimg.com/vi/qlZ3axJ1PAM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:49:43 (UTC) — **کانال:** [Stan 3D](https://www.youtube.com/channel/UCR2_6XTV7b1IkHDvXNG5phQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [3D Printed Quantum Santa - ASMR](https://www.youtube.com/watch?v=u0Ya67WUOM4)  
+  ![](https://i.ytimg.com/vi/u0Ya67WUOM4/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:45:04 (UTC) — **کانال:** [Oddly Satisfying Chocolate ](https://www.youtube.com/channel/UCxq35ry2DYpmLOkuK--SGvA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Trending Lollipop Twist & Candy Opening 🍭 No Talking ASMR #shorts #chocolate #satisfying #asmr](https://www.youtube.com/watch?v=0nG8S3xlXjg)  
+  ![](https://i.ytimg.com/vi/0nG8S3xlXjg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:41:26 (UTC) — **کانال:** [Small Bracelet](https://www.youtube.com/channel/UCc2jdqBQ9zZ3tWqiOznOPXw)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [💛+💛+💛#pineapple #asmr #satisfying](https://www.youtube.com/watch?v=RfwA024VmRQ)  
+  ![](https://i.ytimg.com/vi/RfwA024VmRQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:40:39 (UTC) — **کانال:** [Sleep Ear ASMR HK](https://www.youtube.com/channel/UCU5L-iyYsZrE28jEl4uuxWQ)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [ASMR Gentle Ear Tapping No Talking | Deep Sleep Tingles #shorts](https://www.youtube.com/watch?v=NM2-lW-54Vg)  
+  ![](https://i.ytimg.com/vi/NM2-lW-54Vg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:39:01 (UTC) — **کانال:** [    Divya’s Food Diary](https://www.youtube.com/channel/UCd173ZBMncjRr7jLJWR2BOQ)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Village Style Dahi Vada 🌴 | Traditional South Indian Cooking ASMR | No Talking](https://www.youtube.com/watch?v=jDSwsHSd0jc)  
+  ![](https://i.ytimg.com/vi/jDSwsHSd0jc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:35:31 (UTC) — **کانال:** [Potato King Asmr ](https://www.youtube.com/channel/UCG4m58D3mxMCbnlrZw7fOsA)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Super crispy blooming potato 2.0 #shorts #asmr #potato #chips](https://www.youtube.com/watch?v=iaYNAiAvdzw)  
+  ![](https://i.ytimg.com/vi/iaYNAiAvdzw/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:34:55 (UTC) — **کانال:** [Snap Rush 1m](https://www.youtube.com/channel/UCb5ukiUPJpMjRTHhokCDrfg)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [😂Crazy No-Talking Challenge! Who Will Win This Hilarious Game? 🤣🥤 #shorts](https://www.youtube.com/watch?v=Vi4YgoIs19M)  
+  ![](https://i.ytimg.com/vi/Vi4YgoIs19M/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:30:34 (UTC) — **کانال:** [Rustic wonders](https://www.youtube.com/channel/UCkC_1RHq5P7WaO5VAiwSJ9g)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Amazing Makrut Lime Harvesting & Cutting 🍋💚 | No Talking | Natural ASMR Sounds | Exotic Fruit](https://www.youtube.com/watch?v=TbVU82ha7hQ)  
+  ![](https://i.ytimg.com/vi/TbVU82ha7hQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:30:26 (UTC) — **کانال:** [AI Foodie World](https://www.youtube.com/channel/UCtpsycDd3427TsDxQ5Oc9BA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Chicken Wings Eating & Whiskey Drinking ASMR | No Talking #satisfying #asmr](https://www.youtube.com/watch?v=cV5asY2bfI8)  
+  ![](https://i.ytimg.com/vi/cV5asY2bfI8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:30:24 (UTC) — **کانال:** [ai moved ](https://www.youtube.com/channel/UCAZSVXRYndmbtrjiEtxtfOA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Relaxing car unboxing sounds, no talking. Headphones recommended 🎧 #asmr #unboxing #cars #shorts](https://www.youtube.com/watch?v=NxXqUrHwV6c)  
+  ![](https://i.ytimg.com/vi/NxXqUrHwV6c/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:30:23 (UTC) — **کانال:** [Softform Signal ASMR](https://www.youtube.com/channel/UCEDWpfBeeK1jrC4qY6DMwzw)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Three Clay Cups, Three Soft Taps | No Talking ASMR](https://www.youtube.com/watch?v=vtuz15rgaqQ)  
+  ![](https://i.ytimg.com/vi/vtuz15rgaqQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:30:19 (UTC) — **کانال:** [YOUTUBER JALEES BHAI](https://www.youtube.com/channel/UCt8JZ1yvlVzKi1vNUDJKqyQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Cleaning Chaku satisfying asmr 🔥](https://www.youtube.com/watch?v=60GVcWQ4zp4)  
+  ![](https://i.ytimg.com/vi/60GVcWQ4zp4/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:30:18 (UTC) — **کانال:** [Abdal Short](https://www.youtube.com/channel/UCTXQwTX8RUyK733tbdOHDcw)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [😍 Colorful Smiley Sand Cakes! 🔴🟢⚫ Super Satisfying ASMR Video 🤩 #Shorts](https://www.youtube.com/watch?v=gY0xRDaBEMI)  
+  ![](https://i.ytimg.com/vi/gY0xRDaBEMI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:30:16 (UTC) — **کانال:** [Zxr Motu](https://www.youtube.com/channel/UC1nukbV5YzQXU3mlWhjQw4Q)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Marbles Run and More ASMR🤩#satisfying #asmr #cat#marblerun#cute](https://www.youtube.com/watch?v=QnuUohNSKNE)  
+  ![](https://i.ytimg.com/vi/QnuUohNSKNE/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:30:07 (UTC) — **کانال:** [SatisfyJoy ASMR](https://www.youtube.com/channel/UCfNcGsTwDNxP52Ckj4D1cqQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Boomer Krunch Unboxing ASMR 😍 | No Talking #OddlySatisfying #boomer](https://www.youtube.com/watch?v=HQFOPd-xtvA)  
+  ![](https://i.ytimg.com/vi/HQFOPd-xtvA/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:29:32 (UTC) — **کانال:** [Magic Whisper Studio](https://www.youtube.com/channel/UCDBNxiX2vlLLalgeuw2bAKQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [FUFUSQUISHY ASMR🥟🥟DUMPLING#asmr#satisfying](https://www.youtube.com/watch?v=ZqNGWakPLIU)  
+  ![](https://i.ytimg.com/vi/ZqNGWakPLIU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:24:41 (UTC) — **کانال:** [It’s Ammara](https://www.youtube.com/channel/UC8I6L2EpjqRK5zGjCAhZFFg)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Soft & Crispy Toast ASMR 🍞 (No Talking) #asmr  #asmrforsleep  #satisfying](https://www.youtube.com/watch?v=_86_fBefUSc)  
+  ![](https://i.ytimg.com/vi/_86_fBefUSc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:20:47 (UTC) — **کانال:** [by_saado](https://www.youtube.com/channel/UCYW6dDsEygq223HH8UP2n9w)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Best one:Happy Birthday Uncle 🎂Day 2. No Talking Just discipline. #day2 #happybirthday](https://www.youtube.com/watch?v=ZPuwVyhae6U)  
+  ![](https://i.ytimg.com/vi/ZPuwVyhae6U/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:18:18 (UTC) — **کانال:** [Candy Rocc ASMR](https://www.youtube.com/channel/UC4QA0_J-59cikOJgeRWwuFg)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Hard candy vs garlic press ASMR No Talking](https://www.youtube.com/watch?v=iAFqLyvgtQU)  
+  ![](https://i.ytimg.com/vi/iAFqLyvgtQU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:16:07 (UTC) — **کانال:** [Shreya's Cake & Kitchen ASMR](https://www.youtube.com/channel/UCCKTvP42qexu1MJC_VslFpw)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Chocolate Muffins Recipe ASMR  #asmr #food #asmrsounds #chocolate #cake #youtubeshorts #shorts](https://www.youtube.com/watch?v=djUQ3GbUJfA)  
+  ![](https://i.ytimg.com/vi/djUQ3GbUJfA/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:10:17 (UTC) — **کانال:** [Sorting ASMR](https://www.youtube.com/channel/UCEltUXqx9PHjLlMovrg_9ug)  
+  **مدت:** حدود 0.0 دقیقه  
+  **عنوان:** [🔴 LIVE  | Lentil & Rice Sorting ASMR | Satisfying Relaxing Sounds | No Talking #live](https://www.youtube.com/watch?v=I-6rSqMJVX8)  
+  ![](https://i.ytimg.com/vi/I-6rSqMJVX8/hqdefault.jpg?v=6b22d019)
+
+- **تاریخ انتشار:** 2026-12-16 12:08:36 (UTC) — **کانال:** [Elora Diary](https://www.youtube.com/channel/UCslJ4dh4MdBlej7IW9TA99Q)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Satisfying Unboxing Super Mario Bros | Review ASMR Mario Compilation](https://www.youtube.com/watch?v=SUYTofxmCsU)  
+  ![](https://i.ytimg.com/vi/SUYTofxmCsU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:01:22 (UTC) — **کانال:** [ColaMons](https://www.youtube.com/channel/UCqJld1BUbpTMz6zzLTrwEEw)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Satisfying Unboxing Super Mario Bros | Review ASMR Mario Compilation](https://www.youtube.com/watch?v=ujoyjW2LC94)  
+  ![](https://i.ytimg.com/vi/ujoyjW2LC94/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:00:38 (UTC) — **کانال:** [Biraz Elmas](https://www.youtube.com/channel/UCinGwSrTZbdkCS6EjlhNybQ)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [KARDEŞİMİ KURTARDIM... #asmr #roblox](https://www.youtube.com/watch?v=_r-Tn7xOXxs)  
+  ![](https://i.ytimg.com/vi/_r-Tn7xOXxs/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:00:36 (UTC) — **کانال:** [Village Food  ASMR](https://www.youtube.com/channel/UCwuQl5lWvsDhE_vpGpcOXoQ)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [Village Style Paneer Curry 😍 | Traditional Indian Paneer Cooking ASMR | No Talking #shorts](https://www.youtube.com/watch?v=Oo381v1CQbI)  
+  ![](https://i.ytimg.com/vi/Oo381v1CQbI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:00:31 (UTC) — **کانال:** [Stoney Choi](https://www.youtube.com/channel/UCbwccxERsA8vUT6UGM5WZFA)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Sausage #mukbang #asmr](https://www.youtube.com/watch?v=HZe1P7i2T4c)  
+  ![](https://i.ytimg.com/vi/HZe1P7i2T4c/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:00:27 (UTC) — **کانال:** [Hush Repairs](https://www.youtube.com/channel/UCaaHDO7x4ZPs_7y_nFQyR8Q)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [16 Satisfying Home Repairs | ASMR Restoration (No Talking)](https://www.youtube.com/watch?v=cZNoDFotmNg)  
+  ![](https://i.ytimg.com/vi/cZNoDFotmNg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:00:21 (UTC) — **کانال:** [ARTOCMIX](https://www.youtube.com/channel/UCZEI9DVzQ1uoiEkXL8ofDsQ)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Fashionable Coca-Cola gel nail stickers#shorts #nailart #gelnail #asmr](https://www.youtube.com/watch?v=fukNnCeiC1w)  
+  ![](https://i.ytimg.com/vi/fukNnCeiC1w/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:00:18 (UTC) — **کانال:** [NEXVURA](https://www.youtube.com/channel/UCYqjDZocsvcw15PThAitbLQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Satisfying Panda Drop ASMR #shorts #satisfying #asmr](https://www.youtube.com/watch?v=Xd7EOFp_qFQ)  
+  ![](https://i.ytimg.com/vi/Xd7EOFp_qFQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:00:18 (UTC) — **کانال:** [Yum Crinkle ASMR](https://www.youtube.com/channel/UCUIxHSssknJGf-FV9Wf7joQ)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Ozmo Cornet Mini Cone ASMR 🍦🍫 | No Talking Candy Unboxing #shorts #asmr](https://www.youtube.com/watch?v=qf7jVBChcFk)  
+  ![](https://i.ytimg.com/vi/qf7jVBChcFk/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:00:18 (UTC) — **کانال:** [Rain Window Calm](https://www.youtube.com/channel/UC806hNrg-QFxoahQLar6Kcg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Rain on the Window at Dawn: No Talking](https://www.youtube.com/watch?v=NWqovOrjpsc)  
+  ![](https://i.ytimg.com/vi/NWqovOrjpsc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:00:11 (UTC) — **کانال:** [HooHooDay](https://www.youtube.com/channel/UCt06niyv6P3nzADvHgQ3_rA)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [💛💜Squishy ASMR 🫧 #orbeez  #squishytoy #asmr #satisfying #fidgettoys #diy](https://www.youtube.com/watch?v=Irwsg2nLj8g)  
+  ![](https://i.ytimg.com/vi/Irwsg2nLj8g/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:00:07 (UTC) — **کانال:** [Island spoon asmr ](https://www.youtube.com/channel/UCS0z6LfNHIADtvOgR8A9LOQ)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [𝐌𝐚𝐤𝐢𝐧𝐠 𝐒𝐩𝐢𝐜𝐲 𝐁𝐮𝐥𝐝𝐚𝐤 𝐑𝐚𝐦𝐞𝐧 𝐰𝐢𝐭𝐡 𝐄𝐠𝐠, 𝐒𝐚𝐮𝐬𝐚𝐠𝐞 & 𝐂𝐮𝐫𝐫𝐲 𝐋𝐞𝐚𝐯𝐞𝐬 𝐀𝐒𝐌𝐑 🔥🍜🥚](https://www.youtube.com/watch?v=d_6geuhA0s8)  
+  ![](https://i.ytimg.com/vi/d_6geuhA0s8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:00:06 (UTC) — **کانال:** [Mocktails ASMR | Drinks & Sounds](https://www.youtube.com/channel/UCdyl7OfcVK6gt-Fzw8rXV6w)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [𝐁𝐋𝐀𝐂𝐊𝐁𝐄𝐑𝐑𝐘 𝐈𝐂𝐄𝐃 𝐓𝐄𝐀 🫐🍋 | Blackberry & Lemon ASMR #shorts](https://www.youtube.com/watch?v=1-bkWu1q7SA)  
+  ![](https://i.ytimg.com/vi/1-bkWu1q7SA/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:00:03 (UTC) — **کانال:** [Miss Jolly - Asmr creator🫧](https://www.youtube.com/channel/UConVc3vHhsMJ_SRyGLcR5wA)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [Millennium Chocolate ASMR 🍫 | No Talking | Satisfying Chocolate Sounds #asmr #chocolate](https://www.youtube.com/watch?v=hY18TYk-FZg)  
+  ![](https://i.ytimg.com/vi/hY18TYk-FZg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:55:31 (UTC) — **کانال:** [Mario Toy ASMR](https://www.youtube.com/channel/UC9KociimKrnSn4uaIi3HTXQ)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Satisfying Unboxing Super Mario Bros | Review ASMR Mario Compilation](https://www.youtube.com/watch?v=4c6xCIJOyFs)  
+  ![](https://i.ytimg.com/vi/4c6xCIJOyFs/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:52:10 (UTC) — **کانال:** [CandyZz Asmr ](https://www.youtube.com/channel/UCqMK4A201KEUG4U0-y7Bnsg)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [M&M’s Tin unboxing with rainbow 🌈  beads #satisfying #asmr # #toys](https://www.youtube.com/watch?v=h8O6R3pmVTk)  
+  ![](https://i.ytimg.com/vi/h8O6R3pmVTk/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:49:50 (UTC) — **کانال:** [farmiscooking](https://www.youtube.com/channel/UCJWshyM6-EzjS-qVFEWzbLg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [แซลมอนทั้งตัว😋✨ #salmon #cooking #แซลมอน #asmr #mukbang #eating #yummy](https://www.youtube.com/watch?v=GaSyFjmoPIk)  
+  ![](https://i.ytimg.com/vi/GaSyFjmoPIk/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:47:21 (UTC) — **کانال:** [Sonakshi Tales AI](https://www.youtube.com/channel/UC5Qm4gLWysaH9VCQAgvFk2A)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [Bahu ne lagaya 'Videshi Magnetic Charcoal Pack' 😱🧲 Saas ka reaction dekho! 😂 #shorts #saasbahu](https://www.youtube.com/watch?v=5KN4sEayeIs)  
+  ![](https://i.ytimg.com/vi/5KN4sEayeIs/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:44:36 (UTC) — **کانال:** [Namii Bites](https://www.youtube.com/channel/UC-LpZBVJLHBb6mcnXgc2t6g)  
+  **مدت:** حدود 1.0 دقیقه  
+  **عنوان:** [Burger King Mukbang ASMR 🍔 Cheddar Dip, No Talking](https://www.youtube.com/watch?v=Nk1MBmm6B-A)  
+  ![](https://i.ytimg.com/vi/Nk1MBmm6B-A/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:40:20 (UTC) — **کانال:** [The Sand ArtWorld ](https://www.youtube.com/channel/UCb3PaClzzB9fFFkIDUaY8rQ)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [Most Satisfying ⚒️ Sand Cake Breaking Relaxing ASMR Multiple Sand  #shorts  #youtube #viral](https://www.youtube.com/watch?v=9a11tafcd1M)  
+  ![](https://i.ytimg.com/vi/9a11tafcd1M/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:32:37 (UTC) — **کانال:** [KN ArT - Short Film Studio](https://www.youtube.com/channel/UCmjssNIEfvDqP92UgkI8FyQ)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [Satisfying Construction Timelapse: Building the Giant Stone Hands Bridge (No Talking)](https://www.youtube.com/watch?v=7aAj-2N_Hds)  
+  ![](https://i.ytimg.com/vi/7aAj-2N_Hds/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:31:09 (UTC) — **کانال:** [Fin & Blade](https://www.youtube.com/channel/UC-AUx0UDmZ7Af0NQHmOf2BA)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [Cleaning Salmon ASMR 🍣✨ #asmr](https://www.youtube.com/watch?v=DFpYHhcCfgI)  
+  ![](https://i.ytimg.com/vi/DFpYHhcCfgI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:30:19 (UTC) — **کانال:** [danmehtube](https://www.youtube.com/channel/UCyYWxZZZSMfhA0yXi3XVkdQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [TIER-VALVE #asmr](https://www.youtube.com/watch?v=2V-7eAMCQ7U)  
+  ![](https://i.ytimg.com/vi/2V-7eAMCQ7U/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:30:15 (UTC) — **کانال:** [FuFu Squishy](https://www.youtube.com/channel/UCtgNbEk4vWJoH0GMghF3tPQ)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [FUFUSQUISHY SHOWCASE 🥜🥜Peanut#asmr#satisfying](https://www.youtube.com/watch?v=8M82tnV3Wec)  
+  ![](https://i.ytimg.com/vi/8M82tnV3Wec/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:28:46 (UTC) — **کانال:** [FuFu Squishy](https://www.youtube.com/channel/UCtgNbEk4vWJoH0GMghF3tPQ)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [FUFUSQUISHY ASMR🧀🧀Cheese#asmr#satisfying](https://www.youtube.com/watch?v=ARPmvyqD2LM)  
+  ![](https://i.ytimg.com/vi/ARPmvyqD2LM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:27:55 (UTC) — **کانال:** [Atfa Point](https://www.youtube.com/channel/UC-lMYxpswlVH7MG7LRe_v1Q)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [No Talking, Only REAL Eating Sounds 🔊 Wait For The Cheese Pull... 🧀 #asmr #asmreating #shorts #yt](https://www.youtube.com/watch?v=noLhJH8Ur4g)  
+  ![](https://i.ytimg.com/vi/noLhJH8Ur4g/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:26:29 (UTC) — **کانال:** [FuFu Squishy](https://www.youtube.com/channel/UCtgNbEk4vWJoH0GMghF3tPQ)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [FUFUSQUISHY ASMR🥟🥟DUMPLING#asmr#satisfying](https://www.youtube.com/watch?v=dgV04jalNbE)  
+  ![](https://i.ytimg.com/vi/dgV04jalNbE/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:26:01 (UTC) — **کانال:** [Lilly](https://www.youtube.com/channel/UCg7JqyNdoyvzKAaG3VpTBzQ)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Chocolate Towel cake #asmr #youtubeshorts #nahlahrsl](https://www.youtube.com/watch?v=xrc0oxTzFt0)  
+  ![](https://i.ytimg.com/vi/xrc0oxTzFt0/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:23:18 (UTC) — **کانال:** [MARi DIAMONDS](https://www.youtube.com/channel/UCUl8PmPI0EH7EQbdlICMh_g)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [Ultimate ASMR 🥰 #asmr #diamondpainting #diy](https://www.youtube.com/watch?v=M2ygvUiARTk)  
+  ![](https://i.ytimg.com/vi/M2ygvUiARTk/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:22:53 (UTC) — **کانال:** [FuFu Squishy](https://www.youtube.com/channel/UCtgNbEk4vWJoH0GMghF3tPQ)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [FUFUSQUISHY ASMR 🍼🍼Milk#asmr#satisfying](https://www.youtube.com/watch?v=BWUCTq8N6cE)  
+  ![](https://i.ytimg.com/vi/BWUCTq8N6cE/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:21:27 (UTC) — **کانال:** [FUFUSQUISHY_PACKINGORDER](https://www.youtube.com/channel/UClc1cqrmXB_Xhn8p4DCTSKw)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [CLEANING SQUISHY ASMR🍫🍫Dubai Chocolate#asmr](https://www.youtube.com/watch?v=bJtxRVGURGs)  
+  ![](https://i.ytimg.com/vi/bJtxRVGURGs/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:20:49 (UTC) — **کانال:** [FUFUSQUISHY_PACKINGORDER](https://www.youtube.com/channel/UClc1cqrmXB_Xhn8p4DCTSKw)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [SQUISHY ASMR 🔮🔮 Crystal Ball#asmr](https://www.youtube.com/watch?v=I_Is02l9Ve0)  
+  ![](https://i.ytimg.com/vi/I_Is02l9Ve0/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:20:24 (UTC) — **کانال:** [FUFUSQUISHY_PACKINGORDER](https://www.youtube.com/channel/UClc1cqrmXB_Xhn8p4DCTSKw)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [SQUISHY ASMR💗💗Heart#asmr#satisfying](https://www.youtube.com/watch?v=cQ_UeeYYGe0)  
+  ![](https://i.ytimg.com/vi/cQ_UeeYYGe0/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:15:26 (UTC) — **کانال:** [Peplin ASMR](https://www.youtube.com/channel/UCrhA1sGQ3u0MNljGTYu9s8A)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [Unboxing PeppaPig ASMR The AmazingDigitalCircus #shorts #asmrsounds #peppapig #unboxing #satisfying](https://www.youtube.com/watch?v=qtW0Qsds178)  
+  ![](https://i.ytimg.com/vi/qtW0Qsds178/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:15:17 (UTC) — **کانال:** [pampa cartoon](https://www.youtube.com/channel/UCbPkWdhaw1a-XvAozf964OQ)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [ASMR AMARICA'S ORIGINALTRUTH AND PUW FOOD #asmr December 16,2026](https://www.youtube.com/watch?v=sXXh-bulJZM)  
+  ![](https://i.ytimg.com/vi/sXXh-bulJZM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:14:02 (UTC) — **کانال:** [ASMRfyp](https://www.youtube.com/channel/UCYZbficDvKjtOdYakbHhg1g)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [Satisfying Soap Unboxing ASMR 🧼✨ No Talking | Relaxing Sounds#asmr #asmrsounds #reels #shorts #fyp](https://www.youtube.com/watch?v=1YVFHJ7qhjY)  
+  ![](https://i.ytimg.com/vi/1YVFHJ7qhjY/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:14:02 (UTC) — **کانال:** [Tina Nugraha](https://www.youtube.com/channel/UCkfmyA3MwHoCKbZEs1bO3jg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [The Ultimate No-Talking Coconut ASMR #asmr](https://www.youtube.com/watch?v=Cq-j4LO8ByQ)  
+  ![](https://i.ytimg.com/vi/Cq-j4LO8ByQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:05:37 (UTC) — **کانال:** [bake world](https://www.youtube.com/channel/UCyWD68MdqeETUhW00Tdf1Eg)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [#Shorts​ #Chocolate​ #NoTalking​ #ASMR #Yummy​ #peanut #Nutella​ #Food​  #Eating​ #Satisfying​](https://www.youtube.com/watch?v=oRuK_HCgz5w)  
+  ![](https://i.ytimg.com/vi/oRuK_HCgz5w/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:00:24 (UTC) — **کانال:** [Grains Calm ASMR](https://www.youtube.com/channel/UCwR2G-7BPoG-5wKAZEyXV0Q)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [Shorts 67 : 🌾 Lentils & Rice Sorting ASMR | Chopstick Sound | No Talking #shorts](https://www.youtube.com/watch?v=XRkax0pAUJU)  
+  ![](https://i.ytimg.com/vi/XRkax0pAUJU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 11:00:07 (UTC) — **کانال:** [50Nm_asmr](https://www.youtube.com/channel/UCS-JPAhWzdgiBMzmikjhIcg)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [ASMR Crushing Chalk – No Talking](https://www.youtube.com/watch?v=SajxVh2Cad8)  
+  ![](https://i.ytimg.com/vi/SajxVh2Cad8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:54:57 (UTC) — **کانال:** [Satisfy ASMR](https://www.youtube.com/channel/UCPB9IYxp-tmPaN_DHam_ptg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Satisfying Simulations ASMR | No Talking Loop #shorts](https://www.youtube.com/watch?v=etJoMxNAzt8)  
+  ![](https://i.ytimg.com/vi/etJoMxNAzt8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:45:01 (UTC) — **کانال:** [Mellovique](https://www.youtube.com/channel/UC9yfve4wTv43uCLOB0XFbDQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Slow stir, rich spice, no talking. 🎧🥢#SpicyNoodles #FoodASMR #CookingASMR #ASMR #ShortVideo](https://www.youtube.com/watch?v=0RA05IMobFQ)  
+  ![](https://i.ytimg.com/vi/0RA05IMobFQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:41:18 (UTC) — **کانال:** [ASMRNEST](https://www.youtube.com/channel/UCR6DVZ33J7ymUUKT1t-IqMw)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Relaxing Foil Crinkles ASMR 😴😋#asmr #shorts #oddlysatisfying #notalking](https://www.youtube.com/watch?v=DUh1Ew7zocc)  
+  ![](https://i.ytimg.com/vi/DUh1Ew7zocc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:36:45 (UTC) — **کانال:** [Sounds for Rooms](https://www.youtube.com/channel/UCoHDYIRGwkMhHCBloQwzuXg)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Study with me? No talking, no vocals](https://www.youtube.com/watch?v=eJrqCi168kE)  
+  ![](https://i.ytimg.com/vi/eJrqCi168kE/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:21:05 (UTC) — **کانال:** [LittleTingle](https://www.youtube.com/channel/UCkDCFl-mx2FykYf2h-CUOOw)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Tracing ASMR Guess the Word✒️ Random Satisfying No talking #shorts  #notalking #asmr  #tracing](https://www.youtube.com/watch?v=g3yQlaqFvG8)  
+  ![](https://i.ytimg.com/vi/g3yQlaqFvG8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:18:39 (UTC) — **کانال:** [Velvet Sounds ASMR](https://www.youtube.com/channel/UCyTsRIw1onWSk54EKA6zS_w)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Pink Wax Melting ASMR 💗 Relaxing Sounds | No Talking](https://www.youtube.com/watch?v=NcfieqHAJ7g)  
+  ![](https://i.ytimg.com/vi/NcfieqHAJ7g/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:17:09 (UTC) — **کانال:** [Tiny World Tale](https://www.youtube.com/channel/UCsmWI44mI5QTkzTPGDY71Zg)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Ceramic beads ASMR Satisfying sounds #shorts #asmr](https://www.youtube.com/watch?v=adCamuF58YU)  
+  ![](https://i.ytimg.com/vi/adCamuF58YU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:13:35 (UTC) — **کانال:** [Slide Puzzle ASMR](https://www.youtube.com/channel/UClK_RKV3uWyhdHQaRzxB9kA)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [Ultimate Sliding Puzzle ASMR 🧠 | No Talking | Soothing Wooden Sound #ASMR #SlidingPuzzle](https://www.youtube.com/watch?v=yMQasnlevTI)  
+  ![](https://i.ytimg.com/vi/yMQasnlevTI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:13:25 (UTC) — **کانال:** [Marbles Race and Beads](https://www.youtube.com/channel/UCo0kAZcKmq9_D1vuBCY9JsQ)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [marble Run Race ASMR #127 Wooden Wave Course Colorful Marbles  #marblerun #marblerunrace #asmr](https://www.youtube.com/watch?v=z4j031r3oCk)  
+  ![](https://i.ytimg.com/vi/z4j031r3oCk/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:12:06 (UTC) — **کانال:** [Sweet Lips](https://www.youtube.com/channel/UCoTIXT9fe7Neyl6Jk_JTFwQ)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Sweet Little Kinder Treat! No Talking ASMR 🤤](https://www.youtube.com/watch?v=SjcX4H21r3M)  
+  ![](https://i.ytimg.com/vi/SjcX4H21r3M/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:08:34 (UTC) — **کانال:** [Funny Bunny planet ](https://www.youtube.com/channel/UCEMWebtmqQPn6VYHeC9WtSQ)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Kinetic Sand Popit Squishy ASMR✨#kineticsand#satisfying#asmr#toys#popit#squishy#mario#cocomelon#yt](https://www.youtube.com/watch?v=whs6d1SlDPQ)  
+  ![](https://i.ytimg.com/vi/whs6d1SlDPQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:00:37 (UTC) — **کانال:** [Jhuls ASMR Corner](https://www.youtube.com/channel/UCmdW_24KlBU3-aQ74xWl31g)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Satisfying Marker ASMR 🎨 🟫 (Brown)](https://www.youtube.com/watch?v=U70fTZIvM3w)  
+  ![](https://i.ytimg.com/vi/U70fTZIvM3w/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:00:36 (UTC) — **کانال:** [5-Minute Experiments](https://www.youtube.com/channel/UC-ozHO1FxFRKS2QTyZuXJXQ)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Can You Solve This 3D Tetris? 🧩 #shorts #asmr #satisfyingvideos](https://www.youtube.com/watch?v=PaXEw4SBRyI)  
+  ![](https://i.ytimg.com/vi/PaXEw4SBRyI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:00:30 (UTC) — **کانال:** [Forest Trail Daily](https://www.youtube.com/channel/UCPG2xWUW5_q71ncL1CHWVNA)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [Picking Wild Mushrooms in the Rain 🌧️🍄 ASMR · No Talking, Just Forest Sounds](https://www.youtube.com/watch?v=aDg3uBxk1qc)  
+  ![](https://i.ytimg.com/vi/aDg3uBxk1qc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:00:16 (UTC) — **کانال:** [Manna for Your ASMR](https://www.youtube.com/channel/UC3JBKlyn1oD1pQh0X0zy2gQ)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [🎧 No Talking ASMR 🍬 Multi-Flavor Layered Gummy Candy! | Soft Chewing Sounds #shorts #asmr #comedy](https://www.youtube.com/watch?v=TMVlEnCuSng)  
+  ![](https://i.ytimg.com/vi/TMVlEnCuSng/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:00:08 (UTC) — **کانال:** [Pocket-pop 포켓팝](https://www.youtube.com/channel/UCoBEk658JR7tT4wudmtfvfg)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [Chiikawa Chocolate Candy Snack Box 치이카와 초콜릿 #asmr #yummy](https://www.youtube.com/watch?v=J9I0QP3bgpo)  
+  ![](https://i.ytimg.com/vi/J9I0QP3bgpo/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:57:19 (UTC) — **کانال:** [Delulu Mama](https://www.youtube.com/channel/UCOB2_vUBloiDMcovBm3fEuw)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Satisfying Cottage Kitchen Cleaning ASMR 🧹🍓 | Dyson Vacuum Cleaning | No Talking](https://www.youtube.com/watch?v=kpf5MOC0dww)  
+  ![](https://i.ytimg.com/vi/kpf5MOC0dww/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:56:35 (UTC) — **کانال:** [Bubble_ASMR](https://www.youtube.com/channel/UC5-a9N3FW87Ax8uPAXBU-IA)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [【ASMR】Bubble Slime Using Powder【no talking】](https://www.youtube.com/watch?v=yZMg4DXCMyI)  
+  ![](https://i.ytimg.com/vi/yZMg4DXCMyI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:55:44 (UTC) — **کانال:** [M Adeel](https://www.youtube.com/channel/UCZOkIuUEuQmIzq8NZSlxPrw)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [mix seesam Crushed by a HydraulicPress! Insanely Satisfying ASMR #Hydraulic Press #ASMR #Satisfying](https://www.youtube.com/watch?v=lDn7NQaP3Ho)  
+  ![](https://i.ytimg.com/vi/lDn7NQaP3Ho/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:53:23 (UTC) — **کانال:** [jojo](https://www.youtube.com/channel/UC904pfvNw5YGsUPc9NUSk3A)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Maxi chocolate M&M's egg with mini candies🍬😋 #asmr #shorts](https://www.youtube.com/watch?v=gWv7KLPmqUU)  
+  ![](https://i.ytimg.com/vi/gWv7KLPmqUU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:36:07 (UTC) — **کانال:** [Dan Relaxing](https://www.youtube.com/channel/UCwLNFonlJPgrN-uUEfvwOrQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Relaxing with Foil Paper ASMR 🎉😂 #asmr #relaxing #oddlysatisfying](https://www.youtube.com/watch?v=vH6Gaf89vYI)  
+  ![](https://i.ytimg.com/vi/vH6Gaf89vYI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:35:52 (UTC) — **کانال:** [Senesenes Garan](https://www.youtube.com/channel/UCdmgZ5RkuO5coD-WZiPjgvg)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Gentle peeling sounds wash away your anxiety. ☁️ #asmr #waxjugasmr #notalking #anxietyrelief #soft](https://www.youtube.com/watch?v=-d_lbG6JIig)  
+  ![](https://i.ytimg.com/vi/-d_lbG6JIig/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:34:06 (UTC) — **کانال:** [MR.ASMR_X](https://www.youtube.com/channel/UCCHuRh9_18yciFtEK6yHfnw)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [Dry Seed Pods Crushing & Rustling ASMR 🌿✨ (No Talking) #asmr](https://www.youtube.com/watch?v=Ir25CjyvU_o)  
+  ![](https://i.ytimg.com/vi/Ir25CjyvU_o/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:30:14 (UTC) — **کانال:** [Calmora ASMR](https://www.youtube.com/channel/UCg3yLf3egnblNAw0jvXT5bw)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [Satisfying Dishwashing ASMR 🫧 | Relaxing Kitchen Cleaning Sounds | No Talking](https://www.youtube.com/watch?v=8PF7-vqqcX8)  
+  ![](https://i.ytimg.com/vi/8PF7-vqqcX8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:29:52 (UTC) — **کانال:** [Suchguri Raj](https://www.youtube.com/channel/UCm4DdaGFCtDfo7iCgwx-0rw)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [Wax Scrapping ASMR, Gentle Peeling Sounds #asmr #waxjugasmr #notalking #anxietyrelief #soft](https://www.youtube.com/watch?v=uhGgl1aggdc)  
+  ![](https://i.ytimg.com/vi/uhGgl1aggdc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:26:22 (UTC) — **کانال:** [مختبر الحالم](https://www.youtube.com/channel/UC2RU0lrmH503VYv6t26aJ2A)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [متعة لا تنتهي عند مشاهدة الكرات وهي تتدحرج على الإكسيليفون 🌈✨ #asmr](https://www.youtube.com/watch?v=CdRSLpSVk5w)  
+  ![](https://i.ytimg.com/vi/CdRSLpSVk5w/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:18:09 (UTC) — **کانال:** [عالم فوفو و سيلا](https://www.youtube.com/channel/UCjAoF9wSTwfBk-o97QMHldg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [​سيلا أكلت العين السحري! 😱👁️#shorts #asmr](https://www.youtube.com/watch?v=2JrNA1Vu1T4)  
+  ![](https://i.ytimg.com/vi/2JrNA1Vu1T4/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:15:06 (UTC) — **کانال:** [바니 Bunny EATING](https://www.youtube.com/channel/UCjdfxCeAhDSWBqdgkkiKITg)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Bburinkle Cheese Ball 🧀✨ Eating ASMR MUKBANG](https://www.youtube.com/watch?v=HuyQSA9zgK8)  
+  ![](https://i.ytimg.com/vi/HuyQSA9zgK8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:07:40 (UTC) — **کانال:** [재겨미](https://www.youtube.com/channel/UCsEx_YAKZ8aLSztojvZpz-w)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Satisfying Miniature : Donut & Pizza Shop ASMR (No Talking)](https://www.youtube.com/watch?v=pq_QMs-j7FI)  
+  ![](https://i.ytimg.com/vi/pq_QMs-j7FI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:00:39 (UTC) — **کانال:** [예리몽 Yerimong](https://www.youtube.com/channel/UCpbsCo40VfyM-rpkE-p3dYw)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Satisfying Miniature: Bath Playset & Wax Bath Bombs 🛁 ASMR (No talking)](https://www.youtube.com/watch?v=91dh1RTHBFE)  
+  ![](https://i.ytimg.com/vi/91dh1RTHBFE/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:00:39 (UTC) — **کانال:** [PLAGOLD TIME](https://www.youtube.com/channel/UCyUqhXsOOhYmK0UGTFGYZAg)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [No Talking ASMR – OOASHI AKATSUKI GUNDAM (Gold-Plated Ver.) | 1/144 HG [GUNDAM SEED DESTINY]](https://www.youtube.com/watch?v=AkhI9oVA7hw)  
+  ![](https://i.ytimg.com/vi/AkhI9oVA7hw/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:00:30 (UTC) — **کانال:** [shu jing](https://www.youtube.com/channel/UCcZFhZhCu-eUSgDx6YU7sQA)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [Serene Pen Sounds ASMR, No Talking](https://www.youtube.com/watch?v=MyD8pWc0yKw)  
+  ![](https://i.ytimg.com/vi/MyD8pWc0yKw/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:00:26 (UTC) — **کانال:** [KIKI SI](https://www.youtube.com/channel/UCJf1Cnu5NgYtnnAuz_wIEUQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [The Satisfying SOUND ASMR For Relaxation | No Talking #asmrcommunity  #TrendingNow #explore #fyp](https://www.youtube.com/watch?v=ZMQDnWvTR4g)  
+  ![](https://i.ytimg.com/vi/ZMQDnWvTR4g/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:00:16 (UTC) — **کانال:** [Datchin Marble](https://www.youtube.com/channel/UC7NscFHD1iXyleV1uF3wyNQ)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Epic Marble Run with Colorful Balls│ASMR & Satisfying︎🌟](https://www.youtube.com/watch?v=u-J8WuYXzXI)  
+  ![](https://i.ytimg.com/vi/u-J8WuYXzXI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:00:14 (UTC) — **کانال:** [Moustafa Hessen](https://www.youtube.com/channel/UCmIpafiKOyHonyTB0dB5DmA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Satisfying Soap Cutting ASMR 🧼✨ Pastel Glitter Soap | No Talking, Relaxing Sounds # #asmr #satisfyin](https://www.youtube.com/watch?v=UWBD2Ls8SdA)  
+  ![](https://i.ytimg.com/vi/UWBD2Ls8SdA/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:50:33 (UTC) — **کانال:** [BirAdımASMR](https://www.youtube.com/channel/UChgkmLmwtCUXky-5UVISdtQ)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Two Marbles Draw a Yin Yang in Sand | Soft ASMR #asmr #notalking](https://www.youtube.com/watch?v=DzHiT6UhC84)  
+  ![](https://i.ytimg.com/vi/DzHiT6UhC84/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:50:30 (UTC) — **کانال:** [Bhadurasmr](https://www.youtube.com/channel/UCBoEQ7rl4Vk7Msu1ymlZFQA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [ASMR SOAP UNPACKING / Leisurely Unpacking Soap / ASMR soap opening no talking no music](https://www.youtube.com/watch?v=p0O7HddWFTQ)  
+  ![](https://i.ytimg.com/vi/p0O7HddWFTQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:49:45 (UTC) — **کانال:** [Moto ASMR](https://www.youtube.com/channel/UC2rMjw5mEdzInjkE9wTyojg)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [本物？偽物？どっちにも見えそうなASMR](https://www.youtube.com/watch?v=PjfH1kFeSZ0)  
+  ![](https://i.ytimg.com/vi/PjfH1kFeSZ0/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:44:10 (UTC) — **کانال:** [Ayush's asmr](https://www.youtube.com/channel/UCqPt7GbxF0WT5-I2zKZ4_uA)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [🔴 LIVE 4: Lentil Sorting ASMR | Relaxing Chopstick Sounds | No Talking #asmr](https://www.youtube.com/watch?v=aVKbzYvlpCU)  
+  ![](https://i.ytimg.com/vi/aVKbzYvlpCU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:36:06 (UTC) — **کانال:** [Sukoon ASMR](https://www.youtube.com/channel/UCKVjrtIvhaFzJxs0GhiVJOg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Gentle Sand Veiling ASMR | No Talking | Sukoon ASMR](https://www.youtube.com/watch?v=HbBbuCtCD0g)  
+  ![](https://i.ytimg.com/vi/HbBbuCtCD0g/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:32:30 (UTC) — **کانال:** [Sukoon ASMR](https://www.youtube.com/channel/UCKVjrtIvhaFzJxs0GhiVJOg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Calm Microfiber Crinkle ASMR | No Talking | Sukoon ASMR](https://www.youtube.com/watch?v=37eDXAZfWHE)  
+  ![](https://i.ytimg.com/vi/37eDXAZfWHE/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:30:32 (UTC) — **کانال:** [ASMR Mannequin Makeup](https://www.youtube.com/channel/UCWOnT8mjfNoBqg15lNzCGTg)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [ASMR Makeup on Mannequin skincare Korean  #asmr #makeup #asmrmakeup #asmrvideo #asmrsounds](https://www.youtube.com/watch?v=6UnsulSD6NU)  
+  ![](https://i.ytimg.com/vi/6UnsulSD6NU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:30:19 (UTC) — **کانال:** [ASMR Planet Makeup](https://www.youtube.com/channel/UCgBH6tODtr5J-vhglGdCTdw)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [ASMR Makeup on Mannequin Cleaning  #asmr #makeup #asmrmakeup #asmrvideo #asmrsounds](https://www.youtube.com/watch?v=zPhYc3dC3A4)  
+  ![](https://i.ytimg.com/vi/zPhYc3dC3A4/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:30:06 (UTC) — **کانال:** [Makeup No Talking](https://www.youtube.com/channel/UC8mhtWiYdupzRrUGkh5uNcw)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [ASMR Makeup no talking set Satisfying Unboxing Review Sounds Video #makeupset glitter](https://www.youtube.com/watch?v=c2ztwjTeNIo)  
+  ![](https://i.ytimg.com/vi/c2ztwjTeNIo/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:24:37 (UTC) — **کانال:** [Sukoon ASMR](https://www.youtube.com/channel/UCKVjrtIvhaFzJxs0GhiVJOg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Calm Ice Cube Tapping ASMR | No Talking | Sukoon ASMR](https://www.youtube.com/watch?v=ouszvpSO0NA)  
+  ![](https://i.ytimg.com/vi/ouszvpSO0NA/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:20:36 (UTC) — **کانال:** [Sukoon ASMR](https://www.youtube.com/channel/UCKVjrtIvhaFzJxs0GhiVJOg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Gentle Cricket Ball Tapping ASMR | No Talking | Sukoon ASMR](https://www.youtube.com/watch?v=qVqiM11eoDY)  
+  ![](https://i.ytimg.com/vi/qVqiM11eoDY/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:19:12 (UTC) — **کانال:** [afterwork_collector](https://www.youtube.com/channel/UCfLMGcHGERM23pZt3jU8fEA)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [ASMR MTG Star Trek Pack Opening 90 — No Talking](https://www.youtube.com/watch?v=Ary955a-0lc)  
+  ![](https://i.ytimg.com/vi/Ary955a-0lc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:18:28 (UTC) — **کانال:** [Sukoon ASMR](https://www.youtube.com/channel/UCKVjrtIvhaFzJxs0GhiVJOg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Calm Sand Patterning ASMR | No Talking | Sukoon ASMR](https://www.youtube.com/watch?v=jxorNV0BqgY)  
+  ![](https://i.ytimg.com/vi/jxorNV0BqgY/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:17:37 (UTC) — **کانال:** [LUMI ASMR ](https://www.youtube.com/channel/UCUc2WOku0IQnXg8sjuEPGzw)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [🔴Live 1| Lentil Sorting ASMR | Relaxing Chopstick Sounds | No Talking](https://www.youtube.com/watch?v=p9OEjhUdc10)  
+  ![](https://i.ytimg.com/vi/p9OEjhUdc10/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:06:20 (UTC) — **کانال:** [BOLTT](https://www.youtube.com/channel/UCDljWB__BUFjREu8rZBG8UQ)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Perfect metallic click😉 #asmr #satisfyling #asmrsounds #minisatisfying #lego](https://www.youtube.com/watch?v=mk6zyEW5cW8)  
+  ![](https://i.ytimg.com/vi/mk6zyEW5cW8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:04:39 (UTC) — **کانال:** [SweetPop ASMR](https://www.youtube.com/channel/UC90rT4w4sQCKphDsA0fHgYw)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [ASMR Unfolding the Paper Wrapper of Orbit Gum No Talking](https://www.youtube.com/watch?v=xKXu4bhWrVU)  
+  ![](https://i.ytimg.com/vi/xKXu4bhWrVU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:02:20 (UTC) — **کانال:** [Bakul Telo ASMR](https://www.youtube.com/channel/UC1HGzkbtI4yb0-884eEIU5A)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Satisfying foil Paper ASMR 🤍🤍 #asmr #satisfying](https://www.youtube.com/watch?v=O7a6fcZI0H0)  
+  ![](https://i.ytimg.com/vi/O7a6fcZI0H0/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:01:40 (UTC) — **کانال:** [Once Upon a Cousin](https://www.youtube.com/channel/UCvSoRK9gzCcAfcmOV-SE1pQ)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Reading time is not talking time🤷‍♀️ #booktube #bookworm #bookishhumor #booktubecommunity #bookish](https://www.youtube.com/watch?v=ndfP2ijZWaA)  
+  ![](https://i.ytimg.com/vi/ndfP2ijZWaA/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:00:35 (UTC) — **کانال:** [Jabones Mágicos ASMR](https://www.youtube.com/channel/UCdgONOm9Rq_FFxYemvt_WSg)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [Soap Opening | Noise ASMR | Satisfying Video | ASMR No talking 🧼🩷](https://www.youtube.com/watch?v=tuFT_LU7L2w)  
+  ![](https://i.ytimg.com/vi/tuFT_LU7L2w/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:00:28 (UTC) — **کانال:** [Food Factory ASMR](https://www.youtube.com/channel/UCXfURmz2Y22k004QgZp999w)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Nutella Biscuits, Nutella & Nutella Ice Cream Shake 🍫🍨 | #shorts #asmr](https://www.youtube.com/watch?v=UugbF7hhkgw)  
+  ![](https://i.ytimg.com/vi/UugbF7hhkgw/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:00:18 (UTC) — **کانال:** [Silent Tingles ASMR](https://www.youtube.com/channel/UCB3NN9BldSaLdaN_zqd_3HQ)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [ASMR Keyboard Sounds | No Talking | Silent Tingles ASMR](https://www.youtube.com/watch?v=y1KiL_pUBLU)  
+  ![](https://i.ytimg.com/vi/y1KiL_pUBLU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:00:13 (UTC) — **کانال:** [Spellbound ASMR Studio](https://www.youtube.com/channel/UClAVPQ9ZWxnqe1dq8AgfL-Q)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Marshmallow Cocoa Layered Soap Slicing ASMR | No Talking](https://www.youtube.com/watch?v=4-Hij-Wf7sA)  
+  ![](https://i.ytimg.com/vi/4-Hij-Wf7sA/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:00:01 (UTC) — **کانال:** [SHADOW PLAY 77](https://www.youtube.com/channel/UCs43GQ7Q3o7zQcYOzKbkXsg)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [Need for Speed 🏎️ | Pure Racing Sounds & Keyboard ASMR (No Talking)](https://www.youtube.com/watch?v=UpVIB0aelf0)  
+  ![](https://i.ytimg.com/vi/UpVIB0aelf0/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:59:38 (UTC) — **کانال:** [링](https://www.youtube.com/channel/UCB8g9tYBqNCbEtkNzF9ONqA)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [드디어 시험 끝 | #생활음계 #추천 #asmr #시험기간 #시험](https://www.youtube.com/watch?v=BqOUHFcXdnM)  
+  ![](https://i.ytimg.com/vi/BqOUHFcXdnM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:56:11 (UTC) — **کانال:** [Sejarah Kuliner](https://www.youtube.com/channel/UCljvnKcAblCD52smB0TMOpg)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Ultra-Miniature Spicy Basreng | Pure Cooking ASMR (No Talking)](https://www.youtube.com/watch?v=NIWvbeaR24g)  
+  ![](https://i.ytimg.com/vi/NIWvbeaR24g/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:52:50 (UTC) — **کانال:** [Helen Q](https://www.youtube.com/channel/UCOzU3fxLfV5_xlL8SmFCvfQ)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Abstract art #visualasmr #notalking](https://www.youtube.com/watch?v=cF53iYHinOo)  
+  ![](https://i.ytimg.com/vi/cF53iYHinOo/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:50:04 (UTC) — **کانال:** [KN ArT - Short Film Studio](https://www.youtube.com/channel/UCmjssNIEfvDqP92UgkI8FyQ)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [Satisfying Construction Timelapse: Building the Giant Stone Hands Bridge (No Talking)](https://www.youtube.com/watch?v=fbRmQIN9kv8)  
+  ![](https://i.ytimg.com/vi/fbRmQIN9kv8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:43:50 (UTC) — **کانال:** [Cozy Han ](https://www.youtube.com/channel/UCVeN5fj3OxCDBjwhpk7UwZQ)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Ping Pong Ball Bounce ASMR 🏓 Tock Tock To-r-r (no talking)](https://www.youtube.com/watch?v=vggKIDaPOU8)  
+  ![](https://i.ytimg.com/vi/vggKIDaPOU8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:43:06 (UTC) — **کانال:** [Mukbang Bersama Bent](https://www.youtube.com/channel/UCPB5FCNjfLiozXYavdKbDTw)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [Makan Telur Berbagai Cara🍳 #asmr #mukbang #makansesuaiemoji #videomakan](https://www.youtube.com/watch?v=Ffm8GmZdK7c)  
+  ![](https://i.ytimg.com/vi/Ffm8GmZdK7c/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:40:30 (UTC) — **کانال:** [Gubbara Bliss ASMR](https://www.youtube.com/channel/UC7-nDN3DEak_wLow5zGLZvg)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [Orbeez & Glitter Balloon Popping ASMR (No Talking) 🌈✨🎈🔮 #asmr #oddlysatisfying](https://www.youtube.com/watch?v=jLmWZxDOx7E)  
+  ![](https://i.ytimg.com/vi/jLmWZxDOx7E/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:05:02 (UTC) — **کانال:** [3DChobi](https://www.youtube.com/channel/UC3ZBpJcw4JK3IxpJV2He7vA)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [8000 tiny colorful cubes vs a rolling ball, slow satisfying demolition #asmr](https://www.youtube.com/watch?v=CLJX_WLZOWk)  
+  ![](https://i.ytimg.com/vi/CLJX_WLZOWk/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:03:54 (UTC) — **کانال:** [Softsoul_ creations ](https://www.youtube.com/channel/UCO_JclgNtx7NrTXzVn9dSLA)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [🕯️  Ladoo Candle making video| ASMR candle making #candlemaking #asmr #diy](https://www.youtube.com/watch?v=tkbc3Y-Gj5E)  
+  ![](https://i.ytimg.com/vi/tkbc3Y-Gj5E/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:00:07 (UTC) — **کانال:** [ToyTasticNation](https://www.youtube.com/channel/UCLmoHV5GjkSc9rfNvZCaCQg)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Satisfying Unboxing Super Mario Bros | Review ASMR Mario Compilation](https://www.youtube.com/watch?v=OxIH5kBWPtM)  
+  ![](https://i.ytimg.com/vi/OxIH5kBWPtM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:49:26 (UTC) — **کانال:** [you1tub](https://www.youtube.com/channel/UCfNf3ns2PsNo40aTR78Y-hw)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [ASMR AMERICA'S🧃🥰ORIGINAL DUBBLE BUBBLE GUM (3 FRUIT FLAVORS) AND...Part2](https://www.youtube.com/watch?v=272mVmCIZbw)  
+  ![](https://i.ytimg.com/vi/272mVmCIZbw/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:30:29 (UTC) — **کانال:** [Sidem Calligraphy ](https://www.youtube.com/channel/UCNbHY9f3Q9-n_OCT5zaWXkQ)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [writing Allah 🤍 #allah #islam #shorts #asmr](https://www.youtube.com/watch?v=_q7wpKEABpw)  
+  ![](https://i.ytimg.com/vi/_q7wpKEABpw/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:27:16 (UTC) — **کانال:** [INBIN asmr 인빈](https://www.youtube.com/channel/UCUNz-mW4VUEOdrWeMKjY5hg)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [ASMR 🫧 Satisfying mini snow globe](https://www.youtube.com/watch?v=OeZdD6hy4AY)  
+  ![](https://i.ytimg.com/vi/OeZdD6hy4AY/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:25:21 (UTC) — **کانال:** [My ASMR World](https://www.youtube.com/channel/UC-CSY5j8ecWzT7d_nhR2sQQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Chitale Bandhu Millet Upma ASMR Cooking #millet #upma #asmr #chitale #viral #shorts #readytoeat](https://www.youtube.com/watch?v=stzrERkPMBE)  
+  ![](https://i.ytimg.com/vi/stzrERkPMBE/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:16:17 (UTC) — **کانال:** [SIMBA EMOJI EATING ](https://www.youtube.com/channel/UCS3MxfzTymj5g356NG0_6FA)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [#lipsync center fruit eating asmr](https://www.youtube.com/watch?v=5q_MZvU6Gi8)  
+  ![](https://i.ytimg.com/vi/5q_MZvU6Gi8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:04:56 (UTC) — **کانال:** [XyloFlow](https://www.youtube.com/channel/UCqKT2L3jzcxy6tO-dtcXTPg)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Kineticsand Fidget Popit! ⭐️⭐️⭐️ #satisfying #asmr #funny #viral #squishy #shorts](https://www.youtube.com/watch?v=h2FS0ewvc-s)  
+  ![](https://i.ytimg.com/vi/h2FS0ewvc-s/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:03:05 (UTC) — **کانال:** [Tanveer,s amazing world ☺️](https://www.youtube.com/channel/UCUH7oDuxxAfGah8PPhD0dZg)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🍭 Ultimate ASMR Tasting: Crispy and Sweet Treats](https://www.youtube.com/watch?v=biqVbmyKzoY)  
+  ![](https://i.ytimg.com/vi/biqVbmyKzoY/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:59:15 (UTC) — **کانال:** [Aadityaofficial315](https://www.youtube.com/channel/UCfrACiMcFD0utLpihLhcQWg)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🔪 Satisfying ASMR Cutting of Handcrafted Glass Fruit](https://www.youtube.com/watch?v=VjEFmC0EIPI)  
+  ![](https://i.ytimg.com/vi/VjEFmC0EIPI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:59:15 (UTC) — **کانال:** [Layer Man](https://www.youtube.com/channel/UCQexOfbBdbTI968zpSLrAwg)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Labubu Baby Weee! ⭐️⭐️⭐️ #satisfying #asmr #funny #squishy #shorts](https://www.youtube.com/watch?v=AHToq3CHAWc)  
+  ![](https://i.ytimg.com/vi/AHToq3CHAWc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:55:53 (UTC) — **کانال:** [ASMR by TINA](https://www.youtube.com/channel/UCoBCbslfd5u-GdUryYV0UfA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🔪 Satisfying Sugar Glass Slicing ASMR](https://www.youtube.com/watch?v=eMAaRkHWufQ)  
+  ![](https://i.ytimg.com/vi/eMAaRkHWufQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:52:41 (UTC) — **کانال:** [ASMR by YEK](https://www.youtube.com/channel/UC3NuOS9nQZQMIRb8LQbJG7A)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Labubu Baby Weeeee! ⭐️⭐️⭐️ #satisfying #asmr #funny #shinchan #labubu #squishy #shorts](https://www.youtube.com/watch?v=yuSgFkueMEg)  
+  ![](https://i.ytimg.com/vi/yuSgFkueMEg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:51:33 (UTC) — **کانال:** [Imtiaj Food Test](https://www.youtube.com/channel/UC4KgWVohF9fnsMYWSdgasaA)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [16 DECEMBER Special Buffet Desserts platter in Gulshan 2026 #december #asmr #shorts #cake #buffet](https://www.youtube.com/watch?v=7aK5dNSN5TI)  
+  ![](https://i.ytimg.com/vi/7aK5dNSN5TI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:48:44 (UTC) — **کانال:** [ZoZu bLisS AsmR](https://www.youtube.com/channel/UCRO27XOqKdBp5peWiQTM4DQ)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [🔪 Crystal vs. Real Fruit: Slicing ASMR](https://www.youtube.com/watch?v=3yLAEbnAYqc)  
+  ![](https://i.ytimg.com/vi/3yLAEbnAYqc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:39:22 (UTC) — **کانال:** [aarshtt](https://www.youtube.com/channel/UCwDocubNT1PTkNpfgzAln_A)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [purple loaded water💜🫧🪻🪁#asmr #water #restock #recipe #drinkoftheday purple](https://www.youtube.com/watch?v=g1FHSWdKWjg)  
+  ![](https://i.ytimg.com/vi/g1FHSWdKWjg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:33:36 (UTC) — **کانال:** [Can Crush](https://www.youtube.com/channel/UCMApkAtm6_CfoFGcY9mLv2Q)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Which Can Is Strong Enough to Survive? | #shorts #satisfying #asmr #viral #fyp #experiment #crush](https://www.youtube.com/watch?v=_jAGYuWsJfA)  
+  ![](https://i.ytimg.com/vi/_jAGYuWsJfA/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:30:58 (UTC) — **کانال:** [fer](https://www.youtube.com/channel/UCCbOLRYpuwZko-lzp4Q-3Fg)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [💜💜 #fyp #asmr #makeuptutorial #satisfying #nailinspo](https://www.youtube.com/watch?v=AOjeBNs4t80)  
+  ![](https://i.ytimg.com/vi/AOjeBNs4t80/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:23:41 (UTC) — **کانال:** [Mr Toy Review](https://www.youtube.com/channel/UCwJ3HNiLaZFsJbjzmafiZjQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [satisfying clay crushed 🥰 29 #ytshorts  #shortsfeed  #asmrvideo #asmr #trending](https://www.youtube.com/watch?v=h--IL8EboCo)  
+  ![](https://i.ytimg.com/vi/h--IL8EboCo/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:15:20 (UTC) — **کانال:** [SWEET CRUSH FACTORY ](https://www.youtube.com/channel/UCA-840efI7N70tfsTkR4f2Q)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Satisfying Orange Clay crushing 😍 | Amazing Clay Extrusion ASMR #Shorts](https://www.youtube.com/watch?v=HhrcDSS0D40)  
+  ![](https://i.ytimg.com/vi/HhrcDSS0D40/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:13:12 (UTC) — **کانال:** [Marvin Patel vlogs](https://www.youtube.com/channel/UC0_tRmXjINWp3d4DCFgf64g)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🔪 Satisfying ASMR: Slicing Through Frozen Fruit](https://www.youtube.com/watch?v=Lf-8xEK6UYw)  
+  ![](https://i.ytimg.com/vi/Lf-8xEK6UYw/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:10:02 (UTC) — **کانال:** [Anand Nishad](https://www.youtube.com/channel/UCPkt6I_b4vmkLj9tKduymtA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [💎 Satisfying ASMR: Slicing Hand-Crafted Glass Fruit](https://www.youtube.com/watch?v=yxTe-8GP7RE)  
+  ![](https://i.ytimg.com/vi/yxTe-8GP7RE/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:08:20 (UTC) — **کانال:** [The Reverse Room](https://www.youtube.com/channel/UCTH79xJNEOypWtHE2sQtv6A)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Mesmerizing Reverse Beads ASMR ✨ | Oddly Satisfying Visual Loop #asmr #satisfying #oddlysatisfying](https://www.youtube.com/watch?v=BsLrv_lr25Q)  
+  ![](https://i.ytimg.com/vi/BsLrv_lr25Q/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:00:23 (UTC) — **کانال:** [5-Minute Experiments](https://www.youtube.com/channel/UC-ozHO1FxFRKS2QTyZuXJXQ)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [Super Satisfying 3D Tetris #shorts #asmr #satisfyingvideos](https://www.youtube.com/watch?v=o-xIjdR2KKE)  
+  ![](https://i.ytimg.com/vi/o-xIjdR2KKE/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:00:17 (UTC) — **کانال:** [Madhumita emoji asmr ](https://www.youtube.com/channel/UCjqiciSyOTInVC82P7UXuhA)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [#lipsync center fruit eating asmr](https://www.youtube.com/watch?v=C2goFbtZ8_Q)  
+  ![](https://i.ytimg.com/vi/C2goFbtZ8_Q/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 04:50:47 (UTC) — **کانال:** [Hieuasmr ](https://www.youtube.com/channel/UCcfMM28fZc7_wxgVktTrzEA)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [ASMR ăn sập bách hóa xanh 😋 pepsi, bánh tráng, Mentos](https://www.youtube.com/watch?v=R9E5sPXIokQ)  
+  ![](https://i.ytimg.com/vi/R9E5sPXIokQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 04:44:48 (UTC) — **کانال:** [Ysn_artt](https://www.youtube.com/channel/UCl_Ffz4xcv9tjQr6yhDnLcQ)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [[Asmr drawing] Who's next? #ysnartt #asmr](https://www.youtube.com/watch?v=O5tW38QYMuE)  
+  ![](https://i.ytimg.com/vi/O5tW38QYMuE/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 04:44:29 (UTC) — **کانال:** [glassvideos](https://www.youtube.com/channel/UCbkf4fodgdsuxceyP4_O2Mw)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [❄️ Slicing Frozen Glass Fruit: ASMR Experience](https://www.youtube.com/watch?v=cR736GiM0bk)  
+  ![](https://i.ytimg.com/vi/cR736GiM0bk/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 04:42:01 (UTC) — **کانال:** [Virtual Lab ](https://www.youtube.com/channel/UChVqpGZmAPsJpvmh34cS3DA)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [The star and spiral versions together!  #physics #simulator #asmr #satisfying](https://www.youtube.com/watch?v=HpLMVxKSiDg)  
+  ![](https://i.ytimg.com/vi/HpLMVxKSiDg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 04:37:17 (UTC) — **کانال:** [Crystal Cuts](https://www.youtube.com/channel/UCeiD9p5MDLCb8vKczClA4dw)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [💎 Satisfying Glass Slicing ASMR #relaxing #crystalsdotcom #crystalcuts](https://www.youtube.com/watch?v=LI_xerPO9d4)  
+  ![](https://i.ytimg.com/vi/LI_xerPO9d4/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 04:36:26 (UTC) — **کانال:** [CRAZY CUPPLE ](https://www.youtube.com/channel/UCMkUCnu4vkJ1hBf2eqWiSfg)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [ASMR AMARICA'S ORIGINAL DUBBLEBUBBLE GUM (3 FRUITFLAVOUR) #asmr #asmrvideo December 16,2026](https://www.youtube.com/watch?v=Pff7iL1HVRE)  
+  ![](https://i.ytimg.com/vi/Pff7iL1HVRE/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 04:30:16 (UTC) — **کانال:** [SavitaCrafts](https://www.youtube.com/channel/UCoPrz7YMyUEW96JXeJsXb8A)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Super Clay Unboxing ASMR 🌈 ✨| Most Satisfying#shorts](https://www.youtube.com/watch?v=fR0TDPqBQP4)  
+  ![](https://i.ytimg.com/vi/fR0TDPqBQP4/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 04:29:02 (UTC) — **کانال:** [CandyZz Asmr ](https://www.youtube.com/channel/UCqMK4A201KEUG4U0-y7Bnsg)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [M&M’s Tin unboxing with colorful 🌈 beads #satisfying #asmr # #toys](https://www.youtube.com/watch?v=75E9pAGukno)  
+  ![](https://i.ytimg.com/vi/75E9pAGukno/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 04:19:50 (UTC) — **کانال:** [Mmm..donutsASMR](https://www.youtube.com/channel/UCNw1R_QdRuZexV7BW17XtCQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [A ASMR Short & Sweet: Creating💖from Clay #asmr #diy #satisfying](https://www.youtube.com/watch?v=0SvnytvK7FM)  
+  ![](https://i.ytimg.com/vi/0SvnytvK7FM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 04:18:28 (UTC) — **کانال:** [zxr Anwesha](https://www.youtube.com/channel/UCTlup0coqvNJeIQ-rLKGDOg)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [ASMR AMERICA'S ORIGINAL🤯🍼🍒🌈🚀DUBBLE BUBBLE GUM (3FRUIT FLAVOR)](https://www.youtube.com/watch?v=j7JbmPtt0U8)  
+  ![](https://i.ytimg.com/vi/j7JbmPtt0U8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 04:15:00 (UTC) — **کانال:** [Shot Experiments](https://www.youtube.com/channel/UCutAgQF5P2WI7u_THVbtGLg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [HOW MUCH PAPER DOSE IT TAKE TO MAKE THE OBJECT FLOAT? #satisfying #asmr #experiment #shorts](https://www.youtube.com/watch?v=l0kbudh_tgM)  
+  ![](https://i.ytimg.com/vi/l0kbudh_tgM/hqdefault.jpg)

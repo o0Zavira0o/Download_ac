@@ -1,633 +1,463 @@
 # ویدیوهای CAD Design — ویدیوهای کوتاه (Shorts، کمتر از 60 ثانیه)
 
-_بازه‌ی جستجو: ۲۴ ساعت گذشته تا 2026-12-16T03:49:15Z_
+_بازه‌ی جستجو: ۲۴ ساعت گذشته تا 2026-12-16T19:01:06Z_
 
-- **تاریخ انتشار:** 2026-12-16 03:27:52 (UTC) — **کانال:** [Gulam67](https://www.youtube.com/channel/UCwN7kx7qcWkgYLdGgvap9ng)  
+- **تاریخ انتشار:** 2026-12-16 18:28:25 (UTC) — **کانال:** [Golden View Renovation](https://www.youtube.com/channel/UCHoMCJ_Q5cDl3cErgC4LIPg)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [San Jose New Construction: Planning the Plumbing and Electric](https://www.youtube.com/watch?v=s4NvFgzLrmM)  
+  ![](https://i.ytimg.com/vi/s4NvFgzLrmM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 17:49:55 (UTC) — **کانال:** [Vicky properties ](https://www.youtube.com/channel/UCD_0mx39nsQECPlMVMMW3Ng)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [29×42 2BHK Ghar Ka Naksha & Construction Plan #budgethouse #gharkanaksha #budgethome #beautifulflat](https://www.youtube.com/watch?v=fkJj1_ULDvk)  
-  ![](https://i.ytimg.com/vi/fkJj1_ULDvk/hqdefault.jpg)
+  **عنوان:** [🏠 Build Your Dream Home in Sainikpuri & ECIL call us Vicky builders kapra](https://www.youtube.com/watch?v=pJRVcBRdlFA)  
+  ![](https://i.ytimg.com/vi/pJRVcBRdlFA/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-16 03:00:32 (UTC) — **کانال:** [Architect Aishu](https://www.youtube.com/channel/UCxtRmVjEZoZN_l3lyYm8ZQA)  
+- **تاریخ انتشار:** 2026-12-16 17:12:34 (UTC) — **کانال:** [Proffer Engineering](https://www.youtube.com/channel/UCdusA3sfl8iErQxYzz7R08w)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [4D BIM for construction sequence planning](https://www.youtube.com/watch?v=cIOTC4u809s)  
+  ![](https://i.ytimg.com/vi/cIOTC4u809s/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 16:07:58 (UTC) — **کانال:** [الزاوية العُمرية ‏Aloamria](https://www.youtube.com/channel/UCfhL2oMErQ__6XerNp84qlw)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🏗️ Making Great Progress on the Construction Site Tao Islamic center](https://www.youtube.com/watch?v=ts7gQDFHtNA)  
+  ![](https://i.ytimg.com/vi/ts7gQDFHtNA/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 16:06:27 (UTC) — **کانال:** [MK8 Elite Constructions](https://www.youtube.com/channel/UC7YVNpmrIESlVHSrHkRUHeg)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [Planning a Restaurant Renovation? We've Got You Covered! #mk8eliteconstruction](https://www.youtube.com/watch?v=51gBMCbPNHM)  
+  ![](https://i.ytimg.com/vi/51gBMCbPNHM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 16:00:25 (UTC) — **کانال:** [The Construction Thinkers](https://www.youtube.com/channel/UCIv3UelkALaHG8AZvC7FPsw)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Construction Planning Before the First Shift | GUS Insights #1](https://www.youtube.com/watch?v=yfqxTplDe3o)  
+  ![](https://i.ytimg.com/vi/yfqxTplDe3o/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:47:42 (UTC) — **کانال:** [DREAM BIG ARCHITECT & CONSTRUCTION](https://www.youtube.com/channel/UCZWqfehcVYVtRJU-dG-Wzrw)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Planning to build your dream home in Chennai but worried about managing construction from abroad?](https://www.youtube.com/watch?v=nNNSbe4qiSo)  
+  ![](https://i.ytimg.com/vi/nNNSbe4qiSo/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:26:57 (UTC) — **کانال:** [AI ML Engineer Talent Group](https://www.youtube.com/channel/UC4JpFaYd70fPrBcjREvK19Q)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [How Long It Takes to Hire a Construction Superintendent (2027 Timeline) #shorts](https://www.youtube.com/watch?v=Q8LDpfJc-Hk)  
+  ![](https://i.ytimg.com/vi/Q8LDpfJc-Hk/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:08:51 (UTC) — **کانال:** [VSHN BUILDERS](https://www.youtube.com/channel/UCPDurtKkkBiy7UxLGO6QI2Q)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [At VSHN Builders, we believe in PLAN SMART • BUILD 👌 7092507374 | 8939538014 #house #construction](https://www.youtube.com/watch?v=V6tObfeaJWg)  
+  ![](https://i.ytimg.com/vi/V6tObfeaJWg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 15:04:54 (UTC) — **کانال:** [Agile Construction](https://www.youtube.com/channel/UC0cEPMT-_eRUsUOQoaWA0Ww)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [Smart Renovation Planning for Homeowners | Agile Construction](https://www.youtube.com/watch?v=QQfnmpYRwS8)  
+  ![](https://i.ytimg.com/vi/QQfnmpYRwS8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:57:31 (UTC) — **کانال:** [World Entertainment ](https://www.youtube.com/channel/UClb-f7jLYBwrVy_KGfCqdyQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🏠 3D Modern home #subscribe #viral #shorts #youtubeshorts](https://www.youtube.com/watch?v=8K2hMGdkrB4)  
+  ![](https://i.ytimg.com/vi/8K2hMGdkrB4/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:52:20 (UTC) — **کانال:** [Kan Builders](https://www.youtube.com/channel/UCv_Mp2EezC6SJtB6NsSEyjw)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [Outdoor Kitchen Planning Tips for San Diego Homeowners](https://www.youtube.com/watch?v=ViUFbn8NDjs)  
+  ![](https://i.ytimg.com/vi/ViUFbn8NDjs/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:35:47 (UTC) — **کانال:** [PGC&C -Poriyaalan Group Construction & Contracts](https://www.youtube.com/channel/UCqLWVXOfJAizPhf63cs5DuA)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [🏠 Master Your Home Design: Smart Planning Tips](https://www.youtube.com/watch?v=o-ZRwDMParU)  
+  ![](https://i.ytimg.com/vi/o-ZRwDMParU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:33:20 (UTC) — **کانال:** [ManjuGoutham](https://www.youtube.com/channel/UCCaNEpszKxJjqXJ7H2tq8QQ)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [1 அடி sothanai in house planning #houseplan #construction #Thingstoconsider](https://www.youtube.com/watch?v=hT1uQY1yDWA)  
+  ![](https://i.ytimg.com/vi/hT1uQY1yDWA/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:31:18 (UTC) — **کانال:** [PGC&C -Poriyaalan Group Construction & Contracts](https://www.youtube.com/channel/UCqLWVXOfJAizPhf63cs5DuA)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [🏗️ Why Home Elevation Planning Is Essential](https://www.youtube.com/watch?v=RVYA9Ej9ShA)  
+  ![](https://i.ytimg.com/vi/RVYA9Ej9ShA/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:30:31 (UTC) — **کانال:** [reckonteam](https://www.youtube.com/channel/UCnnQWWeKwrFP3_rLA2oO9PA)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [The Poona Mosque Project | Design & Build by Reckon Architecture](https://www.youtube.com/watch?v=LWXJ_j7JTSk)  
+  ![](https://i.ytimg.com/vi/LWXJ_j7JTSk/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:30:01 (UTC) — **کانال:** [P2C Construction Services](https://www.youtube.com/channel/UC-HuM8aEIRVfOz4BaSD3f6Q)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [Why Accurate Quantity Takeoffs Matter in Construction Estimating | P2C Construction](https://www.youtube.com/watch?v=Ate3z3PcKZo)  
+  ![](https://i.ytimg.com/vi/Ate3z3PcKZo/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:25:33 (UTC) — **کانال:** [HARI BUILDERS](https://www.youtube.com/channel/UCnhqPyo80O1WDLijnQX6MIw)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [Proper Planning Matters #building #construction](https://www.youtube.com/watch?v=9aAtYaJx088)  
+  ![](https://i.ytimg.com/vi/9aAtYaJx088/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:23:31 (UTC) — **کانال:** [Arvind Singh ](https://www.youtube.com/channel/UCu-pTVaQYJR-R0gYBGdBS2A)  
   **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [5 Important Things to Check Before Constructing a Staircase  #architecturetamil #home #housedesign](https://www.youtube.com/watch?v=kQ_kUb039oU)  
-  ![](https://i.ytimg.com/vi/kQ_kUb039oU/hqdefault.jpg)
+  **عنوان:** [House Construction #Ghar ka Sapna # House Planning](https://www.youtube.com/watch?v=Zsqi5l6yyss)  
+  ![](https://i.ytimg.com/vi/Zsqi5l6yyss/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-16 02:00:32 (UTC) — **کانال:** [Eurosa](https://www.youtube.com/channel/UC5QcaViUVtu_ulotwi__r_Q)  
+- **تاریخ انتشار:** 2026-12-16 14:06:11 (UTC) — **کانال:** [Asif thekedar Karachi](https://www.youtube.com/channel/UCMA8GgKiMxFCCu7GsC7NM7A)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [🏗️ Build Your Dream Home With Asif Thekedar](https://www.youtube.com/watch?v=w09137eAB48)  
+  ![](https://i.ytimg.com/vi/w09137eAB48/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:03:42 (UTC) — **کانال:** [AmplifyGroup](https://www.youtube.com/channel/UCA4Xk0gLJAlDYiDGtep9-XQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [POV: You're Visiting One of Our Construction Projects | Amplify Group OÜ](https://www.youtube.com/watch?v=6d348uTYt1E)  
+  ![](https://i.ytimg.com/vi/6d348uTYt1E/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 14:02:31 (UTC) — **کانال:** [Pottstown Construction Company](https://www.youtube.com/channel/UCGfCBQhhczPqAIQ2EZ22DZQ)  
   **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Planning a New Build or Renovation? Explore Eurosa's Construction Services](https://www.youtube.com/watch?v=Fmm_w-zo5p4)  
-  ![](https://i.ytimg.com/vi/Fmm_w-zo5p4/hqdefault.jpg)
+  **عنوان:** [Can you comfortably stay in your home while the kitchen is being renovated?](https://www.youtube.com/watch?v=eLfzun3mcQ8)  
+  ![](https://i.ytimg.com/vi/eLfzun3mcQ8/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-16 00:07:20 (UTC) — **کانال:** [VSHN BUILDERS](https://www.youtube.com/channel/UCPDurtKkkBiy7UxLGO6QI2Q)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [At VSHN Builders, we believe in PLAN SMART • BUILD 👌 7092507374 | 8939538014 #house #construction](https://www.youtube.com/watch?v=F2P5Adq5O9I)  
-  ![](https://i.ytimg.com/vi/F2P5Adq5O9I/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 23:42:08 (UTC) — **کانال:** [Manoj Maheshwari](https://www.youtube.com/channel/UCP0IG5pHmPHL7JjO_nJcOuA)  
+- **تاریخ انتشار:** 2026-12-16 14:00:08 (UTC) — **کانال:** [Neo Design Construction](https://www.youtube.com/channel/UCidX_7lnzp2B0vJJ8k_EdfA)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏠 Premium Modern Home Construction by Muchhdiya](https://www.youtube.com/watch?v=rjKqHKvshYk)  
-  ![](https://i.ytimg.com/vi/rjKqHKvshYk/hqdefault.jpg)
+  **عنوان:** [Planning Your Dream Home? Choose NEO Design & Construction #shorts #best](https://www.youtube.com/watch?v=HFdq9AkZLGM)  
+  ![](https://i.ytimg.com/vi/HFdq9AkZLGM/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 22:05:02 (UTC) — **کانال:** [Asif thekedar Karachi](https://www.youtube.com/channel/UCMA8GgKiMxFCCu7GsC7NM7A)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [🏗️ Expert Home Construction and Renovation Services](https://www.youtube.com/watch?v=HI8ZhAikZkY)  
-  ![](https://i.ytimg.com/vi/HI8ZhAikZkY/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 13:58:11 (UTC) — **کانال:** [Shree sai traders](https://www.youtube.com/channel/UCjqbRIw2E1qNZfyOd5lVxbg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Your Home Should Match Your Lifestyle! 🏡 | Smart Home Planning & Construction Tips #video #shorts](https://www.youtube.com/watch?v=3KlgVYZMraw)  
+  ![](https://i.ytimg.com/vi/3KlgVYZMraw/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 22:03:47 (UTC) — **کانال:** [Phoenix Construction Solutions](https://www.youtube.com/channel/UCgptQVRQyO_R8iqu6AgBfgQ)  
+- **تاریخ انتشار:** 2026-12-16 13:56:39 (UTC) — **کانال:** [PLANDOME UK](https://www.youtube.com/channel/UCAmdcXAlmlPVZQju6EOTYWA)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [🏗️ Considering a small site development?](https://www.youtube.com/watch?v=QvQAvhznuBw)  
+  ![](https://i.ytimg.com/vi/QvQAvhznuBw/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:54:24 (UTC) — **کانال:** [arch. salunkhe](https://www.youtube.com/channel/UCrAbKiF42ouBEpbRpgH7lfw)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [🏡⚠️ Setback चुकला, तर House Planning बिघडू शकतं! #civil #construction #plot #pune #satara #kolhapur](https://www.youtube.com/watch?v=t1TGBptxtHM)  
+  ![](https://i.ytimg.com/vi/t1TGBptxtHM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:40:11 (UTC) — **کانال:** [VSHN BUILDERS](https://www.youtube.com/channel/UCPDurtKkkBiy7UxLGO6QI2Q)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [At VSHN Builders, we believe in PLAN SMART • BUILD 👌 7092507374 | 8939538014 #house #construction](https://www.youtube.com/watch?v=uTGLPB55AvU)  
+  ![](https://i.ytimg.com/vi/uTGLPB55AvU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:35:40 (UTC) — **کانال:** [Ocean Pools](https://www.youtube.com/channel/UCpRr35TGhMIwE_yKgBVghUQ)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Professional General Construction | Five-Star Review | Phoenix Construction Solutions](https://www.youtube.com/watch?v=UfqxfgbJ5OI)  
-  ![](https://i.ytimg.com/vi/UfqxfgbJ5OI/hqdefault.jpg)
+  **عنوان:** [Swimming Pool Construction in Pune | From Site Work to Stunning Pool Finish](https://www.youtube.com/watch?v=vBURRO-ZFDE)  
+  ![](https://i.ytimg.com/vi/vBURRO-ZFDE/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 21:04:31 (UTC) — **کانال:** [Freccia Group](https://www.youtube.com/channel/UCl6GEARkmuZpSCpBeiB_BFw)  
+- **تاریخ انتشار:** 2026-12-16 13:30:31 (UTC) — **کانال:** [Chief Buildings](https://www.youtube.com/channel/UCF448gk9_yNGxjZO3pomr5w)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [How to Plan a Metal Building for Your Business | #ChiefBuildings](https://www.youtube.com/watch?v=rqJ-_4H3M4U)  
+  ![](https://i.ytimg.com/vi/rqJ-_4H3M4U/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 13:00:29 (UTC) — **کانال:** [Zero Variance](https://www.youtube.com/channel/UC2D6coCJWFEMGn-CkJv5u6g)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Break down what you deliver, not what you do](https://www.youtube.com/watch?v=6hNj5w3CCrk)  
+  ![](https://i.ytimg.com/vi/6hNj5w3CCrk/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:55:05 (UTC) — **کانال:** [Nirman Zone](https://www.youtube.com/channel/UC1z8T9B0vUf3zrib_bPd7fg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Electrical Layout Planning #Shorts](https://www.youtube.com/watch?v=6FWRb8IE7_0)  
+  ![](https://i.ytimg.com/vi/6FWRb8IE7_0/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:32:59 (UTC) — **کانال:** [안동MBC NEWS](https://www.youtube.com/channel/UCgzCOR128Z8rovfBEIQ_lEQ)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [경북 도로망 22개 사업, 국가 건설계획 반영](https://www.youtube.com/watch?v=2PHLZb0p93Y)  
+  ![](https://i.ytimg.com/vi/2PHLZb0p93Y/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:30:39 (UTC) — **کانال:** [V Constructions and Interiors](https://www.youtube.com/channel/UCsHCvulKDYiGMoR25lj30Ug)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [Why Are These Measurements So Important Before Construction?](https://www.youtube.com/watch?v=sL5QSOBcSXQ)  
+  ![](https://i.ytimg.com/vi/sL5QSOBcSXQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:30:11 (UTC) — **کانال:** [Brahmovastu](https://www.youtube.com/channel/UCgecDHfsNLFrv2fl6YdbXmA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Planning to renovate or build your dream home?](https://www.youtube.com/watch?v=uEPa30LeH_4)  
+  ![](https://i.ytimg.com/vi/uEPa30LeH_4/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:30:03 (UTC) — **کانال:** [MVNL Engineering](https://www.youtube.com/channel/UC5s30r3X3DMy2JWZ4L0Ue2A)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [Turning a vision into reality takes strong planning at the foundation.](https://www.youtube.com/watch?v=150n5_jEJIQ)  
+  ![](https://i.ytimg.com/vi/150n5_jEJIQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:30:02 (UTC) — **کانال:** [V Constructions and Interiors](https://www.youtube.com/channel/UCsHCvulKDYiGMoR25lj30Ug)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [Why Is Foundation Layout Marking the First Step in Construction?](https://www.youtube.com/watch?v=mPTMy851zPM)  
+  ![](https://i.ytimg.com/vi/mPTMy851zPM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:28:02 (UTC) — **کانال:** [VEDO REDO Construction & Interiors](https://www.youtube.com/channel/UCUFCTZb6fKE0RhXfWGwj6nA)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [From Foundation to Dream Home | Residential Construction Progress | VEDO REDO](https://www.youtube.com/watch?v=6C7GQGkI1g8)  
+  ![](https://i.ytimg.com/vi/6C7GQGkI1g8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:26:43 (UTC) — **کانال:** [Encode Next](https://www.youtube.com/channel/UCffAYNP_z9j-81xiCGBWFTw)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Plan smarter, schedule faster, estimate with confidence.](https://www.youtube.com/watch?v=o4wll6EuTkM)  
+  ![](https://i.ytimg.com/vi/o4wll6EuTkM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:13:46 (UTC) — **کانال:** [ NPES renewables india pvt ltd](https://www.youtube.com/channel/UCO_uwarr80B3DrX6nyhUZyw)  
   **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Home Renovation | Freccia Construction](https://www.youtube.com/watch?v=3LMW9dFhAYA)  
-  ![](https://i.ytimg.com/vi/3LMW9dFhAYA/hqdefault.jpg)
+  **عنوان:** [A Successful Solar Project Starts with the Right Planning | NPES Renewables](https://www.youtube.com/watch?v=5eLMc_HAJbQ)  
+  ![](https://i.ytimg.com/vi/5eLMc_HAJbQ/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 20:46:06 (UTC) — **کانال:** [Tv Vip](https://www.youtube.com/channel/UCxoHPeJxknyW4IVFyrpSewg)  
+- **تاریخ انتشار:** 2026-12-16 12:05:49 (UTC) — **کانال:** [Better Decking](https://www.youtube.com/channel/UCrr05oamFXsXEVilDpbvPww)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [How to build a deck on a slope 📐🏡 #decking #construction #diy](https://www.youtube.com/watch?v=Xo_WAKUBCMg)  
+  ![](https://i.ytimg.com/vi/Xo_WAKUBCMg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:00:38 (UTC) — **کانال:** [Nexo Construction Consulting](https://www.youtube.com/channel/UConyUqW16qx3usNkdBL4jtA)  
   **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [📊 MOMENTO CONTÁBIL | Sua empresa da construção civil conhece o Simples Híbrido?](https://www.youtube.com/watch?v=OcjRJbKhuJw)  
-  ![](https://i.ytimg.com/vi/OcjRJbKhuJw/hqdefault.jpg)
+  **عنوان:** [EP 05 | 4 puntos clave antes de diseñar una casa contenedor #Shorts](https://www.youtube.com/watch?v=zMgXAB7SepI)  
+  ![](https://i.ytimg.com/vi/zMgXAB7SepI/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 20:36:27 (UTC) — **کانال:** [Heart Construction](https://www.youtube.com/channel/UCR75x3loMPuZosVMfpwGP9w)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Custom Home Construction in Los Angeles | Built by Hand | Heart Construction](https://www.youtube.com/watch?v=fxRF1Y9R2FA)  
-  ![](https://i.ytimg.com/vi/fxRF1Y9R2FA/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 11:43:18 (UTC) — **کانال:** [NSP consultant](https://www.youtube.com/channel/UCV8RmF_Q_7BGgmvFOS8xCVg)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🏗️ Choose Quality Construction Materials](https://www.youtube.com/watch?v=tbaSmh4jOtM)  
+  ![](https://i.ytimg.com/vi/tbaSmh4jOtM/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 20:11:45 (UTC) — **کانال:** [ODAS Group LLC](https://www.youtube.com/channel/UCTgoNlmzw56NI_jXc1TiFaw)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [From Concept to Construction](https://www.youtube.com/watch?v=RnT98dB5Mmk)  
-  ![](https://i.ytimg.com/vi/RnT98dB5Mmk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 19:21:01 (UTC) — **کانال:** [Team RASO](https://www.youtube.com/channel/UCAykfiqJg4nFAgleKgQud6g)  
+- **تاریخ انتشار:** 2026-12-16 11:35:46 (UTC) — **کانال:** [Desl Niranjan Bihar](https://www.youtube.com/channel/UCg8Ol76hOQHokNr1mlsJpUQ)  
   **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Every Great Structure Begins With a Plan | RASO Construction](https://www.youtube.com/watch?v=2NvJVXnTs2E)  
-  ![](https://i.ytimg.com/vi/2NvJVXnTs2E/hqdefault.jpg)
+  **عنوان:** [Underground Excavation for Railway Track Construction | Building the Foundation of Modern Railways](https://www.youtube.com/watch?v=sfW4jrJ2Quc)  
+  ![](https://i.ytimg.com/vi/sfW4jrJ2Quc/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 18:37:22 (UTC) — **کانال:** [Rex Engenharia](https://www.youtube.com/channel/UCOROy40uy2EXqk5TvciLDLw)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Sua obra está atrasada? Planejamento e controle de obras | Rex Engenharia](https://www.youtube.com/watch?v=9sADKZt170k)  
-  ![](https://i.ytimg.com/vi/9sADKZt170k/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:28:58 (UTC) — **کانال:** [American Pride Construction](https://www.youtube.com/channel/UC4OABgacdpVVRg0KRvqmKzw)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [From the Ground Up: Custom Home Construction](https://www.youtube.com/watch?v=yjjSJcBsVfo)  
-  ![](https://i.ytimg.com/vi/yjjSJcBsVfo/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:28:49 (UTC) — **کانال:** [Rao Construction & Naksha](https://www.youtube.com/channel/UCVFeYt1f-VhtfBBWWpEa3bQ)  
+- **تاریخ انتشار:** 2026-12-16 11:10:55 (UTC) — **کانال:** [Nero Na Ban](https://www.youtube.com/channel/UCvM5pH5si5pzlSKwiZNSt6Q)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏢 Marriage Hall:  116X54 2D Plan Blueprint to 3D Visualization #home #youtubeshorts #youtube](https://www.youtube.com/watch?v=bv0nCvLkkyY)  
-  ![](https://i.ytimg.com/vi/bv0nCvLkkyY/hqdefault.jpg)
+  **عنوان:** [🏠 Why Metal Cladding Saves Money On Home Construction](https://www.youtube.com/watch?v=-Wd95qiNfFA)  
+  ![](https://i.ytimg.com/vi/-Wd95qiNfFA/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 18:00:32 (UTC) — **کانال:** [Interior Design](https://www.youtube.com/channel/UCfaO5cWhqqDfqBbhLXgBqfg)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Duplex staircase interior | Building Layout & Space Planning | Home Construction Design Solutions](https://www.youtube.com/watch?v=PYD20CaLnG0)  
-  ![](https://i.ytimg.com/vi/PYD20CaLnG0/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 11:01:43 (UTC) — **کانال:** [ABSSRON | Warehouse, PEB & Construction](https://www.youtube.com/channel/UC1WXrpClwq10P03sqaDjmLg)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [New Industrial Construction Project Begins | Excavation Update | ABSSRON #Shorts](https://www.youtube.com/watch?v=mN-KlSVmbMs)  
+  ![](https://i.ytimg.com/vi/mN-KlSVmbMs/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 18:00:24 (UTC) — **کانال:** [Carolina Masonry and Concrete](https://www.youtube.com/channel/UCOUohbrXw0ODjT0mgrKBb6w)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [How We Built District at Matthews | Commercial Masonry, Charlotte NC](https://www.youtube.com/watch?v=qWBTCmf8Om4)  
-  ![](https://i.ytimg.com/vi/qWBTCmf8Om4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:26:52 (UTC) — **کانال:** [The Little House Sri Lanka](https://www.youtube.com/channel/UCcrDdgmjizFRpYPm_RwpKlw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏠 Build Your Dream Home From Concept To Reality](https://www.youtube.com/watch?v=xKdVEWZAYO8)  
-  ![](https://i.ytimg.com/vi/xKdVEWZAYO8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:16:57 (UTC) — **کانال:** [Cresco International](https://www.youtube.com/channel/UCLFLva9qMtkAefsvYMEwmnA)  
+- **تاریخ انتشار:** 2026-12-16 11:00:05 (UTC) — **کانال:** [Delta Cast Oficial ](https://www.youtube.com/channel/UCdv0euOj0lVq3mL8LLjD50g)  
   **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [Construction Operations Demo | AI-Powered Project & Building Optimization @Crescointl](https://www.youtube.com/watch?v=C8eMR_jopeo)  
-  ![](https://i.ytimg.com/vi/C8eMR_jopeo/hqdefault.jpg)
+  **عنوان:** [Planejamento antecipado garante finalização rápida](https://www.youtube.com/watch?v=DdYD_arr44o)  
+  ![](https://i.ytimg.com/vi/DdYD_arr44o/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 17:05:58 (UTC) — **کانال:** [Fortune Homes Construction](https://www.youtube.com/channel/UCF8NP8td5qaaJfJsQvxVlxw)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Tile or Fiberglass Shower? A Budget Bathroom Idea | Fortune Homes Construction](https://www.youtube.com/watch?v=HMOLapA2ZSI)  
-  ![](https://i.ytimg.com/vi/HMOLapA2ZSI/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 10:55:13 (UTC) — **کانال:** [OGCS - India](https://www.youtube.com/channel/UCvozKWSe3Apx70z-KOVr9Aw)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [ARE YOU REALLY IN CONTROL OF YOUR CONSTRUCTION PROJECTS?](https://www.youtube.com/watch?v=s-7myMrlW18)  
+  ![](https://i.ytimg.com/vi/s-7myMrlW18/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 17:00:24 (UTC) — **کانال:** [Wise Choice Planning, LLC](https://www.youtube.com/channel/UC91EwPjXjKEDwQikH48LeQg)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [Why Construction Company Owners Need a Different Kind of Planning](https://www.youtube.com/watch?v=Nku1XXZoZJ4)  
-  ![](https://i.ytimg.com/vi/Nku1XXZoZJ4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:43:01 (UTC) — **کانال:** [Heavens Gate Engineering](https://www.youtube.com/channel/UC_MSlMaZHVbwYp6bqbyQDBw)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [MORE WORKERS DON'T ALWAYS MEAN MORE CONSTRUCTION PROGRESS](https://www.youtube.com/watch?v=YUOUpvXg62M)  
-  ![](https://i.ytimg.com/vi/YUOUpvXg62M/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:41:11 (UTC) — **کانال:** [IDRAWPRO](https://www.youtube.com/channel/UCcu73Sm8hf2gCf-VqvVcXBw)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [What is Preconstruction? | Construction Explained](https://www.youtube.com/watch?v=kA7NAu5WJt0)  
-  ![](https://i.ytimg.com/vi/kA7NAu5WJt0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:30:24 (UTC) — **کانال:** [Manoj Kumar](https://www.youtube.com/channel/UC1HmeC2qyXy1dQ6oAu3rhFQ)  
+- **تاریخ انتشار:** 2026-12-16 10:43:12 (UTC) — **کانال:** [Royal Hruthik](https://www.youtube.com/channel/UCll8Nr0yap3pMwcvZKew5UA)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏗️ Essential Tips for Home Construction Columns](https://www.youtube.com/watch?v=-Fj57uwcPHk)  
-  ![](https://i.ytimg.com/vi/-Fj57uwcPHk/hqdefault.jpg)
+  **عنوان:** [🏗️ Modern Construction With Rapid Wall Technology](https://www.youtube.com/watch?v=jocw6hVMj9c)  
+  ![](https://i.ytimg.com/vi/jocw6hVMj9c/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 16:29:25 (UTC) — **کانال:** [VIYANTRA Enduring Landmarks](https://www.youtube.com/channel/UCkFt4u6_kJOuVzDX1yz70bg)  
+- **تاریخ انتشار:** 2026-12-16 10:37:27 (UTC) — **کانال:** [dan tes](https://www.youtube.com/channel/UC7MTHoAWVVxXBlPxD60D5JQ)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🏠 Planning Your Dream Home: From Blueprint to Reality](https://www.youtube.com/watch?v=zzYuILrkMs4)  
+  ![](https://i.ytimg.com/vi/zzYuILrkMs4/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:30:03 (UTC) — **کانال:** [Next Wave Hub](https://www.youtube.com/channel/UCd432WTNIquh-wdOE5UYSzg)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [Float Kya Hota Hai? Planning Engineer Ki Sab Se Kaam Ki Cheez #Shorts](https://www.youtube.com/watch?v=g9xQd7G25k4)  
+  ![](https://i.ytimg.com/vi/g9xQd7G25k4/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:21:56 (UTC) — **کانال:** [Morakinstech solution](https://www.youtube.com/channel/UCULtgo9fojJZKu1GHOmCosg)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Project Management for Construction Teams | Stop Site Delays Before They Cost You](https://www.youtube.com/watch?v=wW5_ALHeXXs)  
+  ![](https://i.ytimg.com/vi/wW5_ALHeXXs/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:30:24 (UTC) — **کانال:** [Mister Bahay](https://www.youtube.com/channel/UCKs4dibRPXAJGQSOM8_LpCA)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [🏗️ Build Your Bahay Construction No. 4 May mga pagkakamali sa pundasyon.. #mrbahay #homeimprovement](https://www.youtube.com/watch?v=EMFavHxIbEM)  
+  ![](https://i.ytimg.com/vi/EMFavHxIbEM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:28:46 (UTC) — **کانال:** [Civil Engineering Academy](https://www.youtube.com/channel/UCtDXEYYPt8MUTHeG34tY3QA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🏗️ Mastering Construction Project Quality Management | Planning, Assurance & Control](https://www.youtube.com/watch?v=MPc3oZDM0hQ)  
+  ![](https://i.ytimg.com/vi/MPc3oZDM0hQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:23:49 (UTC) — **کانال:** [Ankit Kumar](https://www.youtube.com/channel/UCS7-Q4en6Yx21pSFWS5b9fw)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🏗️ Designing A Modern POP False Ceiling Layout](https://www.youtube.com/watch?v=VHoD-hz5l2Y)  
+  ![](https://i.ytimg.com/vi/VHoD-hz5l2Y/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:01:01 (UTC) — **کانال:** [Civil Engineering Academy](https://www.youtube.com/channel/UCtDXEYYPt8MUTHeG34tY3QA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🏗️ Mastering Construction Project Scope Management | Planning, Definition & Control](https://www.youtube.com/watch?v=-UpZ2noRPGE)  
+  ![](https://i.ytimg.com/vi/-UpZ2noRPGE/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:00:14 (UTC) — **کانال:** [ECON](https://www.youtube.com/channel/UC79eKAp1ZuEPD7Zn3RE54yw)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [MS Project Gantt Chart Formatting: Bar Styles & Timescale | የGantt Chart ቅርጸት በአማርኛ #Shorts](https://www.youtube.com/watch?v=ialB91L97Vs)  
+  ![](https://i.ytimg.com/vi/ialB91L97Vs/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:00:00 (UTC) — **کانال:** [Reza Estates](https://www.youtube.com/channel/UCgR4qits-H4Greua2eUSx2g)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [🏗️ Buying off-plan in Dubai? Do you know where your money actually goes?  #dubairealestate #shorts](https://www.youtube.com/watch?v=pTACqoKXoUQ)  
+  ![](https://i.ytimg.com/vi/pTACqoKXoUQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:58:27 (UTC) — **کانال:** [Civil Engineering Academy](https://www.youtube.com/channel/UCtDXEYYPt8MUTHeG34tY3QA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🏗️ Construction Management Explained: Basic vs. Advanced | What's the Difference?](https://www.youtube.com/watch?v=sN2t6dy6M6g)  
+  ![](https://i.ytimg.com/vi/sN2t6dy6M6g/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:50:25 (UTC) — **کانال:** [Civil Engineering Academy](https://www.youtube.com/channel/UCtDXEYYPt8MUTHeG34tY3QA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🏗️ Advanced Construction Project Management | Fundamentals, Principles & Key Concepts](https://www.youtube.com/watch?v=hIil2UCbNIU)  
+  ![](https://i.ytimg.com/vi/hIil2UCbNIU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:21:22 (UTC) — **کانال:** [Lively Infra](https://www.youtube.com/channel/UCR305cdjE0aLfTsTHlVv4pw)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [House Construction in Coimbatore | Trusted Builders for NRIs & Working Professionals #livelyinfra](https://www.youtube.com/watch?v=PXq5MqkFZ8Q)  
+  ![](https://i.ytimg.com/vi/PXq5MqkFZ8Q/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 08:17:19 (UTC) — **کانال:** [Creatix Studio](https://www.youtube.com/channel/UCJYXVDkj8yqq1dJ2GA9JhEA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🏗️ Essential Tips for Strong House Construction](https://www.youtube.com/watch?v=6pC_iukTGmo)  
+  ![](https://i.ytimg.com/vi/6pC_iukTGmo/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:30:14 (UTC) — **کانال:** [Vasthu Advisor | Floor Plan Design Hub](https://www.youtube.com/channel/UCJnKIolFSg8o0MfCGY5dgWQ)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [ഫർണിച്ചറിന്റെ അളവ് നൽകിയാൽ മുറിയുടെ വലിപ്പം AI നിർദേശിക്കുമോ?](https://www.youtube.com/watch?v=TCKkf6UbjXg)  
+  ![](https://i.ytimg.com/vi/TCKkf6UbjXg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:29:33 (UTC) — **کانال:** [eresource ERP](https://www.youtube.com/channel/UCDuZDvmrpHAdhmq8Uz54L7A)  
   **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [😲இப்படி மட்டும் பண்ணிராதீங்க ✅👍 #construction #civil #piller](https://www.youtube.com/watch?v=Hm5Rh2dYDVo)  
-  ![](https://i.ytimg.com/vi/Hm5Rh2dYDVo/hqdefault.jpg)
+  **عنوان:** [Why Do Construction Projects Exceed Their Budgets? - Here's why + how to avoid it](https://www.youtube.com/watch?v=crqZx99IQCA)  
+  ![](https://i.ytimg.com/vi/crqZx99IQCA/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 16:12:46 (UTC) — **کانال:** [Arban Workers](https://www.youtube.com/channel/UCqToq-0dRR4m64Ye3Vxu2OQ)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Dream Home Planning & Construction Services in Lucknow | Arban Workers](https://www.youtube.com/watch?v=RW4WohzD4H8)  
-  ![](https://i.ytimg.com/vi/RW4WohzD4H8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:03:19 (UTC) — **کانال:** [shaik_haji1](https://www.youtube.com/channel/UCKOjdYUpJbEl1-4oMBRe_9g)  
+- **تاریخ انتشار:** 2026-12-16 07:29:17 (UTC) — **کانال:** [Paradise Life ](https://www.youtube.com/channel/UCZgvxpn8TyKwrY--bZ2QTZQ)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏗️ Making Incredible Progress on the Construction Site](https://www.youtube.com/watch?v=WG4DyLyNSM8)  
-  ![](https://i.ytimg.com/vi/WG4DyLyNSM8/hqdefault.jpg)
+  **عنوان:** [🏗️ Coordinating a Modern Construction Project](https://www.youtube.com/watch?v=yhwFellKwhg)  
+  ![](https://i.ytimg.com/vi/yhwFellKwhg/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 15:35:35 (UTC) — **کانال:** [Candyce Thompson | Chicago Real Estate](https://www.youtube.com/channel/UCGi3giCU6kp49_L_0Rxo9-g)  
+- **تاریخ انتشار:** 2026-12-16 07:27:15 (UTC) — **کانال:** [Savanna Adventure](https://www.youtube.com/channel/UCgmU-vzdcxj-TxwnTzAdkzA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🏗️ Modern Site Planning and Construction Progress](https://www.youtube.com/watch?v=JDOEJAr1y84)  
+  ![](https://i.ytimg.com/vi/JDOEJAr1y84/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:18:18 (UTC) — **کانال:** [YNRConstructions](https://www.youtube.com/channel/UC9CLwzhtSNueIBMX6vy5V2g)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [🏡 Planning to Build Your Dream Home?](https://www.youtube.com/watch?v=pRoKyg1B-cU)  
+  ![](https://i.ytimg.com/vi/pRoKyg1B-cU/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:00:12 (UTC) — **کانال:** [Blueprint History](https://www.youtube.com/channel/UC8yUJupG5U9M-_p1Y47QQcQ)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Why was Giza chosen for the pyramid? #Shorts](https://www.youtube.com/watch?v=ee0uyt0hAOY)  
+  ![](https://i.ytimg.com/vi/ee0uyt0hAOY/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:39:29 (UTC) — **کانال:** [Dida group](https://www.youtube.com/channel/UCoxoMZQGitk4fVtd39Jmquw)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [🏠 Planning A Home: Professional Advice vs. Criticism](https://www.youtube.com/watch?v=0WRKAaFI5xI)  
+  ![](https://i.ytimg.com/vi/0WRKAaFI5xI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:39:02 (UTC) — **کانال:** [Civil Engineering Academy](https://www.youtube.com/channel/UCtDXEYYPt8MUTHeG34tY3QA)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [🏗️ Mastering Construction Project Scope Management | Planning, Definition & Control](https://www.youtube.com/watch?v=Nbqg3MTxAC8)  
+  ![](https://i.ytimg.com/vi/Nbqg3MTxAC8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:33:13 (UTC) — **کانال:** [Gillespie News](https://www.youtube.com/channel/UCxhhleJE7L04vt5fSimjKag)  
+  **مدت:** حدود 0.7 دقیقه  
+  **عنوان:** [City staff on public works workshop: new well field, landfill transfer station, and road extension](https://www.youtube.com/watch?v=3lkZsAzJjaM)  
+  ![](https://i.ytimg.com/vi/3lkZsAzJjaM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:13:44 (UTC) — **کانال:** [Smart.civilsolutions ](https://www.youtube.com/channel/UCzGjX5DUNi-NteYE-RbKk0A)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [घर बनवा रहे हो? वास्तु की ये 5 गलतियां आपकी खुशियों पर पड़ सकती हैं भारी!#ytshorts #yt #shorts](https://www.youtube.com/watch?v=Zq4Jmodhu7Y)  
+  ![](https://i.ytimg.com/vi/Zq4Jmodhu7Y/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:07:43 (UTC) — **کانال:** [Anil Kumar Govindappa](https://www.youtube.com/channel/UC6UlL_SZ4Ju94PJpomDJMEA)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Before Buying a Flat in Bengaluru, Watch This! | VMAKS Laurel #vmakslaurel #2bhk #construction](https://www.youtube.com/watch?v=mxirhcwzd8Y)  
+  ![](https://i.ytimg.com/vi/mxirhcwzd8Y/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:42:11 (UTC) — **کانال:** [Zuhayer Tahir](https://www.youtube.com/channel/UCF_srl8mYIt7AV3erKjEFQA)  
   **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Home Planning: First Luxury Home? Start Here | Candyce Thompson](https://www.youtube.com/watch?v=3RCvkmOfEv8)  
-  ![](https://i.ytimg.com/vi/3RCvkmOfEv8/hqdefault.jpg)
+  **عنوان:** [1 Kanal House Construction Progress | 373-V DHA Phase 8 Lahore | Avenir Developments](https://www.youtube.com/watch?v=pnkSk5ysNhI)  
+  ![](https://i.ytimg.com/vi/pnkSk5ysNhI/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 15:34:28 (UTC) — **کانال:** [@duyarivbazaryoutv3718](https://www.youtube.com/channel/UCCAuL8LxZjMSl-zv0BOcs3A)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏗️ AI-Powered Construction Site Progress Update](https://www.youtube.com/watch?v=Uj3YdxL1rOs)  
-  ![](https://i.ytimg.com/vi/Uj3YdxL1rOs/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:30:12 (UTC) — **کانال:** [Pakistan Property Services (PPS)](https://www.youtube.com/channel/UCZuA8iOt_vWh4TjqzyiwVmQ)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [10 Marla House Grey Structure Construction Cost in Lahore | December 2026](https://www.youtube.com/watch?v=iOfRbQJLDf0)  
-  ![](https://i.ytimg.com/vi/iOfRbQJLDf0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:26:45 (UTC) — **کانال:** [MALBURK MEP Consultancy](https://www.youtube.com/channel/UCROjPs2aSqMlZgzPD54NXNA)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [Professional Electrical Consultant in Bangalore  Building Power Design & Planning  Malburk](https://www.youtube.com/watch?v=XSc_bE2KvT0)  
-  ![](https://i.ytimg.com/vi/XSc_bE2KvT0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:14:45 (UTC) — **کانال:** [AtticLab](https://www.youtube.com/channel/UCduWTdd9YXd8iQ8Z9PyEXAA)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [DON’T BUILD YET! വീടിന്റെ Plan കിട്ടിയോ? പണി തുടങ്ങുന്നതിന് മുമ്പ് ഈ മൂന്ന് കാര്യങ്ങൾ ഉറപ്പാക്കണം!](https://www.youtube.com/watch?v=fAx55orscA8)  
-  ![](https://i.ytimg.com/vi/fAx55orscA8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:10:41 (UTC) — **کانال:** [Infinite Outdoor Construction](https://www.youtube.com/channel/UCG7NOk-iUCBSuzSFXYfohvg)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Planning a 2027 Outdoor Project? | Greenville, SC](https://www.youtube.com/watch?v=RVo6RvU6NIQ)  
-  ![](https://i.ytimg.com/vi/RVo6RvU6NIQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:02:03 (UTC) — **کانال:** [LANDOVA Outdoor Living Design + Planning](https://www.youtube.com/channel/UCay_8oo1MvxckTdiE68b-vw)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Patio Now, Outdoor Kitchen Later? Plan Both Together | LANDOVA](https://www.youtube.com/watch?v=S8XFF0eq-1M)  
-  ![](https://i.ytimg.com/vi/S8XFF0eq-1M/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:00:31 (UTC) — **کانال:** [ПРЕМИУМ СТРОЙ](https://www.youtube.com/channel/UC02t4ldvwl6B5gv21yIOApA)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Какие ошибки при проектировании дома обходятся дороже всего, даже если у вас нет гектаров и боулинг?](https://www.youtube.com/watch?v=ykfR7pq8ofU)  
-  ![](https://i.ytimg.com/vi/ykfR7pq8ofU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:59:12 (UTC) — **کانال:** [🙏Sulendra Ram chandravanshi ji 😎](https://www.youtube.com/channel/UC4DOX8pTjeStUKXeSayHOKg)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏗️ How To Measure Roofs For Construction Projects](https://www.youtube.com/watch?v=SkS-HIOj7Gc)  
-  ![](https://i.ytimg.com/vi/SkS-HIOj7Gc/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:58:54 (UTC) — **کانال:** [Duck Soup Construction](https://www.youtube.com/channel/UCNAbyBspUXaELmQykaki30A)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [Opening Three Weeks Late Costs Thousands](https://www.youtube.com/watch?v=HSqSNt6VHFw)  
-  ![](https://i.ytimg.com/vi/HSqSNt6VHFw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:47:44 (UTC) — **کانال:** [Harish.R](https://www.youtube.com/channel/UCSYqMKkS5p_3GVEiJ7aaUAQ)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [How to Complete a Construction Project on Time? | Expert Insights | Vardhaki Architects](https://www.youtube.com/watch?v=dAtbp12mEoU)  
-  ![](https://i.ytimg.com/vi/dAtbp12mEoU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:30:28 (UTC) — **کانال:** [The Construction CPA](https://www.youtube.com/channel/UCPskzyfkqQEjnvgol1QKRHg)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [Tax Planning for Contractors: Avoid Surprise Tax Bills](https://www.youtube.com/watch?v=W8KkTnDPJP0)  
-  ![](https://i.ytimg.com/vi/W8KkTnDPJP0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:30:14 (UTC) — **کانال:** [The SilverStone Construction](https://www.youtube.com/channel/UCR9PBfXlEC8dA1y0qysg32w)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [Building Your Dream Home in Chennai 🏡 | Silverstone Construction #shorts #chennai #builders #home](https://www.youtube.com/watch?v=giN6a6u9nm8)  
-  ![](https://i.ytimg.com/vi/giN6a6u9nm8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:28:08 (UTC) — **کانال:** [The civil Engineer](https://www.youtube.com/channel/UCdnv3wtgIyIWv5gpKNYuKIw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏗️ Understanding Common Structural Steel Sections #construction #buildingconstruction #ytshorts](https://www.youtube.com/watch?v=Rgpae2XYRAE)  
-  ![](https://i.ytimg.com/vi/Rgpae2XYRAE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:07:17 (UTC) — **کانال:** [ДОМА РОССИИ](https://www.youtube.com/channel/UCqwzujYVR7dXxynEhe-hxhA)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [#выставка #домароссии #ландшафтныйдизайн](https://www.youtube.com/watch?v=C9ZNokkLDmo)  
-  ![](https://i.ytimg.com/vi/C9ZNokkLDmo/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:59:55 (UTC) — **کانال:** [sheru_bhai62](https://www.youtube.com/channel/UCncEdIM4Q37D4EH4YNNFZyw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏠 Rapid Build: Luxury Mansion Construction Timelapse #timelapse #construction](https://www.youtube.com/watch?v=PIDJqwFTKFg)  
-  ![](https://i.ytimg.com/vi/PIDJqwFTKFg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:54:23 (UTC) — **کانال:** [Artkelo - Дома и бани из полярной сосны Кело](https://www.youtube.com/channel/UCKuHV3Kuyu09hUYqbhJQe7A)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Что нужно знать, прежде чем строить баню?](https://www.youtube.com/watch?v=OHjwci18nOo)  
-  ![](https://i.ytimg.com/vi/OHjwci18nOo/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:52:27 (UTC) — **کانال:** [SITE PE HASO](https://www.youtube.com/channel/UC4SSgFe8cBhOg_K_GT1_yLQ)  
+- **تاریخ انتشار:** 2026-12-16 05:38:34 (UTC) — **کانال:** [MATEK INTERIOR | Residential & Commercial ](https://www.youtube.com/channel/UC6DOMLtDgbq7JknWxaG0Q3A)  
   **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Engineer Ka Secret Plan Pakda Gaya 😂🤣 | Smart Mazdoor Comedy | Construction Site Funny Video #Shorts](https://www.youtube.com/watch?v=QIOMZLCeCxs)  
-  ![](https://i.ytimg.com/vi/QIOMZLCeCxs/hqdefault.jpg)
+  **عنوان:** [🔧 Avoid These 5 Bathroom Plumbing Mistakes](https://www.youtube.com/watch?v=eFDmeNQEJuk)  
+  ![](https://i.ytimg.com/vi/eFDmeNQEJuk/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:27:43 (UTC) — **کانال:** [The Handover Company](https://www.youtube.com/channel/UCUuRgPtIu9UVhjJkDJkN1Tw)  
+- **تاریخ انتشار:** 2026-12-16 05:32:35 (UTC) — **کانال:** [Badiullah Baig](https://www.youtube.com/channel/UC4akYYRiAHBKJnGkDPDqv8g)  
+  **مدت:** حدود 1.0 دقیقه  
+  **عنوان:** [Before You Buy Land, Watch This | The Architect’s Perspective EP 07 #shorts](https://www.youtube.com/watch?v=OalOwSaFLXk)  
+  ![](https://i.ytimg.com/vi/OalOwSaFLXk/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:30:20 (UTC) — **کانال:** [PEB Steel Industrial Contractor](https://www.youtube.com/channel/UCivy5tw-guA2Qj3AKGuwSNw)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Construction Progress: From a Messy Site to a Masterpiece | The Handover Company](https://www.youtube.com/watch?v=jw3FN1BPaHo)  
-  ![](https://i.ytimg.com/vi/jw3FN1BPaHo/hqdefault.jpg)
+  **عنوان:** [PEB Warehouse & Industrial Building Construction | Contractor in Puducherry, Tamil Nadu | 9442277471](https://www.youtube.com/watch?v=FTv6vRyeJG0)  
+  ![](https://i.ytimg.com/vi/FTv6vRyeJG0/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:15:32 (UTC) — **کانال:** [HOME STUDIOS INDIA](https://www.youtube.com/channel/UCvpUtjmUbQVX-nRCr66K_yw)  
+- **تاریخ انتشار:** 2026-12-16 05:00:17 (UTC) — **کانال:** [Unique Building Contractors](https://www.youtube.com/channel/UCOGh-xqj9UR62wz5zsS3mKg)  
   **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [ARCHITECTS DON'T JUST PRESENT FLOOR PLANS—THEY HELP CLIENTS EXPERIENCE THEM. 🏡✨](https://www.youtube.com/watch?v=BEeMxtEmc-g)  
-  ![](https://i.ytimg.com/vi/BEeMxtEmc-g/hqdefault.jpg)
+  **عنوان:** [**Protecting Your Home During Remodeling | Tampa Bay**](https://www.youtube.com/watch?v=_p3F0vkg40Y)  
+  ![](https://i.ytimg.com/vi/_p3F0vkg40Y/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 13:15:19 (UTC) — **کانال:** [Ar. Indhu Elanchezhian](https://www.youtube.com/channel/UCKqukWbLuXNvzu49OIdulfQ)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Namma Veedu Series Day 17](https://www.youtube.com/watch?v=BDorqUNsY4Q)  
-  ![](https://i.ytimg.com/vi/BDorqUNsY4Q/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:12:57 (UTC) — **کانال:** [Meyaar Group](https://www.youtube.com/channel/UCAANCVVuL4qiUvX39gKE_aw)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [Ghar Banwana Hai? Shuru Kahan Se Karein? | House Construction Pakistan](https://www.youtube.com/watch?v=b1xUpWQjknE)  
-  ![](https://i.ytimg.com/vi/b1xUpWQjknE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:12:34 (UTC) — **کانال:** [FABIM | Gestão de Projetos na Construção](https://www.youtube.com/channel/UCxANFLYQ5VcFIwZS7QH9E7A)  
-  **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [Dá para prever o atraso?](https://www.youtube.com/watch?v=lk55zw5HOdk)  
-  ![](https://i.ytimg.com/vi/lk55zw5HOdk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:11:26 (UTC) — **کانال:** [Design House 2D and 3D](https://www.youtube.com/channel/UCty229nKGGLf1qLImga1L0w)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏠 Custom Home Construction Progress in Malhal Mughlan](https://www.youtube.com/watch?v=1lmhgXzZI4s)  
-  ![](https://i.ytimg.com/vi/1lmhgXzZI4s/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:04:15 (UTC) — **کانال:** [LEARN AT ONE](https://www.youtube.com/channel/UCApGUvWrjFbmreWO3L_nxNQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [A cheap plan is the most expensive thing in your house. #shorts](https://www.youtube.com/watch?v=NnxDprRVm48)  
-  ![](https://i.ytimg.com/vi/NnxDprRVm48/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:00:42 (UTC) — **کانال:** [Diagnostic Centre](https://www.youtube.com/channel/UCbjJtqwYMs2gqghvcMAycZw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏗️ Modern Home Construction: Expert Design & Build](https://www.youtube.com/watch?v=RyKzTDdVowE)  
-  ![](https://i.ytimg.com/vi/RyKzTDdVowE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:00:35 (UTC) — **کانال:** [Aashiyana](https://www.youtube.com/channel/UCD6XCQ9YUoFX-ps4wmRBHGw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Planning, Budgetting, growth l #youtubeshorts #aashiyana  #dreamhome #vlog  #constructionupdate](https://www.youtube.com/watch?v=ncKiQOPEk9U)  
-  ![](https://i.ytimg.com/vi/ncKiQOPEk9U/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:00:01 (UTC) — **کانال:** [Zero Variance](https://www.youtube.com/channel/UC2D6coCJWFEMGn-CkJv5u6g)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [Don't plan the whole project in detail on day one](https://www.youtube.com/watch?v=Fb0m4PWrhww)  
-  ![](https://i.ytimg.com/vi/Fb0m4PWrhww/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:57:14 (UTC) — **کانال:** [Mohammad Masood](https://www.youtube.com/channel/UC8QE2IkX_1dbEZ5Mfz3osKA)  
+- **تاریخ انتشار:** 2026-12-16 04:57:13 (UTC) — **کانال:** [Prompt Expo](https://www.youtube.com/channel/UCBsaZRW98dqH6Hm_mrPN0og)  
   **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Planning to Build a Villa in Abu Dhabi? Call Masood | CONSTRIVA #Shorts](https://www.youtube.com/watch?v=fcP3Rbcdee8)  
-  ![](https://i.ytimg.com/vi/fcP3Rbcdee8/hqdefault.jpg)
+  **عنوان:** [Planning to Build or Renovate Your Home? Visit BUILD EXPO 2026!](https://www.youtube.com/watch?v=SxqzEwuj6-w)  
+  ![](https://i.ytimg.com/vi/SxqzEwuj6-w/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 12:54:25 (UTC) — **کانال:** [DEEPAK KUMAR GHULE ](https://www.youtube.com/channel/UCV4xqchW5P1K-_ugxMk2ETA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏠 Blueprint to Reality: Modern Home Visualization](https://www.youtube.com/watch?v=CHo4jWnBgWg)  
-  ![](https://i.ytimg.com/vi/CHo4jWnBgWg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:52:47 (UTC) — **کانال:** [j tech solutions ](https://www.youtube.com/channel/UCQpkEktr9sVzzMnLqMN_9sw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏠 Expert Construction and Building Services](https://www.youtube.com/watch?v=1wuMsq5atGg)  
-  ![](https://i.ytimg.com/vi/1wuMsq5atGg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:48:19 (UTC) — **کانال:** [j tech solutions ](https://www.youtube.com/channel/UCQpkEktr9sVzzMnLqMN_9sw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏗️ Comprehensive Professional Construction Services](https://www.youtube.com/watch?v=YTe2m4J5rwU)  
-  ![](https://i.ytimg.com/vi/YTe2m4J5rwU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:48:11 (UTC) — **کانال:** [BELLARI ENGENHARIA](https://www.youtube.com/channel/UCrcu758JrlG1klV-0jxPGRQ)  
+- **تاریخ انتشار:** 2026-12-16 04:30:40 (UTC) — **کانال:** [Veshmn](https://www.youtube.com/channel/UCMH8cBbHofDMNNYcrMxY6ag)  
   **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Por que a obra atrasa? O erro está no começo #shorts](https://www.youtube.com/watch?v=Am94XnmNj1M)  
-  ![](https://i.ytimg.com/vi/Am94XnmNj1M/hqdefault.jpg)
+  **عنوان:** [122 Gaj Modern House Front Elevation in ₹3 Lakh* | Bhiwani Home Design #shorts  #homeconstruction](https://www.youtube.com/watch?v=VusRdIXeW-k)  
+  ![](https://i.ytimg.com/vi/VusRdIXeW-k/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 12:47:18 (UTC) — **کانال:** [Data Center World](https://www.youtube.com/channel/UCFANU4hY2_8LJerzuDq5xiA)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Category Spotlight: Design and Construction](https://www.youtube.com/watch?v=ZXIuSWSsUDs)  
-  ![](https://i.ytimg.com/vi/ZXIuSWSsUDs/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:45:33 (UTC) — **کانال:** [j tech solutions ](https://www.youtube.com/channel/UCQpkEktr9sVzzMnLqMN_9sw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏠 Modern Home Building and Construction Services](https://www.youtube.com/watch?v=Bzph_wNfHFs)  
-  ![](https://i.ytimg.com/vi/Bzph_wNfHFs/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:43:51 (UTC) — **کانال:** [HTW](https://www.youtube.com/channel/UCqWliw27Ec8aOmM6TuCyzLg)  
+- **تاریخ انتشار:** 2026-12-16 03:08:52 (UTC) — **کانال:** [Aegis Building Supplies](https://www.youtube.com/channel/UCjej6-ncoK8D5b2d8iIefOQ)  
   **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [🚨 Simplex Infrastructure Hiring 2026 | Karnataka Jobs | Civil Engineers & Planning Engineers #Shorts](https://www.youtube.com/watch?v=BEH5XXv--to)  
-  ![](https://i.ytimg.com/vi/BEH5XXv--to/hqdefault.jpg)
+  **عنوان:** [Getting it on site isn't the hard part #Shorts](https://www.youtube.com/watch?v=xo8VgHO8br8)  
+  ![](https://i.ytimg.com/vi/xo8VgHO8br8/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 12:43:17 (UTC) — **کانال:** [👑krupa nilayam construction pvt Ltd 🏠](https://www.youtube.com/channel/UC2E0Ipi6VNKWuLT9m9bMV_g)  
+- **تاریخ انتشار:** 2026-12-16 02:21:43 (UTC) — **کانال:** [SN home Design](https://www.youtube.com/channel/UCxyrroNboqTpBmUbv9xMpkg)  
+  **مدت:** حدود 0.3 دقیقه  
+  **عنوان:** [25x40 feet House Plan with construction cost #housedesign #homedesign #home #house #interiordesign](https://www.youtube.com/watch?v=wpzUXwzKwYw)  
+  ![](https://i.ytimg.com/vi/wpzUXwzKwYw/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 02:00:43 (UTC) — **کانال:** [Pacific Marine Construction](https://www.youtube.com/channel/UC0MWSnkpRdeBIZtvqotUHLQ)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏗️ Real Construction Costs Explained ఓనర్ ఖర్చు తెలుసుకోండి హౌస్ పర్మిషన్ బోర్ మోటర్#builder #enginr](https://www.youtube.com/watch?v=UdnTMh4hc7g)  
-  ![](https://i.ytimg.com/vi/UdnTMh4hc7g/hqdefault.jpg)
+  **عنوان:** [Good Marina Managers See Problems before they become Problems | Pacific Marine Construction](https://www.youtube.com/watch?v=V-AZVmi659I)  
+  ![](https://i.ytimg.com/vi/V-AZVmi659I/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 12:42:44 (UTC) — **کانال:** [AVR_Construction_Kubera_Homes](https://www.youtube.com/channel/UCUd6bkcAQqSJ7Ja68hxcXdg)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [Building your dream home starts with careful planning and trusted materials](https://www.youtube.com/watch?v=txv3nlscpP4)  
-  ![](https://i.ytimg.com/vi/txv3nlscpP4/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 01:30:24 (UTC) — **کانال:** [Cal Brennan | Job Costing](https://www.youtube.com/channel/UCc9PrRk6XR-AZMRj78-LOtQ)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [Why does a remodel take months before any building starts?](https://www.youtube.com/watch?v=T_svXNpZlUY)  
+  ![](https://i.ytimg.com/vi/T_svXNpZlUY/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 12:38:07 (UTC) — **کانال:** [Construction and PMC Guide India](https://www.youtube.com/channel/UClxBWLhUFceFhKPkZx8qriA)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Exhaust Trap Door – Smart Planning for Easy Future Maintenance!#Construction #PMC #FalseCeiling](https://www.youtube.com/watch?v=dQoXmnzlFEY)  
-  ![](https://i.ytimg.com/vi/dQoXmnzlFEY/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 01:30:03 (UTC) — **کانال:** [kavinithy](https://www.youtube.com/channel/UCa7lJG3hmanMljkqf-ShH1g)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Plan Before You Execute | ISO 9001 Life Lesson | Success Starts with Planning](https://www.youtube.com/watch?v=7jcTTMruUqA)  
+  ![](https://i.ytimg.com/vi/7jcTTMruUqA/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 12:34:11 (UTC) — **کانال:** [HighRise Construction & Developer](https://www.youtube.com/channel/UCipiJHNAr3GXObarfquLUUw)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Engineer Planning के बिना घर मत बनाना! ⚠️सपनों का घर बनाना है? पहले ये समझो!](https://www.youtube.com/watch?v=nD5o5fOTUpc)  
-  ![](https://i.ytimg.com/vi/nD5o5fOTUpc/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:30:34 (UTC) — **کانال:** [Simplified Academy](https://www.youtube.com/channel/UC-Z_kimHTnXqz9RNqs12obQ)  
+- **تاریخ انتشار:** 2026-12-16 01:05:26 (UTC) — **کانال:** [YiInsight](https://www.youtube.com/channel/UC_V9nuPH-8EOjj6EQ7_c77w)  
   **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [🏡 Planning to build your dream home? Don't underestimate the importance of bedroom size#viralshorts](https://www.youtube.com/watch?v=yR6HUoVghXE)  
-  ![](https://i.ytimg.com/vi/yR6HUoVghXE/hqdefault.jpg)
+  **عنوان:** [Renovating in 2027? Do Not Drill a North Wall Between July 7 and August 8](https://www.youtube.com/watch?v=TTucAYBS60s)  
+  ![](https://i.ytimg.com/vi/TTucAYBS60s/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 12:30:32 (UTC) — **کانال:** [V Constructions and Interiors](https://www.youtube.com/channel/UCsHCvulKDYiGMoR25lj30Ug)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Building on Your Own Plot? Don't Skip Soil Testing!](https://www.youtube.com/watch?v=0eLvvbI50P4)  
-  ![](https://i.ytimg.com/vi/0eLvvbI50P4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:30:06 (UTC) — **کانال:** [Rajkumarsingh & Associates](https://www.youtube.com/channel/UC1Ll8xzRPZeis2A8O7fKNuQ)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Neo Classical Architecture  Facade . [Mob- 9911657712]](https://www.youtube.com/watch?v=Jai0YsyF_Z0)  
-  ![](https://i.ytimg.com/vi/Jai0YsyF_Z0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:10:10 (UTC) — **کانال:** [PCMA-ELITE Property Conversions Mastery Academy](https://www.youtube.com/channel/UC8U1ILa46vUNMS7acM4lVOw)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Planning approved — but what happens next?](https://www.youtube.com/watch?v=59d_5DlWrCQ)  
-  ![](https://i.ytimg.com/vi/59d_5DlWrCQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:10:08 (UTC) — **کانال:** [The HMO Conversions Code](https://www.youtube.com/channel/UCc7jem9E4Br8dlE8kkggeNg)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Planning approved — but what happens next?](https://www.youtube.com/watch?v=54AU7qaikUs)  
-  ![](https://i.ytimg.com/vi/54AU7qaikUs/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:10:07 (UTC) — **کانال:** [House-to-Flat Conversions](https://www.youtube.com/channel/UC_59pamLA3cxPutJq_zbnJQ)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Planning approved — but what happens next?](https://www.youtube.com/watch?v=QfYJu6kB5PQ)  
-  ![](https://i.ytimg.com/vi/QfYJu6kB5PQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:10:01 (UTC) — **کانال:** [PCMA | Residential Extensions & Additions](https://www.youtube.com/channel/UCJ7OPHl22qeLmvfsxlSpvNQ)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Planning approved — but what happens next?](https://www.youtube.com/watch?v=nsgeNzpD-Qw)  
-  ![](https://i.ytimg.com/vi/nsgeNzpD-Qw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:09:59 (UTC) — **کانال:** [Title Splitting Strategies](https://www.youtube.com/channel/UCjVvGZHRu-Z2X0RbFvkpmjw)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Planning approved — but what happens next?](https://www.youtube.com/watch?v=pnGoUHo1NbM)  
-  ![](https://i.ytimg.com/vi/pnGoUHo1NbM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:09:55 (UTC) — **کانال:** [PLANDOME UK](https://www.youtube.com/channel/UCAmdcXAlmlPVZQju6EOTYWA)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Planning approved — but what happens next?](https://www.youtube.com/watch?v=pJcmY9pcAUI)  
-  ![](https://i.ytimg.com/vi/pJcmY9pcAUI/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:09:53 (UTC) — **کانال:** [Heritage Property Development](https://www.youtube.com/channel/UCo3HKDb2nlPJtZ1WiTAeM7g)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Planning approved — but what happens next?](https://www.youtube.com/watch?v=mKgGC46xfFw)  
-  ![](https://i.ytimg.com/vi/mKgGC46xfFw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:00:15 (UTC) — **کانال:** [TourdLTD](https://www.youtube.com/channel/UCSxs4FJ7E1z1NjXMTJgmvBw)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [When is a construction management plan required?](https://www.youtube.com/watch?v=4TkvLlE6M1w)  
-  ![](https://i.ytimg.com/vi/4TkvLlE6M1w/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 12:00:01 (UTC) — **کانال:** [Malik Contractors](https://www.youtube.com/channel/UCw3L5Dj_P60E6igDJxAy_Rg)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Business ke khwabon ko mazboot bunyaad dein. Malik Contractors—planning se plaza ki takmeel tak.](https://www.youtube.com/watch?v=UTfZqfvAIvE)  
-  ![](https://i.ytimg.com/vi/UTfZqfvAIvE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 11:44:54 (UTC) — **کانال:** [RohitRai786-m3i](https://www.youtube.com/channel/UCx3ltD8DaSidr4RM7yw6U8A)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [🏗️ Essential Tips for Building a Strong Home](https://www.youtube.com/watch?v=CJ4__g7hluo)  
-  ![](https://i.ytimg.com/vi/CJ4__g7hluo/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 11:32:07 (UTC) — **کانال:** [MS Techno Group](https://www.youtube.com/channel/UCcMfKLuTXEtT_GnzvpAh3rw)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Construction Made Professional & Tension-Free | MS Techno Group | Hyderabad](https://www.youtube.com/watch?v=oiUUqxL8Mi0)  
-  ![](https://i.ytimg.com/vi/oiUUqxL8Mi0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 11:31:57 (UTC) — **کانال:** [Architect Haris Azmat](https://www.youtube.com/channel/UCpEjfsPrjGSwwFQQquDUz2Q)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [𝟳 𝗠𝗮𝗿𝗹𝗮 𝗛𝗼𝘂𝘀𝗲 | 𝗖𝗼𝗻𝘀𝘁𝗿𝘂𝗰𝘁𝗶𝗼𝗻 & 𝗦𝗶𝘁𝗲 𝗩𝗶𝘀𝗶𝘁 | H-A Design Studio | Architect Haris Azmat](https://www.youtube.com/watch?v=grPHpmj9Ffk)  
-  ![](https://i.ytimg.com/vi/grPHpmj9Ffk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 11:30:30 (UTC) — **کانال:** [bhrtxd](https://www.youtube.com/channel/UCvRmFoua-Vans9QcDajohAQ)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Ghar Ki Parking Plan Karte Waqt Ye Galti Mat Karna! 🚗🏠 | Parking Planning #Shorts](https://www.youtube.com/watch?v=7iTenUCUkZw)  
-  ![](https://i.ytimg.com/vi/7iTenUCUkZw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 11:06:43 (UTC) — **کانال:** [YATHRA ](https://www.youtube.com/channel/UCiV1YDuWGcwYzpuJdL3YjfA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🐒 Planning A Dream Home Expansion](https://www.youtube.com/watch?v=1n110OMgTO0)  
-  ![](https://i.ytimg.com/vi/1n110OMgTO0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 11:06:05 (UTC) — **کانال:** [Go interior](https://www.youtube.com/channel/UCNqB1LuYQ5g1Z1egxoW-NyQ)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [🏡 Every Dream Home Begins With a Perfect Plan! ✨](https://www.youtube.com/watch?v=_NKOVjDc2ig)  
-  ![](https://i.ytimg.com/vi/_NKOVjDc2ig/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 11:03:25 (UTC) — **کانال:** [Manovsis Realty & Living](https://www.youtube.com/channel/UC3KMp1HD1wDY8teDgy0w1HQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Construction template](https://www.youtube.com/watch?v=IkxeIYl90ys)  
-  ![](https://i.ytimg.com/vi/IkxeIYl90ys/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 10:49:48 (UTC) — **کانال:** [SSC](https://www.youtube.com/channel/UC7n3T7U_-1kjSf7PSWwj_ZA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Modern Custom Homes | Southern Style Construction | Rockwall & Dallas, TX](https://www.youtube.com/watch?v=DoEol4NHwgk)  
-  ![](https://i.ytimg.com/vi/DoEol4NHwgk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 10:31:25 (UTC) — **کانال:** [Unity Heights Official](https://www.youtube.com/channel/UC8x3iZFnPeoTAsZWJNJZdhQ)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [A proud moment for the entire Unity Heights team!](https://www.youtube.com/watch?v=gD7tGdJjVew)  
-  ![](https://i.ytimg.com/vi/gD7tGdJjVew/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 10:12:04 (UTC) — **کانال:** [ANUDA](https://www.youtube.com/channel/UCt6IhsGt3IadWcvIxcJnDxA)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [2D House Plan & 3D Elevation Design in Jaipur | Imagine Your Dream Home Before Building](https://www.youtube.com/watch?v=HJY0WkQ1-70)  
-  ![](https://i.ytimg.com/vi/HJY0WkQ1-70/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 10:00:27 (UTC) — **کانال:** [Architect Dannie & Dianne](https://www.youtube.com/channel/UCeDJM1sjE7JRsNdYf2mx-RQ)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [SINO BA DAPAT MAG ASIKASO NG BUILDING PERMIT](https://www.youtube.com/watch?v=NS2nSF7Xd2k)  
-  ![](https://i.ytimg.com/vi/NS2nSF7Xd2k/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 09:54:19 (UTC) — **کانال:** [Beyond Deadlines](https://www.youtube.com/channel/UCLzQGbOUM6u-j56jCdqx5Qw)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [Digital Whiteboards Bring Project Teams Together Around the Schedule #shorts](https://www.youtube.com/watch?v=wRo9wrYYB3U)  
-  ![](https://i.ytimg.com/vi/wRo9wrYYB3U/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 09:37:49 (UTC) — **کانال:** [Ai ko Skill](https://www.youtube.com/channel/UCS9Y9bKgcXLGgZGh-mXL_OA)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [How to Start a Construction Company | Complete Guide for Beginners in Nepal 🏗️](https://www.youtube.com/watch?v=XsDya1GEp0U)  
-  ![](https://i.ytimg.com/vi/XsDya1GEp0U/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 09:18:53 (UTC) — **کانال:** [aiautomatein](https://www.youtube.com/channel/UCZkv5yz0589nPnuCkUWhT4g)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Trimble Launches AI Construction Scheduling #constructionai #contech #agenticai #shorts](https://www.youtube.com/watch?v=Hi0q0JdqZuM)  
-  ![](https://i.ytimg.com/vi/Hi0q0JdqZuM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 09:14:25 (UTC) — **کانال:** [KSREEConstructions](https://www.youtube.com/channel/UCcooXGRypMUfUsZA5KKYZEA)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [BEST 45' X 60' 4BHK House Plan | 4 Floor Plan Options with Drawing & Dining Space | Architect Design](https://www.youtube.com/watch?v=Vtxuvw-cPU4)  
-  ![](https://i.ytimg.com/vi/Vtxuvw-cPU4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 09:05:57 (UTC) — **کانال:** [GhanaHousePlanner](https://www.youtube.com/channel/UCeoZS2I2wTAzpDca5-j65kg)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [House Cost Estimation in Ghana: Estimates & BoQ Explained](https://www.youtube.com/watch?v=ainObQ-B2_c)  
-  ![](https://i.ytimg.com/vi/ainObQ-B2_c/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 09:01:43 (UTC) — **کانال:** [Pappu Singh Thekedar 1084](https://www.youtube.com/channel/UCQ5el-uGwFa3E2b8jlMlvUA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏠 Build Your Dream Home in Agra Today](https://www.youtube.com/watch?v=uZvLiz0DIso)  
-  ![](https://i.ytimg.com/vi/uZvLiz0DIso/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 09:00:32 (UTC) — **کانال:** [BUILD SMART](https://www.youtube.com/channel/UCaLX7h9t17w-H1VD__3wprg)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [বাড়ি তৈরির সময় Lift-এর Space Plan কেন জরুরি? | Home Elevator Planning Tips in Bengali](https://www.youtube.com/watch?v=LkbRZdjYdXg)  
-  ![](https://i.ytimg.com/vi/LkbRZdjYdXg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 09:00:30 (UTC) — **کانال:** [ECON](https://www.youtube.com/channel/UC79eKAp1ZuEPD7Zn3RE54yw)  
+- **تاریخ انتشار:** 2026-12-16 01:00:11 (UTC) — **کانال:** [Architect Dannie & Dianne](https://www.youtube.com/channel/UCeDJM1sjE7JRsNdYf2mx-RQ)  
   **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [MS Project Recovery Schedule for a Delayed Project | የዘገየ ፕሮጀክት ማገገሚያ በአማርኛ #Shorts](https://www.youtube.com/watch?v=16E_jgPSpN0)  
-  ![](https://i.ytimg.com/vi/16E_jgPSpN0/hqdefault.jpg)
+  **عنوان:** [PWEDE BA MAG START NG CONSTRUCTION KAHIT WALA PANG BUILDING PERMIT](https://www.youtube.com/watch?v=cp_nKbK2174)  
+  ![](https://i.ytimg.com/vi/cp_nKbK2174/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 08:59:15 (UTC) — **کانال:** [Pappu Singh Thekedar 1084](https://www.youtube.com/channel/UCQ5el-uGwFa3E2b8jlMlvUA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏗️ Reliable Home Construction Services in Agra](https://www.youtube.com/watch?v=o_6j54035o4)  
-  ![](https://i.ytimg.com/vi/o_6j54035o4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 08:51:21 (UTC) — **کانال:** [Siraat Construction ](https://www.youtube.com/channel/UCYJZyOOLx-KVKvNYfFMXqgg)  
+- **تاریخ انتشار:** 2026-12-15 23:00:09 (UTC) — **کانال:** [Caleb David](https://www.youtube.com/channel/UCZIVtU9kkjY4Zr8EPB_5ruA)  
   **مدت:** حدود 0.7 دقیقه  
-  **عنوان:** [Construction Company in Bahria Town Karachi | Complete House Construction Services](https://www.youtube.com/watch?v=1TpeL86rk1U)  
-  ![](https://i.ytimg.com/vi/1TpeL86rk1U/hqdefault.jpg)
+  **عنوان:** [Furniture isn’t the finishing touch](https://www.youtube.com/watch?v=G2_VbOIRPdg)  
+  ![](https://i.ytimg.com/vi/G2_VbOIRPdg/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 08:36:53 (UTC) — **کانال:** [Afaq Ahmad Constructions](https://www.youtube.com/channel/UCZIBFIGt2g8BFc3lRM-1fkA)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [10 Marla Project – Modern Wall Woodwork & Door Polish #housefinishing #afaqahmadconstructions](https://www.youtube.com/watch?v=gCJpQpvL1W0)  
-  ![](https://i.ytimg.com/vi/gCJpQpvL1W0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 08:30:00 (UTC) — **کانال:** [SG Associates Kumbakonam](https://www.youtube.com/channel/UC3WumY8zPrX_pV-QtXhI6kQ)  
+- **تاریخ انتشار:** 2026-12-15 22:37:37 (UTC) — **کانال:** [Joel Real Estate Agent](https://www.youtube.com/channel/UCyKVgoXOPYaOe5_vDBMXfNw)  
   **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Building Plan Approval, 3D Elevation & BOQ Estimation in Kumbakonam](https://www.youtube.com/watch?v=bFozSi-l1Ak)  
-  ![](https://i.ytimg.com/vi/bFozSi-l1Ak/hqdefault.jpg)
+  **عنوان:** [Two school renovations move into planning](https://www.youtube.com/watch?v=BTcOMIZy4cc)  
+  ![](https://i.ytimg.com/vi/BTcOMIZy4cc/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 08:24:24 (UTC) — **کانال:** [Building planner ](https://www.youtube.com/channel/UCE8XLfJHsU1H1MJyPxvtviQ)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏠 Build Your Dream Home With Expert Professionals](https://www.youtube.com/watch?v=cpXpA70YD_o)  
-  ![](https://i.ytimg.com/vi/cpXpA70YD_o/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 07:45:33 (UTC) — **کانال:** [Hardik sai Ceramic](https://www.youtube.com/channel/UCLCprvSodsC1RDUbAMj9vTw)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Plan Your Dream Home in 2027 with Hardik Sai Ceramics Warangal](https://www.youtube.com/watch?v=t0kqzvWXW94)  
-  ![](https://i.ytimg.com/vi/t0kqzvWXW94/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 07:35:46 (UTC) — **کانال:** [R2kCreation](https://www.youtube.com/channel/UC6mS8TC3NxlLBucWD0JFaEA)  
+- **تاریخ انتشار:** 2026-12-15 22:35:05 (UTC) — **کانال:** [RONI](https://www.youtube.com/channel/UC791CBLT-U0s0_HVOwWsQKw)  
   **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [planning for two brothers 🏡✅ #shortreel#architecturaldesign #newdesigns #viralreels #construction](https://www.youtube.com/watch?v=1BoybEJs9SY)  
-  ![](https://i.ytimg.com/vi/1BoybEJs9SY/hqdefault.jpg)
+  **عنوان:** [Construction start karne se pehle check list par Dhyan de](https://www.youtube.com/watch?v=UZ3YgEunowk)  
+  ![](https://i.ytimg.com/vi/UZ3YgEunowk/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 07:30:20 (UTC) — **کانال:** [Shree Construction](https://www.youtube.com/channel/UCKpRL1o6q_nX8jYlEx8V_TQ)  
+- **تاریخ انتشار:** 2026-12-15 22:30:32 (UTC) — **کانال:** [MEHAK SPACE & STYLE](https://www.youtube.com/channel/UCCKGE4tC_eXfbbNXyokjJTg)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [एक छोटी-सी गलती आपके पूरे घर का डिज़ाइन और बजट बिगाड़ सकती है! 🏠⚠️](https://www.youtube.com/watch?v=I2wZoHainCw)  
+  ![](https://i.ytimg.com/vi/I2wZoHainCw/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-15 22:17:20 (UTC) — **کانال:** [Door Depot Milwaukee | St. Francis](https://www.youtube.com/channel/UCePLA60tgYXKFDMMFvUXvrQ)  
   **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [40x52 6BHK House Plan With Car Parking | 40 by 52 Ghar Ka Naksha | Shree Construction](https://www.youtube.com/watch?v=0tI-xsmFXL0)  
-  ![](https://i.ytimg.com/vi/0tI-xsmFXL0/hqdefault.jpg)
+  **عنوان:** [Door Depot Milwaukee: Plan your complete entry replacement.](https://www.youtube.com/watch?v=oljsIs3GD40)  
+  ![](https://i.ytimg.com/vi/oljsIs3GD40/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 07:30:03 (UTC) — **کانال:** [Vasthu Advisor | Floor Plan Design Hub](https://www.youtube.com/channel/UCJnKIolFSg8o0MfCGY5dgWQ)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [12 × 12 ബെഡ്റൂം എല്ലാവർക്കും ചേരുമോ? പ്ലാൻ ഉറപ്പിക്കും മുമ്പ് നോക്കാം](https://www.youtube.com/watch?v=xf8ODaPCi-w)  
-  ![](https://i.ytimg.com/vi/xf8ODaPCi-w/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 07:29:34 (UTC) — **کانال:** [rohansinghkatheriyashalu](https://www.youtube.com/channel/UCIsOuoRXI2nwtdSMexXU0yw)  
+- **تاریخ انتشار:** 2026-12-15 19:12:24 (UTC) — **کانال:** [Lifting & Rigging Academy with kamo](https://www.youtube.com/channel/UCuWTsekwmyuKXfbp9cCQ5mw)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏗️ Precision Site Planning with Total Station Civil work gurgaon haryana](https://www.youtube.com/watch?v=gnoDRgXCibo)  
-  ![](https://i.ytimg.com/vi/gnoDRgXCibo/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 07:26:41 (UTC) — **کانال:** [VSHN BUILDERS](https://www.youtube.com/channel/UCPDurtKkkBiy7UxLGO6QI2Q)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [At VSHN Builders, we believe in PLAN SMART • BUILD 👌 7092507374 | 8939538014 #house #construction](https://www.youtube.com/watch?v=h6JaYhrZsMA)  
-  ![](https://i.ytimg.com/vi/h6JaYhrZsMA/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 07:08:07 (UTC) — **کانال:** [CSR BUILDERS](https://www.youtube.com/channel/UCClHLCJ0jLAVILeY-342QpQ)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [Every Detail Matters | Quality Home Construction in Chennai | CSR Builders](https://www.youtube.com/watch?v=1BhONLPSQZA)  
-  ![](https://i.ytimg.com/vi/1BhONLPSQZA/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 07:04:07 (UTC) — **کانال:** [Ibsish Ahmed](https://www.youtube.com/channel/UCk5x85u4FmfnDbl68wDYkRA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏗️ How to Construct a Massive Concrete Dam Body parts of dam](https://www.youtube.com/watch?v=t-wW_mwC8Fk)  
-  ![](https://i.ytimg.com/vi/t-wW_mwC8Fk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 07:00:38 (UTC) — **کانال:** [WATTOO BUILDERS](https://www.youtube.com/channel/UCpFWwm7vDkpp7vwPvOJGUPA)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Client Meeting & Project Discussion | Wattoo Builders #construction](https://www.youtube.com/watch?v=jwhtH-RmOrM)  
-  ![](https://i.ytimg.com/vi/jwhtH-RmOrM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 07:00:01 (UTC) — **کانال:** [Hussain Builders](https://www.youtube.com/channel/UCxrQ85a-xMzajdkk4_reHdQ)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [Construction Work in Progress | House Building in Lahore | Hussain Builders](https://www.youtube.com/watch?v=sETpRPcuV0U)  
-  ![](https://i.ytimg.com/vi/sETpRPcuV0U/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 06:44:40 (UTC) — **کانال:** [sk architects](https://www.youtube.com/channel/UCSkoZk0a7QdO0NQK4SMxNFA)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [𝐒𝐊 𝐀𝐫𝐜𝐡𝐢𝐭𝐞𝐜𝐭𝐬 & 𝐀𝐬𝐬𝐨𝐜𝐢𝐚𝐭𝐞𝐬 – From Floor Plan to Brickwork](https://www.youtube.com/watch?v=O0BOJMvr_fw)  
-  ![](https://i.ytimg.com/vi/O0BOJMvr_fw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 06:35:06 (UTC) — **کانال:** [Burqaa Xinnoo](https://www.youtube.com/channel/UCfy1X3mAHPmcxSa1PXk2Sfw)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏠 How To Plan Your Building Budget Effectively](https://www.youtube.com/watch?v=nhVsLsg0n9g)  
-  ![](https://i.ytimg.com/vi/nhVsLsg0n9g/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 06:04:36 (UTC) — **کانال:** [ssp structova Pvt ltd](https://www.youtube.com/channel/UCWHiB1Rru5V9GAacRkbWQcg)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [🏗️ Building Dreams with Strength & Precision | Construction Site Work # #sspstructova #civil](https://www.youtube.com/watch?v=pLcX4qQx2AY)  
-  ![](https://i.ytimg.com/vi/pLcX4qQx2AY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 05:56:11 (UTC) — **کانال:** [pabitra paul](https://www.youtube.com/channel/UCtZKwKPayKUXbgh8ujPhz3g)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏗️ Never Build Without a Structural Drawing](https://www.youtube.com/watch?v=PYja04IrJqc)  
-  ![](https://i.ytimg.com/vi/PYja04IrJqc/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 05:16:58 (UTC) — **کانال:** [IF Construction and Developers ](https://www.youtube.com/channel/UCeYXMPLz1H09n3fhN5kMo1w)  
-  **مدت:** حدود 0.6 دقیقه  
-  **عنوان:** [Dream Home Construction Update 🏡 | Bedroom Work, Wall Plastering & Elevation Finishing | Hyderabad](https://www.youtube.com/watch?v=Ahlg_HxnrrU)  
-  ![](https://i.ytimg.com/vi/Ahlg_HxnrrU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 05:03:24 (UTC) — **کانال:** [Shatrudhan Paswan](https://www.youtube.com/channel/UCf3c-xkzjAS9yrVru0CN7wA)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏗️ Expert Building Construction Services in India](https://www.youtube.com/watch?v=hxj8AXfJu_4)  
-  ![](https://i.ytimg.com/vi/hxj8AXfJu_4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 05:00:38 (UTC) — **کانال:** [Meadowlands Group Inc.](https://www.youtube.com/channel/UCyP8JQ28uLrMVXP_W32Z6nQ)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [How a Shower Is Built, in 8 Steps | Meadowlands Group #construction #bathroom  #mgi](https://www.youtube.com/watch?v=LAwlbe4yB70)  
-  ![](https://i.ytimg.com/vi/LAwlbe4yB70/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 05:00:10 (UTC) — **کانال:** [AI Green world ](https://www.youtube.com/channel/UCFH5VYgjdOQtktGPxrFVrbg)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏠 From Waste to Wow: Luxury Home Construction](https://www.youtube.com/watch?v=oMJtXtH99a8)  
-  ![](https://i.ytimg.com/vi/oMJtXtH99a8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 04:54:33 (UTC) — **کانال:** [365CE](https://www.youtube.com/channel/UC_6pddRSCOwer5Kgxk60wRg)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [How to Prepare BOQ in Construction? 📊 | Step-by-Step Explained #Shorts](https://www.youtube.com/watch?v=BU3MDhEc2Gs)  
-  ![](https://i.ytimg.com/vi/BU3MDhEc2Gs/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 04:41:52 (UTC) — **کانال:** [joseph japon](https://www.youtube.com/channel/UC9w1XIffR_IMK54-TuR-Gew)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [🏗️ Second Floor Framing: Step-by-Step Construction](https://www.youtube.com/watch?v=1JL9DSBB2bE)  
-  ![](https://i.ytimg.com/vi/1JL9DSBB2bE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 04:30:17 (UTC) — **کانال:** [AD Kreative Forum](https://www.youtube.com/channel/UCtkaA_yRh6sPVdgRgwKSNrA)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Empty flat to Dream Home, From Design to Handover | Interior Design l Flat Interior Design l decor](https://www.youtube.com/watch?v=CgXZZNSilKE)  
-  ![](https://i.ytimg.com/vi/CgXZZNSilKE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 03:58:24 (UTC) — **کانال:** [Construction Robotics](https://www.youtube.com/channel/UCc3823E8KmAQRRj-lk6I4Dw)  
-  **مدت:** حدود 0.5 دقیقه  
-  **عنوان:** [CR's New AI Job Planning Software Walkthrough](https://www.youtube.com/watch?v=nQDkZCoqRnY)  
-  ![](https://i.ytimg.com/vi/nQDkZCoqRnY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 03:56:25 (UTC) — **کانال:** [miyamiya 1967](https://www.youtube.com/channel/UCm3Kb1u4NVcjwe2GSrWFYHw)  
-  **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [🏠 Build Your Dream Home with Matha Construction](https://www.youtube.com/watch?v=h-lw1UHeqVw)  
-  ![](https://i.ytimg.com/vi/h-lw1UHeqVw/hqdefault.jpg)
+  **عنوان:** [🏗️ Essential Safety Protocols for Lifting Operations](https://www.youtube.com/watch?v=Aej3vn5JPPo)  
+  ![](https://i.ytimg.com/vi/Aej3vn5JPPo/hqdefault.jpg)

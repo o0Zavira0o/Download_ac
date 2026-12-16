@@ -1,373 +1,263 @@
 # آموزش‌ها و پروژه‌های SolidWorks — ویدیوهای معمولی (بیش از ۴ دقیقه)
 
-_بازه‌ی جستجو: ۲۴ ساعت گذشته تا 2026-12-16T03:49:15Z_
+_بازه‌ی جستجو: ۲۴ ساعت گذشته تا 2026-12-16T19:01:06Z_
 
-- **تاریخ انتشار:** 2026-12-16 03:30:12 (UTC) — **کانال:** [Cadverse design__official](https://www.youtube.com/channel/UCv7DzYtaV9yBMPTZFVMr1NQ)  
-  **مدت:** حدود 7.8 دقیقه  
-  **عنوان:** [Solidworks 3D modeling excercise - 1(flanged pipe tee.T-joint pipe fitting)](https://www.youtube.com/watch?v=_vQetz6QCDY)  
-  ![](https://i.ytimg.com/vi/_vQetz6QCDY/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 18:46:45 (UTC) — **کانال:** [Alfredo Farina](https://www.youtube.com/channel/UC01na2sfTwijxfQRVdroR4A)  
+  **مدت:** حدود 10.5 دقیقه  
+  **عنوان:** [CSWA Practice Problem 4.51 – SolidWorks CAD Modeling & Technical Drafting](https://www.youtube.com/watch?v=C_rxHWnrPZY)  
+  ![](https://i.ytimg.com/vi/C_rxHWnrPZY/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-16 03:30:07 (UTC) — **کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
-  **مدت:** حدود 20.4 دقیقه  
-  **عنوان:** [SolidWorks tutorial for beginners-Exercise 268](https://www.youtube.com/watch?v=lTNx13dLglA)  
-  ![](https://i.ytimg.com/vi/lTNx13dLglA/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 18:00:32 (UTC) — **کانال:** [Ritam Banik | CAD CAM Tutorial](https://www.youtube.com/channel/UC2svEl8W39bE936B7-BJFnA)  
+  **مدت:** حدود 8.9 دقیقه  
+  **عنوان:** [SOLIDWORKS 3D Pipe Routing Tutorial | 3D Sketch & Sweep Feature Tube Design Guide](https://www.youtube.com/watch?v=ZCPX1deoThc)  
+  ![](https://i.ytimg.com/vi/ZCPX1deoThc/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-16 03:26:12 (UTC) — **کانال:** [imCAD](https://www.youtube.com/channel/UCIVgROEbFXfvQgR6A6yO_EA)  
-  **مدت:** حدود 12.3 دقیقه  
-  **عنوان:** [AI Dựng SOLIDWORKS - Kỹ Sư Làm Gì? Dự Án Thực Tế | imCAD](https://www.youtube.com/watch?v=z_Rh-yCJSz8)  
-  ![](https://i.ytimg.com/vi/z_Rh-yCJSz8/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 15:51:58 (UTC) — **کانال:** [Gündelik Mühendis](https://www.youtube.com/channel/UCyXux0L8IgGelSZwuZb9eXQ)  
+  **مدت:** حدود 27.9 دقیقه  
+  **عنوان:** [3D Baskı L Braket Kaç KG Taşır? | SolidWorks Analizi ve gerçek yük testi](https://www.youtube.com/watch?v=boSYPMaWvZo)  
+  ![](https://i.ytimg.com/vi/boSYPMaWvZo/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-16 02:25:02 (UTC) — **کانال:** [Rafael Solidworks](https://www.youtube.com/channel/UCS3bBDoZGXcxNOGrVF5nh5g)  
-  **مدت:** حدود 41.0 دقیقه  
-  **عنوان:** [SOLIDWORKS AO VIVO – AULA 5 parte 2 | Do Desenho Técnico ao Projeto 3D na Prática](https://www.youtube.com/watch?v=WdPIqostHqM)  
-  ![](https://i.ytimg.com/vi/WdPIqostHqM/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 15:30:41 (UTC) — **کانال:** [CAD-CAM STUDIO ](https://www.youtube.com/channel/UCsUuqquIfdgWbRvju9D0MQQ)  
+  **مدت:** حدود 11.6 دقیقه  
+  **عنوان:** [How to Design a Water Tank in SolidWorks | Complete 3D Tutorial solidworks tutorial](https://www.youtube.com/watch?v=FGvjUO3Lh08)  
+  ![](https://i.ytimg.com/vi/FGvjUO3Lh08/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-16 02:15:16 (UTC) — **کانال:** [Deepak Tech Learning](https://www.youtube.com/channel/UC8FH3heeXBFR8WyhFCxTwXQ)  
-  **مدت:** حدود 5.8 دقیقه  
-  **عنوان:** [CSWA Practice Problem 6.15 | SolidWorks 2023 | Bowl 3D Modeling Tutorial Step by Step](https://www.youtube.com/watch?v=gfbXF0gFT3g)  
-  ![](https://i.ytimg.com/vi/gfbXF0gFT3g/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 00:59:33 (UTC) — **کانال:** [David's SolidWorks Videos](https://www.youtube.com/channel/UCF46002dcGZiPmlK7YYzzAQ)  
-  **مدت:** حدود 7.2 دقیقه  
-  **عنوان:** [SolidWorks CSWA Exam Prep](https://www.youtube.com/watch?v=yWIifnk8S58)  
-  ![](https://i.ytimg.com/vi/yWIifnk8S58/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 00:55:51 (UTC) — **کانال:** [Katsura Molly](https://www.youtube.com/channel/UCyqlzChnu7gPTBqmeYb59qA)  
-  **مدت:** حدود 378.8 دقیقه  
-  **عنوان:** [Solidworks Practice](https://www.youtube.com/watch?v=W7P1VSSjOLo)  
-  ![](https://i.ytimg.com/vi/W7P1VSSjOLo/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 00:51:13 (UTC) — **کانال:** [Edgar Huidobro](https://www.youtube.com/channel/UCUD6SO4bHb6F-xNHeC56XpQ)  
-  **مدت:** حدود 16.7 دقیقه  
-  **عنوان:** [Pieza 16 del manual SolidWorks Aguilar Avilez Eidan Uriel](https://www.youtube.com/watch?v=1exqjtsphMk)  
-  ![](https://i.ytimg.com/vi/1exqjtsphMk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 00:30:24 (UTC) — **کانال:** [Tech CNC Gyan](https://www.youtube.com/channel/UCAlgWYbvmToSQZUuXXHO1fQ)  
-  **مدت:** حدود 21.0 دقیقه  
-  **عنوان:** [SolidWorks Assembly Tutorial in Hindi | Basic Mould Assembly Step by Step for Beginners | #assembly ](https://www.youtube.com/watch?v=D0QrLcvge7c)  
-  ![](https://i.ytimg.com/vi/D0QrLcvge7c/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-16 00:00:22 (UTC) — **کانال:** [Robin Sarmiento](https://www.youtube.com/channel/UCHrBbv06lgryXFwYF2cuzIg)  
-  **مدت:** حدود 35.9 دقیقه  
-  **عنوان:** [CURSO Básico SOLIDWORKS 2027 desde cero a 100- CLASE 02](https://www.youtube.com/watch?v=NH-1RyeIvGE)  
-  ![](https://i.ytimg.com/vi/NH-1RyeIvGE/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 23:37:45 (UTC) — **کانال:** [학교는 빡쌤](https://www.youtube.com/channel/UCyx4iyqYTH6dk8lCxdEqRbQ)  
-  **مدت:** حدود 17.1 دقیقه  
-  **عنوان:** [[컴퓨터응용밀링기능사] 공개도면 1번 부수기! 솔리드웍스 모델링 영상 하나로 완벽 해결](https://www.youtube.com/watch?v=DC1NeAw_D1I)  
-  ![](https://i.ytimg.com/vi/DC1NeAw_D1I/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 23:26:14 (UTC) — **کانال:** [Loyal Moses](https://www.youtube.com/channel/UC_nDTgBCpQx4qpTnu7ZYoHg)  
-  **مدت:** حدود 4.7 دقیقه  
-  **عنوان:** [Skydive Just Killed 3D Design and CAD](https://www.youtube.com/watch?v=L64Ecj1BIdM)  
-  ![](https://i.ytimg.com/vi/L64Ecj1BIdM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 23:12:23 (UTC) — **کانال:** [ProfeMecatronico](https://www.youtube.com/channel/UCjtEeVsFrDO9m7CsVDZM47w)  
-  **مدت:** حدود 5.1 دقیقه  
-  **عنوان:** [Render con SolidWorks Visualize](https://www.youtube.com/watch?v=rAxxQ8g1EkI)  
-  ![](https://i.ytimg.com/vi/rAxxQ8g1EkI/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 21:45:06 (UTC) — **کانال:** [Dachshund Publications](https://www.youtube.com/channel/UCd-p3v1jXGtfXVcmlQMFXaw)  
-  **مدت:** حدود 31.4 دقیقه  
-  **عنوان:** [CSWA-AM Exam Prep | Lesson 4: CAD to 3D Printing – File Formats & Slicing | Video 5 of 6](https://www.youtube.com/watch?v=_CPJXKRsA6c)  
-  ![](https://i.ytimg.com/vi/_CPJXKRsA6c/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 21:23:57 (UTC) — **کانال:** [JohnCreates](https://www.youtube.com/channel/UCPPqeo8s8e5qzsdv-zRWRHw)  
-  **مدت:** حدود 8.4 دقیقه  
-  **عنوان:** [SolidCraft 0.62 vs FreeCAD 26.3 | Gear Design, Backlash and Interference Checks](https://www.youtube.com/watch?v=v0WDk-jlj8c)  
-  ![](https://i.ytimg.com/vi/v0WDk-jlj8c/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 21:15:13 (UTC) — **کانال:** [Plaino ](https://www.youtube.com/channel/UC9CVsAinA7BLZNy64ig2F7g)  
-  **مدت:** حدود 5.2 دقیقه  
-  **عنوان:** [AULA 3 - Corte Extrudado no SolidWorks: Aprenda a Remover Material e Criar Detalhes em 3D!](https://www.youtube.com/watch?v=OXyeJAkknQQ)  
-  ![](https://i.ytimg.com/vi/OXyeJAkknQQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 21:00:36 (UTC) — **کانال:** [victus_softwares](https://www.youtube.com/channel/UCtircW_Fvcqbx0EhH063k0g)  
-  **مدت:** حدود 5.2 دقیقه  
-  **عنوان:** [Cómo instalar SOLIDWORKS 2027 Full en español | Descarga + Guía completa #solidworks #solid](https://www.youtube.com/watch?v=OC2S9MjMF5Q)  
-  ![](https://i.ytimg.com/vi/OC2S9MjMF5Q/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 21:00:30 (UTC) — **کانال:** [SGCADTECHEDU](https://www.youtube.com/channel/UCxbGe4XnCQu1jaKXqRTtipw)  
-  **مدت:** حدود 4.6 دقیقه  
-  **عنوان:** [Update SOLIDWORKS Interruption| Mechanical Engineering#mechanicalengineer #mechanicaldesign](https://www.youtube.com/watch?v=30Ckcrg7NL8)  
-  ![](https://i.ytimg.com/vi/30Ckcrg7NL8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 20:27:16 (UTC) — **کانال:** [James Gibbs](https://www.youtube.com/channel/UCsWZmRECZ_AQjxa7rtspvYA)  
-  **مدت:** حدود 8.2 دقیقه  
-  **عنوان:** [I Built a 3D-Printed Robot Arm for Under £50](https://www.youtube.com/watch?v=VM9Byull0hU)  
-  ![](https://i.ytimg.com/vi/VM9Byull0hU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 20:18:43 (UTC) — **کانال:** [Hoà Dương](https://www.youtube.com/channel/UCgdQLYD550d1zXLNRDersrw)  
-  **مدت:** حدود 14.0 دقیقه  
-  **عنوان:** [Thực Hành Vẽ Nhanh Solidworks 2026-Bài Tập 013](https://www.youtube.com/watch?v=QQmBLEwVXrk)  
-  ![](https://i.ytimg.com/vi/QQmBLEwVXrk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 20:15:54 (UTC) — **کانال:** [Alfredo Farina](https://www.youtube.com/channel/UC01na2sfTwijxfQRVdroR4A)  
-  **مدت:** حدود 13.8 دقیقه  
-  **عنوان:** [CSWA Practice Problem 4.49 – SolidWorks CAD Modeling & Technical Drafting](https://www.youtube.com/watch?v=qhfQiT8x3p0)  
-  ![](https://i.ytimg.com/vi/qhfQiT8x3p0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 20:15:09 (UTC) — **کانال:** [Hoà Dương](https://www.youtube.com/channel/UCgdQLYD550d1zXLNRDersrw)  
-  **مدت:** حدود 11.9 دقیقه  
-  **عنوان:** [Thực Hành Vẽ Nhanh Solidworks 2026-Bài Tập 009](https://www.youtube.com/watch?v=o3QrD-6Im78)  
-  ![](https://i.ytimg.com/vi/o3QrD-6Im78/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:46:48 (UTC) — **کانال:** [Solidworks Mastery](https://www.youtube.com/channel/UCogHXuRvWKM6Ij6eZ2dSdxQ)  
-  **مدت:** حدود 7.5 دقیقه  
-  **عنوان:** [Jingle Bell Design | Solidworks](https://www.youtube.com/watch?v=BZWP2PUbUBg)  
-  ![](https://i.ytimg.com/vi/BZWP2PUbUBg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:20:51 (UTC) — **کانال:** [wiphu win](https://www.youtube.com/channel/UCyoWDp64joIEmhpFGds_JVA)  
-  **مدت:** حدود 9.2 دقیقه  
-  **عنوان:** [Solidworks HW01-2](https://www.youtube.com/watch?v=kR6SJkw1Mso)  
-  ![](https://i.ytimg.com/vi/kR6SJkw1Mso/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:17:20 (UTC) — **کانال:** [CNC CAM TECH ](https://www.youtube.com/channel/UCFIHW0ke1W6xU8SdEYCAFhA)  
-  **مدت:** حدود 10.1 دقیقه  
-  **عنوان:** [🧑‍💻 SolidWorks Practice | Build Your CAD Skills](https://www.youtube.com/watch?v=KUlEm7Rad7Q)  
-  ![](https://i.ytimg.com/vi/KUlEm7Rad7Q/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:11:49 (UTC) — **کانال:** [SecretSoftware](https://www.youtube.com/channel/UC4hYX-XNa17QXZx2K-y86kA)  
-  **مدت:** حدود 9.9 دقیقه  
-  **عنوان:** [✅ SolidWorks 2027 Activacion Full Permanente, Como Instalar Para Windows](https://www.youtube.com/watch?v=ZfGOBwt6NdM)  
-  ![](https://i.ytimg.com/vi/ZfGOBwt6NdM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 18:00:15 (UTC) — **کانال:** [Ritam Banik | CAD CAM Tutorial](https://www.youtube.com/channel/UC2svEl8W39bE936B7-BJFnA)  
-  **مدت:** حدود 8.7 دقیقه  
-  **عنوان:** [SOLIDWORKS Drill Bit Tutorial | Step-by-Step Twist Drill Tutorial](https://www.youtube.com/watch?v=1111ytdrweY)  
-  ![](https://i.ytimg.com/vi/1111ytdrweY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:30:21 (UTC) — **کانال:** [Dental Class](https://www.youtube.com/channel/UCXY3s3JP2YUurvectuJJgng)  
-  **مدت:** حدود 9.2 دقیقه  
-  **عنوان:** [Design FAST E-BARs in EXOCAD](https://www.youtube.com/watch?v=5M6k_JlWEM8)  
-  ![](https://i.ytimg.com/vi/5M6k_JlWEM8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:29:32 (UTC) — **کانال:** [TunaCAD Dev](https://www.youtube.com/channel/UCohFqikF5_2YJHKzkBkVLyA)  
-  **مدت:** حدود 14.1 دقیقه  
-  **عنوان:** [A01-V01 — Design an Offset Round-to-Oval Duct in TunaCAD](https://www.youtube.com/watch?v=TWNNJhzKwQw)  
-  ![](https://i.ytimg.com/vi/TWNNJhzKwQw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 17:19:00 (UTC) — **کانال:** [Dachshund Publications](https://www.youtube.com/channel/UCd-p3v1jXGtfXVcmlQMFXaw)  
-  **مدت:** حدود 29.9 دقیقه  
-  **عنوان:** [CSWA-AM Exam Prep | Lesson 3: Design for Additive Manufacturing (DfAM) | Video 4 of 6](https://www.youtube.com/watch?v=419eYmpT1oI)  
-  ![](https://i.ytimg.com/vi/419eYmpT1oI/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:54:14 (UTC) — **کانال:** [Melos Azemi](https://www.youtube.com/channel/UC3olXC49iDxPeHq2HE3GrGg)  
-  **مدت:** حدود 7.9 دقیقه  
-  **عنوان:** [This AI drafting tool for Architects is next level!!! (better than AutoCAD)](https://www.youtube.com/watch?v=pqCPNP2YMd8)  
-  ![](https://i.ytimg.com/vi/pqCPNP2YMd8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:45:36 (UTC) — **کانال:** [3Design Jewellery](https://www.youtube.com/channel/UCN15j7CSX9Ivs6N3zfzqz4g)  
-  **مدت:** حدود 5.8 دقیقه  
-  **عنوان:** [Bend Ring Tutorial in Matrix 9.0 & Rhino | Jewellery CAD Design](https://www.youtube.com/watch?v=QEw6waGmnDA)  
-  ![](https://i.ytimg.com/vi/QEw6waGmnDA/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:43:37 (UTC) — **کانال:** [OpenAI](https://www.youtube.com/channel/UCXZCJLdBC09xxGZ6gcdrc6A)  
-  **مدت:** حدود 5.5 دقیقه  
-  **عنوان:** [Designing a Drone from Scratch with Codex](https://www.youtube.com/watch?v=lmYbIq5JTno)  
-  ![](https://i.ytimg.com/vi/lmYbIq5JTno/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:40:29 (UTC) — **کانال:** [Needful3D](https://www.youtube.com/channel/UCpVXWK-54Q02UYVPnuVP-rQ)  
-  **مدت:** حدود 7.1 دقیقه  
-  **عنوان:** [How to Make Turbine | Full Video | SolidWorks | Needful3D](https://www.youtube.com/watch?v=uMT1IaCHedM)  
-  ![](https://i.ytimg.com/vi/uMT1IaCHedM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:00:34 (UTC) — **کانال:** [Mechx Plus](https://www.youtube.com/channel/UCcMp2I4lOa1rHIikrh46kkg)  
-  **مدت:** حدود 11.3 دقیقه  
-  **عنوان:** [Solidwork Tutorial 03 Revolved Boss](https://www.youtube.com/watch?v=bbp-GH9f4lQ)  
-  ![](https://i.ytimg.com/vi/bbp-GH9f4lQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:00:19 (UTC) — **کانال:** [Creo Parametric](https://www.youtube.com/channel/UCuLSVtDH2ghxZKV3I89PtFQ)  
-  **مدت:** حدود 23.0 دقیقه  
-  **عنوان:** [Creo Parametric for SolidWorks Users - Sheet Metal Overview Part 3: Converting Solids](https://www.youtube.com/watch?v=AAQYjkCuMA4)  
-  ![](https://i.ytimg.com/vi/AAQYjkCuMA4/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 16:00:05 (UTC) — **کانال:** [Freedom Forge Engineering](https://www.youtube.com/channel/UCK--y5AJGQlz5nXPD2dfKjA)  
-  **مدت:** حدود 7.6 دقیقه  
-  **عنوان:** [SOLIDWORKS PRACTICE PROBLEM LEVEL 7.30 CSWA](https://www.youtube.com/watch?v=MWU50Z8T8WQ)  
-  ![](https://i.ytimg.com/vi/MWU50Z8T8WQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:34:12 (UTC) — **کانال:** [THAKSIN YANGNGAM](https://www.youtube.com/channel/UC3s_wsnKfRwuse0vNEXMvjw)  
-  **مدت:** حدود 14.1 دقیقه  
-  **عنوان:** [SolidWork Assignment Part 1 & 2 By Thaksin Yangngam Student ID : 6901005660116](https://www.youtube.com/watch?v=uM4O5WWpftQ)  
-  ![](https://i.ytimg.com/vi/uM4O5WWpftQ/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:10:04 (UTC) — **کانال:** [SOLIDWORKS Tutorials](https://www.youtube.com/channel/UCQYQc24ePj9JLt50cV580FQ)  
-  **مدت:** حدود 4.7 دقیقه  
-  **عنوان:** [Campfire Bench](https://www.youtube.com/watch?v=AE20uaDWxyg)  
-  ![](https://i.ytimg.com/vi/AE20uaDWxyg/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:00:57 (UTC) — **کانال:** [Dons Review](https://www.youtube.com/channel/UCgbR8kwpgItt-7GGVrHdQGw)  
-  **مدت:** حدود 30.4 دقیقه  
-  **عنوان:** [I've NEVER Used CAD. This ChatGPT + SolidCraft Test Did Not Go Like Claude's](https://www.youtube.com/watch?v=asDR2F_IYfY)  
-  ![](https://i.ytimg.com/vi/asDR2F_IYfY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:00:37 (UTC) — **کانال:** [Fully Defined](https://www.youtube.com/channel/UCYG7ba39JlkQ0mxURyyXsdg)  
-  **مدت:** حدود 5.6 دقیقه  
-  **عنوان:** [CSWA Part Modeling Exam 1: Wheel, Revolve & Blade Slots (Part 2 of 2) | SOLIDWORKS](https://www.youtube.com/watch?v=OKJ-mOFcs5s)  
-  ![](https://i.ytimg.com/vi/OKJ-mOFcs5s/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:00:10 (UTC) — **کانال:** [GoEngineer](https://www.youtube.com/channel/UCAimmACAI93EHFbCoj29FJw)  
-  **مدت:** حدود 6.1 دقیقه  
-  **عنوان:** [What's New in SOLIDWORKS 2027: Collaboration](https://www.youtube.com/watch?v=SUL5b9dKSRI)  
-  ![](https://i.ytimg.com/vi/SUL5b9dKSRI/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 15:00:08 (UTC) — **کانال:** [CAD TUTORIAL](https://www.youtube.com/channel/UCRkgusfD8vqkHfHOqoi74_g)  
-  **مدت:** حدود 6.3 دقیقه  
-  **عنوان:** [Splined Shaft | 3D CAD Modeling from Technical Drawing | Part Studio 274](https://www.youtube.com/watch?v=Aq5bPmrdptc)  
-  ![](https://i.ytimg.com/vi/Aq5bPmrdptc/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:31:18 (UTC) — **کانال:** [UseFreeCAD](https://www.youtube.com/channel/UCk0gfSbL5xF9kv7_lc2Ob_A)  
-  **مدت:** حدود 10.9 دقیقه  
-  **عنوان:** [SolidCraft 0.65 Tutorial | Stainless Steel Tray Modeling Using the Pattern Command](https://www.youtube.com/watch?v=rYo_CmFHp74)  
-  ![](https://i.ytimg.com/vi/rYo_CmFHp74/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:30:38 (UTC) — **کانال:** [CADxMACHINES](https://www.youtube.com/channel/UCHb0Vxw70_merrlooBN-NPA)  
-  **مدت:** حدود 4.5 دقیقه  
-  **عنوان:** [Modeling a Fan in SolidWorks | The Easiest Way to Start](https://www.youtube.com/watch?v=dOLhVLml8uw)  
-  ![](https://i.ytimg.com/vi/dOLhVLml8uw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:25:03 (UTC) — **کانال:** [AI Design Studio](https://www.youtube.com/channel/UCUWX0VQqP8uhMcnANYbB-Aw)  
-  **مدت:** حدود 15.3 دقیقه  
-  **عنوان:** [From Sketch to Working Prototype with Claude](https://www.youtube.com/watch?v=yzQAeb9PiQk)  
-  ![](https://i.ytimg.com/vi/yzQAeb9PiQk/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:22:53 (UTC) — **کانال:** [GOSD MECHOVA](https://www.youtube.com/channel/UCNIexrCg5xyEnvdoglquXCw)  
-  **مدت:** حدود 7.0 دقیقه  
-  **عنوان:** [Polygon Tool in SolidWorks Made EASY! 🔥 #SolidWorks #3dmodeling](https://www.youtube.com/watch?v=FEUOeFra6OM)  
-  ![](https://i.ytimg.com/vi/FEUOeFra6OM/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:15:05 (UTC) — **کانال:** [Bechtle PLM - DE](https://www.youtube.com/channel/UCw3Lit7JoE93Hy035M17cuA)  
-  **مدت:** حدود 30.8 دقیقه  
-  **عنوان:** [Whats New in SOLIDWORKS 2027 - Teil 1 [Online-Event-Aufzeichnung]](https://www.youtube.com/watch?v=oHrtGzQSDJw)  
-  ![](https://i.ytimg.com/vi/oHrtGzQSDJw/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:15:01 (UTC) — **کانال:** [MechaLogic](https://www.youtube.com/channel/UCeb3v63j87SbQc7QSQE83wQ)  
-  **مدت:** حدود 5.9 دقیقه  
-  **عنوان:** [SolidWorks Practice Exercise 51 | Beginner 3D Modeling Step by Step](https://www.youtube.com/watch?v=SIoPXRWeXNU)  
-  ![](https://i.ytimg.com/vi/SIoPXRWeXNU/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:10:23 (UTC) — **کانال:** [Minh Quang Trần](https://www.youtube.com/channel/UC_AIdvcZmt4yGHGLXzk6OZg)  
-  **مدت:** حدود 34.3 دقیقه  
-  **عنوان:** [Bài 18](https://www.youtube.com/watch?v=NZKBGXchwg0)  
-  ![](https://i.ytimg.com/vi/NZKBGXchwg0/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 14:04:51 (UTC) — **کانال:** [free___engineer](https://www.youtube.com/channel/UCfmGQMxk7EJgULVqSsGoaKw)  
-  **مدت:** حدود 38.6 دقیقه  
-  **عنوان:** [Пояснительная записка✅️ #solidworks #starwars #проектирование ](https://www.youtube.com/watch?v=n1zhx1BdQ_k)  
-  ![](https://i.ytimg.com/vi/n1zhx1BdQ_k/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:45:17 (UTC) — **کانال:** [CAD CAM Tutorial By Banik](https://www.youtube.com/channel/UCXrKuogmROLaqwx6S9fKQDQ)  
-  **مدت:** حدود 10.2 دقیقه  
-  **عنوان:** [How to Model & Assemble a Vintage Tractor in SolidWorks | Pivot Axle | Project Walkthrough](https://www.youtube.com/watch?v=lIjvdXRp6as)  
-  ![](https://i.ytimg.com/vi/lIjvdXRp6as/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:30:15 (UTC) — **کانال:** [AKSHAY Chougule](https://www.youtube.com/channel/UCBBWL4DXlm9m7o-qoF0WfkA)  
-  **مدت:** حدود 7.7 دقیقه  
-  **عنوان:** [Can You Model This Unique Shelf? | CAD Challenge](https://www.youtube.com/watch?v=FTJZkknIU5Q)  
-  ![](https://i.ytimg.com/vi/FTJZkknIU5Q/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:13:50 (UTC) — **کانال:** [Signoduplo](https://www.youtube.com/channel/UCbgIAwbyVau1KstdTKJh50A)  
-  **مدت:** حدود 25.1 دقیقه  
-  **عنوان:** [ESCADA DENTRO DA NORMA](https://www.youtube.com/watch?v=PDKXGRI4Z0c)  
-  ![](https://i.ytimg.com/vi/PDKXGRI4Z0c/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:00:10 (UTC) — **کانال:** [MechEdu3D](https://www.youtube.com/channel/UCHS-OR2x3K7Hfn_UZ19EY3g)  
-  **مدت:** حدود 7.5 دقیقه  
-  **عنوان:** [Problem 1.6 | CSWA Preparation | SolidWorks Free Course in Bangla](https://www.youtube.com/watch?v=6S7uFqPTYX8)  
-  ![](https://i.ytimg.com/vi/6S7uFqPTYX8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 13:00:05 (UTC) — **کانال:** [MechEdu3D](https://www.youtube.com/channel/UCHS-OR2x3K7Hfn_UZ19EY3g)  
+- **تاریخ انتشار:** 2026-12-16 15:07:15 (UTC) — **کانال:** [Alireza Sharifi](https://www.youtube.com/channel/UCeOcJDHIjmmH2cAVgQlE52Q)  
   **مدت:** حدود 4.3 دقیقه  
-  **عنوان:** [Diamond Knurling Design in SOLIDWORKS | Step-by-Step Project Breakdown in Bangla](https://www.youtube.com/watch?v=ICfLcsNks_o)  
-  ![](https://i.ytimg.com/vi/ICfLcsNks_o/hqdefault.jpg)
+  **عنوان:** [Can ChatGPT Astra 6.3 Build Its Own SOLIDWORKS in Just 10 Minutes?#solidworks #ai #engineering](https://www.youtube.com/watch?v=z99NQkMIfgc)  
+  ![](https://i.ytimg.com/vi/z99NQkMIfgc/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 12:56:30 (UTC) — **کانال:** [idleknight](https://www.youtube.com/channel/UCRnkVSDINDIclRyzc7RRdOg)  
-  **مدت:** حدود 206.3 دقیقه  
-  **عنوان:** [I am back! Designing quick release shift knobs. Solidworks and chill with me!](https://www.youtube.com/watch?v=8cwGqe3iUIg)  
-  ![](https://i.ytimg.com/vi/8cwGqe3iUIg/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 14:21:04 (UTC) — **کانال:** [Dan Designs](https://www.youtube.com/channel/UCCm_cnWB1Shlc6KKL5dEjpg)  
+  **مدت:** حدود 10.7 دقیقه  
+  **عنوان:** [Claude Can Drive SolidWorks Now (Setup + What It Gets Wrong)](https://www.youtube.com/watch?v=NBPJoEx5OxM)  
+  ![](https://i.ytimg.com/vi/NBPJoEx5OxM/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 12:30:29 (UTC) — **کانال:** [Guru Design Lab](https://www.youtube.com/channel/UCUlv9dE0NmeCFce1l2qow7Q)  
-  **مدت:** حدود 9.2 دقیقه  
-  **عنوان:** [SOLIDWORKS Exercise 162 | 3D Mechanical Assembly Modeling | Step-by-Step Tutorial](https://www.youtube.com/watch?v=6Dphrkwwxuc)  
-  ![](https://i.ytimg.com/vi/6Dphrkwwxuc/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 14:00:30 (UTC) — **کانال:** [ابو بكر](https://www.youtube.com/channel/UCjJ06W3fMdbqB18ZQzhiH5g)  
+  **مدت:** حدود 19.6 دقیقه  
+  **عنوان:** [Assembly basics in solidworks](https://www.youtube.com/watch?v=Qv2-HKCDGtY)  
+  ![](https://i.ytimg.com/vi/Qv2-HKCDGtY/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 11:35:26 (UTC) — **کانال:** [CAD & Sim Lab](https://www.youtube.com/channel/UCDxMEF0CQVCfxk2ciHFgZyg)  
-  **مدت:** حدود 24.8 دقیقه  
-  **عنوان:** [SolidWorks Flow Simulation: Sudden Step vs Concentric vs Eccentric Reducer (200 to 100 mm)](https://www.youtube.com/watch?v=MU85XE5phvU)  
-  ![](https://i.ytimg.com/vi/MU85XE5phvU/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 14:00:08 (UTC) — **کانال:** [CAD CAM HUB](https://www.youtube.com/channel/UCzG_tEIt69-dFjtYTTo0tCA)  
+  **مدت:** حدود 14.6 دقیقه  
+  **عنوان:** [Solidworks From Zero | Beginner Step-by-Step Modeling Tutorial #42](https://www.youtube.com/watch?v=43FnmY3j36w)  
+  ![](https://i.ytimg.com/vi/43FnmY3j36w/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 11:13:05 (UTC) — **کانال:** [DraftID](https://www.youtube.com/channel/UCyXNOEUvnohS4yCWzHwQCEg)  
-  **مدت:** حدود 14.7 دقیقه  
-  **عنوان:** [Can Claude + SolidCraft Reverse Engineer This?](https://www.youtube.com/watch?v=ar5bTZSvNAw)  
-  ![](https://i.ytimg.com/vi/ar5bTZSvNAw/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 13:35:15 (UTC) — **کانال:** [Kawal CAD Techniques](https://www.youtube.com/channel/UCk9qWtbYQG5mt9wB_XY_BCg)  
+  **مدت:** حدود 34.8 دقیقه  
+  **عنوان:** [SolidWorks Critical Part Modeling | Complete Step-by-Step Tutorial with Dimensions](https://www.youtube.com/watch?v=-HPxw47C_oI)  
+  ![](https://i.ytimg.com/vi/-HPxw47C_oI/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 11:07:43 (UTC) — **کانال:** [JD  CADD ](https://www.youtube.com/channel/UCpTa9kS4qpvUIW_1jZJJKSQ)  
-  **مدت:** حدود 5.2 دقیقه  
-  **عنوان:** [How to Make a Helical Coil in SolidWorks | Step-by-Step](https://www.youtube.com/watch?v=6FxNUdyGwTI)  
-  ![](https://i.ytimg.com/vi/6FxNUdyGwTI/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 13:15:17 (UTC) — **کانال:** [Too Tall Toby](https://www.youtube.com/channel/UCO9PhNPG4pQTlbf83mP59Lw)  
+  **مدت:** حدود 8.4 دقیقه  
+  **عنوان:** [CAD vs CAD World Championship - SEMI FINALS -  Mehtab vs Dom Battle 1 - SOLIDWORKS esports](https://www.youtube.com/watch?v=vLuQ6HvViCQ)  
+  ![](https://i.ytimg.com/vi/vLuQ6HvViCQ/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 10:44:55 (UTC) — **کانال:** [WILLTEC MYANMAR](https://www.youtube.com/channel/UCBbcPYGWHVvr6O5zQqKH2SA)  
-  **مدت:** حدود 5.7 دقیقه  
-  **عنوان:** [Solidwork 15](https://www.youtube.com/watch?v=d_UIQi4X_X0)  
-  ![](https://i.ytimg.com/vi/d_UIQi4X_X0/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 13:09:56 (UTC) — **کانال:** [Matrix lab by Azad](https://www.youtube.com/channel/UCLbl_RyFu8yCh5717_pjvgg)  
+  **مدت:** حدود 13.2 دقیقه  
+  **عنوان:** [How I Designed This Full Arch Bridge in Exocad! (100% Digital CAD/CAM)](https://www.youtube.com/watch?v=VFD-xlMPBSc)  
+  ![](https://i.ytimg.com/vi/VFD-xlMPBSc/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 10:34:43 (UTC) — **کانال:** [CAD Konstruktion Klar](https://www.youtube.com/channel/UC2OTk9QDHEKZvGAPAmGU7xw)  
-  **مدت:** حدود 12.6 دقیقه  
-  **عنوان:** [I Designed an EPIC Beyblade in SOLIDWORKS!  | 3D Modeling Tutorial  Mein eigener Beyblade](https://www.youtube.com/watch?v=bIPgAhg3jBE)  
-  ![](https://i.ytimg.com/vi/bIPgAhg3jBE/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 13:04:13 (UTC) — **کانال:** [Lavkush CAD Studio](https://www.youtube.com/channel/UCKbIzVswKaPaWekAsSD9V_Q)  
+  **مدت:** حدود 4.7 دقیقه  
+  **عنوان:** [🔥 ऐसा Scissor Lift Mechanism पहले कभी देखा है? 😱 SolidWorks Assembly + Motion Study | Full Tutorial](https://www.youtube.com/watch?v=7lU47nngqyc)  
+  ![](https://i.ytimg.com/vi/7lU47nngqyc/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 10:27:03 (UTC) — **کانال:** [SolidWorks в НТУУ КПІ ім. Сікорського](https://www.youtube.com/channel/UCajRUDCrzNDqcbs0DxQ2SYw)  
-  **مدت:** حدود 14.2 دقیقه  
-  **عنوان:** [Курс «SOLIDWORKS Simulation Professional»](https://www.youtube.com/watch?v=vGL9kPWU32g)  
-  ![](https://i.ytimg.com/vi/vGL9kPWU32g/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 13:00:26 (UTC) — **کانال:** [MechEdu3D](https://www.youtube.com/channel/UCHS-OR2x3K7Hfn_UZ19EY3g)  
+  **مدت:** حدود 10.3 دقیقه  
+  **عنوان:** [Problem 1.7 | CSWA Preparation | SolidWorks Free Course in Bangla](https://www.youtube.com/watch?v=6gg3Bovsoec)  
+  ![](https://i.ytimg.com/vi/6gg3Bovsoec/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 10:18:50 (UTC) — **کانال:** [CADCAM In मराठी ](https://www.youtube.com/channel/UC6-1_ED2BZNxrZCU6j7fvYQ)  
-  **مدت:** حدود 15.9 دقیقه  
-  **عنوان:** [Solidworks Tutorial For Beginners In मराठी ](https://www.youtube.com/watch?v=OjmkOAhzHn8)  
-  ![](https://i.ytimg.com/vi/OjmkOAhzHn8/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 13:00:06 (UTC) — **کانال:** [speedkar99](https://www.youtube.com/channel/UCDt9sBJp3Mne9_8xmb_XoWQ)  
+  **مدت:** حدود 11.7 دقیقه  
+  **عنوان:** [From Custom 3D Automotive Design to Quality Inspection: What Can a 3D Scanner Really Do?​](https://www.youtube.com/watch?v=lTJqer6Hh9U)  
+  ![](https://i.ytimg.com/vi/lTJqer6Hh9U/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 10:13:55 (UTC) — **کانال:** [SJ](https://www.youtube.com/channel/UCwFOcEVVpJtANt-FxMuxHjg)  
-  **مدت:** حدود 5.6 دقیقه  
-  **عنوان:** [04  Distance and Angle Ranges   SOLIDWORKS Become a Certified Professional](https://www.youtube.com/watch?v=dIr1DRhI3yE)  
-  ![](https://i.ytimg.com/vi/dIr1DRhI3yE/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 12:42:19 (UTC) — **کانال:** [CAD Tutor Hindi](https://www.youtube.com/channel/UCnKUedrbq_Lqa1SMP6sCYOQ)  
+  **مدت:** حدود 42.7 دقیقه  
+  **عنوان:** [Rope Pulley Drwing in AutoCAD| 2D Mechanical Engineering Drawing Tutorial](https://www.youtube.com/watch?v=SbbIAl7GCl0)  
+  ![](https://i.ytimg.com/vi/SbbIAl7GCl0/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 10:13:27 (UTC) — **کانال:** [SJ](https://www.youtube.com/channel/UCwFOcEVVpJtANt-FxMuxHjg)  
+- **تاریخ انتشار:** 2026-12-16 12:30:17 (UTC) — **کانال:** [Guru Design Lab](https://www.youtube.com/channel/UCUlv9dE0NmeCFce1l2qow7Q)  
+  **مدت:** حدود 7.0 دقیقه  
+  **عنوان:** [SOLIDWORKS Exercise 163 | Flange Bearing Housing 3D Modeling | Step-by-Step Tutorial](https://www.youtube.com/watch?v=EWadADuoVMc)  
+  ![](https://i.ytimg.com/vi/EWadADuoVMc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 12:09:19 (UTC) — **کانال:** [Технолог_ИИ ](https://www.youtube.com/channel/UCeodmAEaP28WNLe8F_-axoQ)  
+  **مدت:** حدود 8.0 دقیقه  
+  **عنوان:** [Как обработать кронштейн из нержавейки? ИИ строит ось NEMA 17 в SolidWorks и траектории в SolidCAM.](https://www.youtube.com/watch?v=VIo9y6ho1QY)  
+  ![](https://i.ytimg.com/vi/VIo9y6ho1QY/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:33:34 (UTC) — **کانال:** [The Solidworks Lab](https://www.youtube.com/channel/UC9zfbSMecq4UG2_stT-qdkg)  
+  **مدت:** حدود 6.2 دقیقه  
+  **عنوان:** [INCLINED BELT CONVEYOR DESIGN IN SOLIDWORKS | HOW TO DESIGN AN INCLINED BELT CONVEYOR| BELT CONVEYOR](https://www.youtube.com/watch?v=Gfcu_Fw4Q04)  
+  ![](https://i.ytimg.com/vi/Gfcu_Fw4Q04/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:01:10 (UTC) — **کانال:** [Syed Mohtashim Ali](https://www.youtube.com/channel/UChTTQnxDTr_lfA_plwbDXBg)  
+  **مدت:** حدود 4.4 دقیقه  
+  **عنوان:** [Cad Drawing 100% ](https://www.youtube.com/watch?v=Hiz4IMqZxrQ)  
+  ![](https://i.ytimg.com/vi/Hiz4IMqZxrQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:00:37 (UTC) — **کانال:** [3D BOE](https://www.youtube.com/channel/UCKJ8zCcstkkI84AXz0fkkew)  
+  **مدت:** حدود 9.3 دقیقه  
+  **عنوان:** [Neue Boxen, Fächer & Einschiebedeckel konstruieren | Layerling CAD Tutorial (3D-Druck)](https://www.youtube.com/watch?v=sqp-x2n0bZM)  
+  ![](https://i.ytimg.com/vi/sqp-x2n0bZM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 10:00:07 (UTC) — **کانال:** [DIY challenge club](https://www.youtube.com/channel/UCbdIxeR6Ikh2pVDTATQC8bw)  
+  **مدت:** حدود 34.3 دقیقه  
+  **عنوان:** [【新商品】Revopoint INSPIRE 3 3Dスキャナーの実力は？3DスキャンからCAD設計・3Dプリントまで！](https://www.youtube.com/watch?v=DdS6ye715z8)  
+  ![](https://i.ytimg.com/vi/DdS6ye715z8/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:53:49 (UTC) — **کانال:** [CAD Konstruktion Klar](https://www.youtube.com/channel/UC2OTk9QDHEKZvGAPAmGU7xw)  
+  **مدت:** حدود 10.6 دقیقه  
+  **عنوان:** [SOLIDWORKS Assembly Tutorial 🔥 | 3D CAD Modeling & Mechanical Design.INSANE SOLIDWORKS ASSEMBLY!](https://www.youtube.com/watch?v=f-CSfm0YBFQ)  
+  ![](https://i.ytimg.com/vi/f-CSfm0YBFQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:48:27 (UTC) — **کانال:** [Ainnn](https://www.youtube.com/channel/UCfx8zRK-7WVbUxHv9wuHQWQ)  
+  **مدت:** حدود 4.7 دقیقه  
+  **عنوان:** [Assignment 1 - Bézier Curves || MKG4113 COMPUTER AIDED GEOMETRY DESIGN](https://www.youtube.com/watch?v=pruLRRc5m2g)  
+  ![](https://i.ytimg.com/vi/pruLRRc5m2g/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:41:34 (UTC) — **کانال:** [I am SUPERVISOR](https://www.youtube.com/channel/UCiMWSVZ317os9eeICGk2QKQ)  
+  **مدت:** حدود 71.8 دقیقه  
+  **عنوان:** [Live architectural & building design drafting — CAD workflow in real time.](https://www.youtube.com/watch?v=qx5e4i4UJGM)  
+  ![](https://i.ytimg.com/vi/qx5e4i4UJGM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:37:55 (UTC) — **کانال:** [DraftID](https://www.youtube.com/channel/UCyXNOEUvnohS4yCWzHwQCEg)  
+  **مدت:** حدود 12.7 دقیقه  
+  **عنوان:** [AI CAD Is the 2027 Wave: Claude + SolidCraft | Extruded Thoughts EP 05](https://www.youtube.com/watch?v=4PQDir-zMUg)  
+  ![](https://i.ytimg.com/vi/4PQDir-zMUg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 09:23:30 (UTC) — **کانال:** [Black-Deer-Design](https://www.youtube.com/channel/UCsJAZyrxxU235JSpQVtaQ3Q)  
   **مدت:** حدود 12.8 دقیقه  
-  **عنوان:** [05  Path Mate and LinearLinear Coupler   SOLIDWORKS Become a Certified](https://www.youtube.com/watch?v=Mt7O3CwEgx8)  
-  ![](https://i.ytimg.com/vi/Mt7O3CwEgx8/hqdefault.jpg)
+  **عنوان:** [SOLIDWORKS für Anfänger #103 – Benutzerdefinierte Eigenschaften](https://www.youtube.com/watch?v=CQKm_ik6YHg)  
+  ![](https://i.ytimg.com/vi/CQKm_ik6YHg/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 10:12:41 (UTC) — **کانال:** [SJ](https://www.youtube.com/channel/UCwFOcEVVpJtANt-FxMuxHjg)  
-  **مدت:** حدود 11.9 دقیقه  
-  **عنوان:** [06  Lets Practice Advanced Mates Together   SOLIDWORKS Become a Certified](https://www.youtube.com/watch?v=MhlkTM5Xgt8)  
-  ![](https://i.ytimg.com/vi/MhlkTM5Xgt8/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 09:11:41 (UTC) — **کانال:** [CADVision Systems SOLIDWORKS](https://www.youtube.com/channel/UCKW14FMC1aNdrqaa6hTEPUQ)  
+  **مدت:** حدود 8.5 دقیقه  
+  **عنوان:** [CADVision Systems SOLIDWORKS Innovation Day 2027 | Malaysia & Singapore](https://www.youtube.com/watch?v=k-EDtpZ12pQ)  
+  ![](https://i.ytimg.com/vi/k-EDtpZ12pQ/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 10:12:12 (UTC) — **کانال:** [SJ](https://www.youtube.com/channel/UCwFOcEVVpJtANt-FxMuxHjg)  
-  **مدت:** حدود 12.1 دقیقه  
-  **عنوان:** [03  Symmetric and Width   SOLIDWORKS Become a Certified Professional](https://www.youtube.com/watch?v=6C_zC16nZAg)  
-  ![](https://i.ytimg.com/vi/6C_zC16nZAg/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 09:00:20 (UTC) — **کانال:** [Henri DIY](https://www.youtube.com/channel/UCwp9759PCRfugDTRDDjdSBw)  
+  **مدت:** حدود 22.4 دقیقه  
+  **عنوان:** [Le logiciel CAO gratuit qui va tuer Fusion 360 ? (Solidcraft)](https://www.youtube.com/watch?v=Ly1qhoMcC_I)  
+  ![](https://i.ytimg.com/vi/Ly1qhoMcC_I/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 10:11:30 (UTC) — **کانال:** [SJ](https://www.youtube.com/channel/UCwFOcEVVpJtANt-FxMuxHjg)  
-  **مدت:** حدود 9.2 دقیقه  
-  **عنوان:** [02  Profile Center   SOLIDWORKS Become a Certified Professional Today](https://www.youtube.com/watch?v=acj9yFGeJu0)  
-  ![](https://i.ytimg.com/vi/acj9yFGeJu0/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 08:51:39 (UTC) — **کانال:** [نماء آكاديمي - Nama'a Academy](https://www.youtube.com/channel/UC2fXtghWf2ld0xkzCJMhipA)  
+  **مدت:** حدود 5.2 دقیقه  
+  **عنوان:** [من مشاركة طلابنا للمشاريع النهائية في دبلومة SOLIDWORKS](https://www.youtube.com/watch?v=5QuNatfmRXI)  
+  ![](https://i.ytimg.com/vi/5QuNatfmRXI/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 09:46:09 (UTC) — **کانال:** [Black-Deer-Design](https://www.youtube.com/channel/UCsJAZyrxxU235JSpQVtaQ3Q)  
-  **مدت:** حدود 21.9 دقیقه  
-  **عنوان:** [SOLIDWORKS für Anfänger #102 – Systemoptionen und Dokumenteigenschaften](https://www.youtube.com/watch?v=MXa3yXppghY)  
-  ![](https://i.ytimg.com/vi/MXa3yXppghY/hqdefault.jpg)
+- **تاریخ انتشار:** 2026-12-16 08:37:50 (UTC) — **کانال:** [CAD by Engineer](https://www.youtube.com/channel/UCWrjssGa7vmzEvutzvbtIDA)  
+  **مدت:** حدود 4.2 دقیقه  
+  **عنوان:** [AutoCad Drawing Mechanical | Autocad 3d tutorial 104 for beginners | CAD by Engineer | #autocad](https://www.youtube.com/watch?v=Ap0ESacC_40)  
+  ![](https://i.ytimg.com/vi/Ap0ESacC_40/hqdefault.jpg)
 
-- **تاریخ انتشار:** 2026-12-15 09:35:25 (UTC) — **کانال:** [SOLIDWORKS教室](https://www.youtube.com/channel/UChuU-VEbs8SAV10SzDQCOSw)  
-  **مدت:** حدود 10.8 دقیقه  
-  **عنوان:** [SOLIDWORKS沿った形状(隙間あり/なし)](https://www.youtube.com/watch?v=TyCSC-xuHs8)  
-  ![](https://i.ytimg.com/vi/TyCSC-xuHs8/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 08:43:28 (UTC) — **کانال:** [Rafi syahh](https://www.youtube.com/channel/UCYq-8VXhb3AwDLUe87k-HPw)  
-  **مدت:** حدود 16.9 دقیقه  
-  **عنوان:** [Cara menggunakan fitur simulation di solidwork](https://www.youtube.com/watch?v=oGyg-W-F7oY)  
-  ![](https://i.ytimg.com/vi/oGyg-W-F7oY/hqdefault.jpg)
-
-- **تاریخ انتشار:** 2026-12-15 08:20:30 (UTC) — **کانال:** [Amir Hosseinpour](https://www.youtube.com/channel/UCtQ8Ec5xFC-IO_kJGtL0oaQ)  
+- **تاریخ انتشار:** 2026-12-16 08:00:23 (UTC) — **کانال:** [CAD Practical Projects](https://www.youtube.com/channel/UCy-xQrLoJR_6kUNJD0PL0Uw)  
   **مدت:** حدود 19.4 دقیقه  
-  **عنوان:** [مقدمه نرم‌افزار SOLIDWORKS | آموزش حرفه ای سالیدورکس](https://www.youtube.com/watch?v=dJjI4Gn6ORA)  
-  ![](https://i.ytimg.com/vi/dJjI4Gn6ORA/hqdefault.jpg)
+  **عنوان:** [Lecture 01: Practical CAD Project | 2D to 3D Module Skid Modeling in PTC Creo Parametric](https://www.youtube.com/watch?v=v3-nNF4kRbI)  
+  ![](https://i.ytimg.com/vi/v3-nNF4kRbI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:58:51 (UTC) — **کانال:** [實威國際 SolidWizard](https://www.youtube.com/channel/UC-F5GB1PrYGTOq0qP0fR0QA)  
+  **مدت:** حدود 8.3 دقیقه  
+  **عنوان:** [工程設計新革命！SOLIDWORKS即將正式推出：AI Virtual Companions (AURA, LEO, MARIE)](https://www.youtube.com/watch?v=aNDIKdNnM38)  
+  ![](https://i.ytimg.com/vi/aNDIKdNnM38/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 07:00:38 (UTC) — **کانال:** [CADSquareLabs](https://www.youtube.com/channel/UC1hw-K7nlZcCZ3ILB5Vwyew)  
+  **مدت:** حدود 5.6 دقیقه  
+  **عنوان:** [SolidWorks Model Mania 2024 Phase 1 Tutorial | Step-by-Step 3D Modeling (SWMM-009).](https://www.youtube.com/watch?v=4UnpmUrD4Rg)  
+  ![](https://i.ytimg.com/vi/4UnpmUrD4Rg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:30:28 (UTC) — **کانال:** [FirstLine 3D](https://www.youtube.com/channel/UCViVzVjVBJX9K1kjfziIkcA)  
+  **مدت:** حدود 6.7 دقیقه  
+  **عنوان:** [How to Apply Wood Textures and Round Corners in IngeTrazo 0.6.3.3 |  Surface and Shape](https://www.youtube.com/watch?v=ImGZex1FOSY)  
+  ![](https://i.ytimg.com/vi/ImGZex1FOSY/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:23:30 (UTC) — **کانال:** [CNC MASTER HINDI](https://www.youtube.com/channel/UCCmbFetyctqEQe96Ws98mhA)  
+  **مدت:** حدود 18.3 دقیقه  
+  **عنوان:** [How To Use Extruded Boss Command? Extruded Boss Command का उपयोग कैसे करें?](https://www.youtube.com/watch?v=YtyEBhSk3JI)  
+  ![](https://i.ytimg.com/vi/YtyEBhSk3JI/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:15:17 (UTC) — **کانال:** [J Solhi](https://www.youtube.com/channel/UCJzJP-XcWZpn1xVoF_S4ixg)  
+  **مدت:** حدود 6.9 دقیقه  
+  **عنوان:** [SADP 3D — Complete Guided Tour | 15 Structural Systems, 12 Codes & A1-Size CAD Drawings](https://www.youtube.com/watch?v=QqS94Zg2fLY)  
+  ![](https://i.ytimg.com/vi/QqS94Zg2fLY/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 06:02:22 (UTC) — **کانال:** [솔리드웍스 공식 유튜브](https://www.youtube.com/channel/UC6Q8X9paf8DD0X_Is7EJ-vg)  
+  **مدت:** حدود 6.9 دقیقه  
+  **عنوان:** [[솔리드웍스/PDM] 데이터 관리 2편 | 윈도우 폴더 VS Content Explorer 실전 편](https://www.youtube.com/watch?v=TwgIh7juQMw)  
+  ![](https://i.ytimg.com/vi/TwgIh7juQMw/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 05:44:04 (UTC) — **کانال:** [CAD KNOWLEDGE CENTRE](https://www.youtube.com/channel/UCvReGqcroWm8mqMb4k-HIsA)  
+  **مدت:** حدود 18.6 دقیقه  
+  **عنوان:** [SOLIDWORKS EXERCISE  -35 (CITRUS JUICER) .CITRUS JUICER IN SOLIDWORKS.](https://www.youtube.com/watch?v=_snY7cxfm50)  
+  ![](https://i.ytimg.com/vi/_snY7cxfm50/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 04:45:04 (UTC) — **کانال:** [Alex Hitt](https://www.youtube.com/channel/UCKhKnxp8JhHu1FsbyZYxqwg)  
+  **مدت:** حدود 10.0 دقیقه  
+  **عنوان:** [Kerno CAD Runs Local B-Rep Modeling for 3D Printing](https://www.youtube.com/watch?v=USXn7o27cyc)  
+  ![](https://i.ytimg.com/vi/USXn7o27cyc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 04:15:27 (UTC) — **کانال:** [CAD PATTERN MAKING AND LEARNING ](https://www.youtube.com/channel/UCeNmTQLs3873Qq5I01ABwYQ)  
+  **مدت:** حدود 29.7 دقیقه  
+  **عنوان:** [How to Make Designer Top Pattern in OPTITEX | Step-by-Step CAD Pattern Making Tutorial | Fashion CAD](https://www.youtube.com/watch?v=1c_wz14r_fQ)  
+  ![](https://i.ytimg.com/vi/1c_wz14r_fQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 03:49:06 (UTC) — **کانال:** [Malviya CAD Solution](https://www.youtube.com/channel/UCDS54PfYTOOgOSexAYc9qbw)  
+  **مدت:** حدود 19.1 دقیقه  
+  **عنوان:** [3D Model to Isometric Drawing in Solidworks](https://www.youtube.com/watch?v=wi1UXfWER4w)  
+  ![](https://i.ytimg.com/vi/wi1UXfWER4w/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 03:40:25 (UTC) — **کانال:** [Clorial](https://www.youtube.com/channel/UCh7kjNYXJ2zGcJp_zpDmWdg)  
+  **مدت:** حدود 18.6 دقیقه  
+  **عنوان:** [ASSEMBLY PULLEY BELAKANG(SECONDARY PULLEY) SEPEDA MOTOR MATIC || LAST PART](https://www.youtube.com/watch?v=EY-0eXRz2Lg)  
+  ![](https://i.ytimg.com/vi/EY-0eXRz2Lg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 03:30:09 (UTC) — **کانال:** [CAD TUTORIAL](https://www.youtube.com/channel/UCRkgusfD8vqkHfHOqoi74_g)  
+  **مدت:** حدود 47.2 دقیقه  
+  **عنوان:** [Drive End Plate | 3D CAD Modeling from Technical Drawing](https://www.youtube.com/watch?v=rbgt943GQPQ)  
+  ![](https://i.ytimg.com/vi/rbgt943GQPQ/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 03:09:01 (UTC) — **کانال:** [CAD / CAM Sketch Tutorial BY SHARFUDDIN](https://www.youtube.com/channel/UCGPI5Fu3amuMR8zwkd5vPgg)  
+  **مدت:** حدود 18.0 دقیقه  
+  **عنوان:** [LINK || TTP 40 || practical 10 || Mechanical Draftsman || SOLIDWORKS tutorials](https://www.youtube.com/watch?v=pjHF7PjBabg)  
+  ![](https://i.ytimg.com/vi/pjHF7PjBabg/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 02:57:07 (UTC) — **کانال:** [Gopinath S Acharya solution](https://www.youtube.com/channel/UCCAKwYmLbAfNOw94F9j_NuA)  
+  **مدت:** حدود 8.6 دقیقه  
+  **عنوان:** [knuckle joint part 1](https://www.youtube.com/watch?v=CnQHaHEqxgw)  
+  ![](https://i.ytimg.com/vi/CnQHaHEqxgw/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 02:47:31 (UTC) — **کانال:** [ANEX](https://www.youtube.com/channel/UCuWwojHxfayBK-2gx4j1FPw)  
+  **مدت:** حدود 99.4 دقیقه  
+  **عنوان:** [How to CAD Almost Anything! SolidWorks edition (2027): Session 2](https://www.youtube.com/watch?v=loka9fFAQMc)  
+  ![](https://i.ytimg.com/vi/loka9fFAQMc/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 02:43:43 (UTC) — **کانال:** [Ricky最強電腦製圖](https://www.youtube.com/channel/UCK0sAtIe0iJmpxh3S3R0LNA)  
+  **مدت:** حدود 4.5 دقیقه  
+  **عنوان:** [SolidWorks鈑金課程(不限版本均適用) 8-10 90度彎管板金1](https://www.youtube.com/watch?v=FAuvdPpt_Vw)  
+  ![](https://i.ytimg.com/vi/FAuvdPpt_Vw/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 02:30:08 (UTC) — **کانال:** [Design in kannada 360](https://www.youtube.com/channel/UCXh8N19iCFiFDk6rCgTKwDg)  
+  **مدت:** حدود 4.8 دقیقه  
+  **عنوان:** [⚙️ STRAINER BODY | EXERCISE 17 🚀](https://www.youtube.com/watch?v=zRXFKfLD-eo)  
+  ![](https://i.ytimg.com/vi/zRXFKfLD-eo/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 01:52:17 (UTC) — **کانال:** [Mohamed Hedi Kasraoui](https://www.youtube.com/channel/UCs7jvkPdeKyZ-tSsFbz4NJQ)  
+  **مدت:** حدود 4.2 دقیقه  
+  **عنوان:** [Solidworks & Claude AI | How to Design a V12 Car Engine Connecting Rod Like a Pro](https://www.youtube.com/watch?v=zx7H7ax6O_s)  
+  ![](https://i.ytimg.com/vi/zx7H7ax6O_s/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 01:14:04 (UTC) — **کانال:** [Risang farel](https://www.youtube.com/channel/UCGJdcJlamILsGcNUu00RCdA)  
+  **مدت:** حدود 4.0 دقیقه  
+  **عنوان:** [TUTORIAL CAM SOLIDWORKS - PLAKAT](https://www.youtube.com/watch?v=yRIe6fCKswM)  
+  ![](https://i.ytimg.com/vi/yRIe6fCKswM/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-16 00:15:41 (UTC) — **کانال:** [SOLIDWORKS Tutorials](https://www.youtube.com/channel/UCQYQc24ePj9JLt50cV580FQ)  
+  **مدت:** حدود 4.6 دقیقه  
+  **عنوان:** [How to Use AI Virtual Companions in SOLIDWORKS](https://www.youtube.com/watch?v=UhkINel0144)  
+  ![](https://i.ytimg.com/vi/UhkINel0144/hqdefault.jpg)
+
+- **تاریخ انتشار:** 2026-12-15 23:34:13 (UTC) — **کانال:** [Demostrando Fórmulas](https://www.youtube.com/channel/UCW3o3YAYMtVpY0jxeGss8ow)  
+  **مدت:** حدود 8.4 دقیقه  
+  **عنوان:** [Volumen de un sólido de revolución: ¡SolidWorks vs Integral! ¿Dan lo mismo? 🤯](https://www.youtube.com/watch?v=09hS9zDHMQk)  
+  ![](https://i.ytimg.com/vi/09hS9zDHMQk/hqdefault.jpg)
