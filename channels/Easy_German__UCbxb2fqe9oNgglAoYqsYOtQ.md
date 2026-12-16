@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
+_آخرین به‌روزرسانی: 2026-12-16T19:23:45Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-16 14:36:06 (UTC)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [Lakritz 🖤](https://www.youtube.com/watch?v=Q0XzgAXcEi4)  
+  ![](https://i.ytimg.com/vi/Q0XzgAXcEi4/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-15 18:17:27 (UTC)  
@@ -20,7 +26,7 @@ _آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
 
 - **تاریخ انتشار:** 2026-12-13 18:00:05 (UTC)  
   **مدت:** حدود 15.1 دقیقه  
-  **عنوان:** [Learn German From The Streets of Munich](https://www.youtube.com/watch?v=sw1QmNncWz4)  
+  **عنوان:** [Munich, What Are You Doing Today?](https://www.youtube.com/watch?v=sw1QmNncWz4)  
   ![](https://i.ytimg.com/vi/sw1QmNncWz4/hqdefault.jpg)
 
 
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
   **مدت:** حدود 11.2 دقیقه  
   **عنوان:** [Graz | Easy German 226](https://www.youtube.com/watch?v=iOZ5pD-GQNA)  
   ![](https://i.ytimg.com/vi/iOZ5pD-GQNA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-12-26 18:52:02 (UTC)  
-  **مدت:** حدود 4.0 دقیقه  
-  **عنوان:** [We will be traveling to Vietnam 😊](https://www.youtube.com/watch?v=G1K-WtNsi6k)  
-  ![](https://i.ytimg.com/vi/G1K-WtNsi6k/hqdefault.jpg)

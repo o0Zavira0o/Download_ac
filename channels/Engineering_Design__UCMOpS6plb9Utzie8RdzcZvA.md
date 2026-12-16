@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
+_آخرین به‌روزرسانی: 2026-12-16T19:23:45Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-16 11:47:22 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Can You Read This Vernier Caliper? 😱 99% Get It WRONG | Comment Your Answer](https://www.youtube.com/watch?v=Neg2ZP5bp6A)  
+  ![](https://i.ytimg.com/vi/Neg2ZP5bp6A/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-16 04:07:36 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
   **مدت:** حدود 8.8 دقیقه  
   **عنوان:** [How to Model an Industrial Desk in SolidWorks](https://www.youtube.com/watch?v=wwugsuzGl6Q)  
   ![](https://i.ytimg.com/vi/wwugsuzGl6Q/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-12 12:30:22 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [✅How a Cam and Sine Mechanism Works! ⚙️ #shorts](https://www.youtube.com/watch?v=4VggmvdQw8o)  
-  ![](https://i.ytimg.com/vi/4VggmvdQw8o/hqdefault.jpg)

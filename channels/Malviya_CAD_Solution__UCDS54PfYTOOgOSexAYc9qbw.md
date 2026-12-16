@@ -1,6 +1,6 @@
 # آرشیو ویدیوهای کانال Malviya CAD Solution
 
-_آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
+_آخرین به‌روزرسانی: 2026-12-16T19:23:45Z_
 
 
 **لینک استاندارد کانال:** [Malviya CAD Solution](https://www.youtube.com/channel/UCDS54PfYTOOgOSexAYc9qbw)  
@@ -8,7 +8,7 @@ _آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
 
 - **تاریخ انتشار:** 2026-12-16 03:49:06 (UTC)  
   **مدت:** حدود 19.1 دقیقه  
-  **عنوان:** [Solidworks drawing tutorial | How to create isometric drawing with full dimensions in solidworks](https://www.youtube.com/watch?v=wi1UXfWER4w)  
+  **عنوان:** [3D Model to Isometric Drawing in Solidworks](https://www.youtube.com/watch?v=wi1UXfWER4w)  
   ![](https://i.ytimg.com/vi/wi1UXfWER4w/hqdefault.jpg)
 
 

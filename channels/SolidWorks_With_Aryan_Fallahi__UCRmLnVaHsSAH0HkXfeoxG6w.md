@@ -1,21 +1,21 @@
 # آرشیو ویدیوهای کانال SolidWorks With Aryan Fallahi
 
-_آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
+_آخرین به‌روزرسانی: 2026-12-16T19:23:45Z_
 
 
 **لینک استاندارد کانال:** [SolidWorks With Aryan Fallahi](https://www.youtube.com/channel/UCRmLnVaHsSAH0HkXfeoxG6w)  
+
+
+- **تاریخ انتشار:** 2026-12-16 15:00:07 (UTC)  
+  **مدت:** حدود 39.4 دقیقه  
+  **عنوان:** [Protect the Egg, Win $7,000](https://www.youtube.com/watch?v=iSaNNrQABN0)  
+  ![](https://i.ytimg.com/vi/iSaNNrQABN0/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-15 16:45:50 (UTC)  
   **مدت:** حدود 0.9 دقیقه  
   **عنوان:** [Protect this egg, win $7000 - Episode 2 Tomorrow](https://www.youtube.com/watch?v=_yVaHCkFv18)  
   ![](https://i.ytimg.com/vi/_yVaHCkFv18/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-12-15 13:54:35 (UTC)  
-  **مدت:** حدود 0.0 دقیقه  
-  **عنوان:** [Protect the Egg, Win $7,000](https://www.youtube.com/watch?v=iSaNNrQABN0)  
-  ![](https://i.ytimg.com/vi/iSaNNrQABN0/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-08 18:00:35 (UTC)  

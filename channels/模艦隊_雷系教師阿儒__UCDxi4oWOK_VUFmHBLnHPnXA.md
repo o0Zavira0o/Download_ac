@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال 模艦隊 雷系教師阿儒
 
-_آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
+_آخرین به‌روزرسانی: 2026-12-16T19:23:45Z_
 
 
 **لینک استاندارد کانال:** [模艦隊 雷系教師阿儒](https://www.youtube.com/channel/UCDxi4oWOK_VUFmHBLnHPnXA)  
+
+
+- **تاریخ انتشار:** 2026-12-16 11:00:02 (UTC)  
+  **مدت:** حدود 20.9 دقیقه  
+  **عنوان:** [【SolidWorks】認證題目：數學關係式｜簡單建模](https://www.youtube.com/watch?v=MVReXq1w_qM)  
+  ![](https://i.ytimg.com/vi/MVReXq1w_qM/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-11 11:00:32 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-16T04:14:52Z_
   **مدت:** حدود 11.8 دقیقه  
   **عنوان:** [【SolidWorks】拔模練習｜為什麼會這樣勒?](https://www.youtube.com/watch?v=tO0oJ5z3lqg)  
   ![](https://i.ytimg.com/vi/tO0oJ5z3lqg/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-08-16 11:00:28 (UTC)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [短片看建模：Onshape日常練習](https://www.youtube.com/watch?v=CSPPBoLecq0)  
-  ![](https://i.ytimg.com/vi/CSPPBoLecq0/hqdefault.jpg)
