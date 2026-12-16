@@ -1,6 +1,14 @@
-# Last Run: 2026-12-16 13:26 UTC
+# Last Run: 2026-12-16 22:18 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] Trump and Modi Announce ‘Interim’ Trade Deal
+Published: 2026-12-16T21:49:17+00:00
+Link: https://foreignpolicy.com/2026/12/16/us-india-trade-deal-modi-trump-g20-summit/
+---
+[Foreign_Policy] Russia and Ukraine Conduct Their Biggest Prisoner Swap to Date
+Published: 2026-12-16T20:34:13+00:00
+Link: https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/
+---
 [Foreign_Affairs] Only AI Can Govern AI
 Published: 2026-12-16T09:00:00+00:00
 Link: https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai
