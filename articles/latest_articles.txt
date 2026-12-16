@@ -1,6 +1,14 @@
-# Last Run: 2026-12-16 02:04 UTC
+# Last Run: 2026-12-16 13:26 UTC
 # Articles published in last 72 hours
 
+[Foreign_Affairs] Only AI Can Govern AI
+Published: 2026-12-16T09:00:00+00:00
+Link: https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai
+---
+[Foreign_Policy] France’s New Hope Is a Different Far Right
+Published: 2026-12-16T07:44:28+00:00
+Link: https://foreignpolicy.com/2026/12/16/france-lisnard-election-president-le-pen-far-right/
+---
 [Foreign_Policy] Trump, Xi Prepare for High-Stakes Trade Talks
 Published: 2026-12-15T21:33:58+00:00
 Link: https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/
@@ -84,20 +92,4 @@ Link: https://www.foreignaffairs.com/russia/real-purpose-russia-sanctions
 [Foreign_Policy] Why Didn’t Democrats Try to Impeach President Ronald Reagan in 1987?
 Published: 2026-12-14T05:07:41+00:00
 Link: https://foreignpolicy.com/2026/12/14/ronald-reagan-congress-impeachment-iran-contra/
----
-[New_Yorker_Magazine] “New Year,” by Kaveh Akbar
-Published: 2026-12-13T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/21/new-year-kaveh-akbar-poem
----
-[New_Yorker_Magazine] “Ecopoetics,” by Tadeusz Dąbrowski
-Published: 2026-12-13T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/21/ecopoetics-tadeusz-dabrowski-poem
----
-[New_Yorker_Magazine] Presidential Power After Trump
-Published: 2026-12-13T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/21/presidential-power-after-trump
----
-[New_Yorker_Magazine] “Beginner,” by Ethan Coen
-Published: 2026-12-13T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/21/beginner-fiction-ethan-coen
 ---
