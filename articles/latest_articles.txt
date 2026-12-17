@@ -1,6 +1,10 @@
-# Last Run: 2026-12-17 18:53 UTC
+# Last Run: 2026-12-17 23:37 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] Lutnick’s Blame Game
+Published: 2026-12-17T22:37:57+00:00
+Link: https://foreignpolicy.com/2026/12/17/lutnick-senate-testimony-nvidia-chips-china-megaspeed-bessent-greer/
+---
 [Foreign_Policy] The U.N. Could Soon Be Leaderless
 Published: 2026-12-17T17:28:14+00:00
 Link: https://foreignpolicy.com/2026/12/17/un-secretary-general-security-council-deadlock-guterres-espinosa-nusseibeh-grynspan-straw-poll/
@@ -96,8 +100,4 @@ Link: https://www.foreignaffairs.com/the-back-page/thinking-through-china-proble
 [Foreign_Affairs] The Age of Great-Power Dysfunction
 Published: 2026-12-15T05:00:00+00:00
 Link: https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands
----
-[Foreign_Policy] Empty Chairs Foster Divisions at G-20
-Published: 2026-12-14T22:08:29+00:00
-Link: https://foreignpolicy.com/2026/12/14/g20-summit-miami-trump-invites-putin-zelensky-russia-ukraine-ramaphosa/
 ---
