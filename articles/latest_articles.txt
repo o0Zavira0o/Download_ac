@@ -1,6 +1,10 @@
-# Last Run: 2026-12-17 04:57 UTC
+# Last Run: 2026-12-17 12:33 UTC
 # Articles published in last 72 hours
 
+[Foreign_Affairs] An Even Bigger War in the Horn of Africa
+Published: 2026-12-17T09:00:01+00:00
+Link: https://www.foreignaffairs.com/africa/even-bigger-war-horn-africa
+---
 [Foreign_Policy] Violence Mars Nigeria’s Upcoming Elections
 Published: 2026-12-16T23:30:54+00:00
 Link: https://foreignpolicy.com/2026/12/16/nigeria-pre-election-violence-abubakar-attack-vote/
@@ -12,6 +16,10 @@ Link: https://foreignpolicy.com/2026/12/16/us-india-trade-deal-modi-trump-g20-su
 [Foreign_Policy] Russia and Ukraine Conduct Their Biggest Prisoner Swap to Date
 Published: 2026-12-16T20:34:13+00:00
 Link: https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/
+---
+[New_Yorker_Magazine] Marina Abramović’s Balkan Extravaganza
+Published: 2026-12-16T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/balkan-erotic-epic-marina-abramovic-dance-review
 ---
 [Foreign_Affairs] Only AI Can Govern AI
 Published: 2026-12-16T09:00:00+00:00
@@ -88,20 +96,4 @@ Link: https://foreignpolicy.com/2026/12/14/ukraine-winter-war-russia-attacks-inf
 [Foreign_Policy] How Corporate America Is Checking Trump’s Foreign Policy
 Published: 2026-12-14T13:06:24+00:00
 Link: https://foreignpolicy.com/2026/12/14/trump-putin-russia-corruption-diesel-deal/
----
-[Foreign_Policy] Trump’s Mineral Deals Face the Heat
-Published: 2026-12-14T11:00:46+00:00
-Link: https://foreignpolicy.com/2026/12/14/trump-rare-earth-mineral-oversight-scrutiny-economic-headwinds/
----
-[Foreign_Affairs] Trump’s Hollow Sphere of Influence
-Published: 2026-12-14T09:00:00+00:00
-Link: https://www.foreignaffairs.com/americas/trumps-hollow-sphere-influence
----
-[Foreign_Affairs] The Real Purpose of Russia Sanctions
-Published: 2026-12-14T09:00:00+00:00
-Link: https://www.foreignaffairs.com/russia/real-purpose-russia-sanctions
----
-[Foreign_Policy] Why Didn’t Democrats Try to Impeach President Ronald Reagan in 1987?
-Published: 2026-12-14T05:07:41+00:00
-Link: https://foreignpolicy.com/2026/12/14/ronald-reagan-congress-impeachment-iran-contra/
 ---
