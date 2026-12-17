@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-16T19:23:45Z_
+_آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-17 05:04:30 (UTC)  
+  **مدت:** حدود 23.3 دقیقه  
+  **عنوان:** [Exhaust Manifold 3D Modeling in SolidWorks](https://www.youtube.com/watch?v=pVw-GX-0i8A)  
+  ![](https://i.ytimg.com/vi/pVw-GX-0i8A/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-16 03:30:07 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-16T19:23:45Z_
   **مدت:** حدود 15.7 دقیقه  
   **عنوان:** [Solidworks tutorial | Design of Mobius Bracelet in Solidworks](https://www.youtube.com/watch?v=nIA2s96fcpI)  
   ![](https://i.ytimg.com/vi/nIA2s96fcpI/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-08-02 21:10:02 (UTC)  
-  **مدت:** حدود 18.1 دقیقه  
-  **عنوان:** [Solidworks tutorial | design of Reamer in Solidworks](https://www.youtube.com/watch?v=pgOl2McpW4o)  
-  ![](https://i.ytimg.com/vi/pgOl2McpW4o/hqdefault.jpg)

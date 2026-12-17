@@ -1,9 +1,27 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-16T19:23:45Z_
+_آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-17 11:41:47 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [All Welding Positions in ONE Chart! | 1F 2F 3F 4F 1G 2G 3G 4G 5G 6G 6GR Explained 😱](https://www.youtube.com/watch?v=e4PBDhSUm5o)  
+  ![](https://i.ytimg.com/vi/e4PBDhSUm5o/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-17 09:16:45 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [How To Read Vernier Caliper? | Parts + Uses | #Shorts](https://www.youtube.com/watch?v=C8DhcNYYcks)  
+  ![](https://i.ytimg.com/vi/C8DhcNYYcks/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-17 02:28:13 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [10 Pliers You MUST Know! 🔥 Electrician, Fitter, ITI Exam](https://www.youtube.com/watch?v=F5EndRcf_Iw)  
+  ![](https://i.ytimg.com/vi/F5EndRcf_Iw/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-16 11:47:22 (UTC)  
@@ -886,21 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-16T19:23:45Z_
   **مدت:** حدود 4.7 دقیقه  
   **عنوان:** [SolidWorks Weldments Tutorial: C-Shape Modern Coffee Table Design](https://www.youtube.com/watch?v=kIcMbtivbn0)  
   ![](https://i.ytimg.com/vi/kIcMbtivbn0/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-16 14:35:02 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [✅Perfectly Balanced Mechanical Claw Mechanism](https://www.youtube.com/watch?v=lvwKfRMQP4M)  
-  ![](https://i.ytimg.com/vi/lvwKfRMQP4M/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-15 03:14:32 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [✅This 1884 invention is pure engineering magic! ⚙️✨ #Shorts](https://www.youtube.com/watch?v=-BxFlWBh9s0)  
-  ![](https://i.ytimg.com/vi/-BxFlWBh9s0/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-14 12:30:27 (UTC)  
-  **مدت:** حدود 8.8 دقیقه  
-  **عنوان:** [How to Model an Industrial Desk in SolidWorks](https://www.youtube.com/watch?v=wwugsuzGl6Q)  
-  ![](https://i.ytimg.com/vi/wwugsuzGl6Q/hqdefault.jpg)

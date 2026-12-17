@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Andreu Medinger
 
-_آخرین به‌روزرسانی: 2026-12-16T19:23:45Z_
+_آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
 
 
 **لینک استاندارد کانال:** [Andreu Medinger](https://www.youtube.com/channel/UC7biUF9zCSHU_yXWbpCTE6Q)  
+
+
+- **تاریخ انتشار:** 2026-12-16 22:38:08 (UTC)  
+  **مدت:** حدود 1.5 دقیقه  
+  **عنوان:** [OS CUBOS DE RODA DO MOTOTANQUE FICARAM PRONTOS #solidworks #engenharia #usinagem #moto #soldagem](https://www.youtube.com/watch?v=qqnJt8xy20o)  
+  ![](https://i.ytimg.com/vi/qqnJt8xy20o/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-14 22:30:35 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-16T19:23:45Z_
   **مدت:** حدود 2.3 دقیقه  
   **عنوان:** [Conteúdo Metalmecânico - Siga o perfil para receber mais conteúdos. #solidworks #engenhariamecanica](https://www.youtube.com/watch?v=7pvHcacJFjc)  
   ![](https://i.ytimg.com/vi/7pvHcacJFjc/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-08-08 22:30:18 (UTC)  
-  **مدت:** حدود 30.6 دقیقه  
-  **عنوان:** [AULA 61 | CURSO: SOLIDWORKS NA PRÁTICA | PROJETO: Ensacadora de Silagem Dupla #solidworks](https://www.youtube.com/watch?v=hsc0Ow0ROfE)  
-  ![](https://i.ytimg.com/vi/hsc0Ow0ROfE/hqdefault.jpg)

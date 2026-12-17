@@ -1,6 +1,6 @@
 # آرشیو ویدیوهای کانال SolidWorks With Aryan Fallahi
 
-_آخرین به‌روزرسانی: 2026-12-16T19:23:45Z_
+_آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
 
 
 **لینک استاندارد کانال:** [SolidWorks With Aryan Fallahi](https://www.youtube.com/channel/UCRmLnVaHsSAH0HkXfeoxG6w)  
@@ -8,7 +8,7 @@ _آخرین به‌روزرسانی: 2026-12-16T19:23:45Z_
 
 - **تاریخ انتشار:** 2026-12-16 15:00:07 (UTC)  
   **مدت:** حدود 39.4 دقیقه  
-  **عنوان:** [Protect the Egg, Win $7,000](https://www.youtube.com/watch?v=iSaNNrQABN0)  
+  **عنوان:** [3D Print an Egg Protector in 4 Hours for $7,000](https://www.youtube.com/watch?v=iSaNNrQABN0)  
   ![](https://i.ytimg.com/vi/iSaNNrQABN0/hqdefault.jpg)
 
 

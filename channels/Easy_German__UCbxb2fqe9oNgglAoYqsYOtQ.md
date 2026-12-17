@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-16T19:23:45Z_
+_آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-17 06:41:31 (UTC)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [Hamsterrad](https://www.youtube.com/watch?v=AGBSuw_XH1M)  
+  ![](https://i.ytimg.com/vi/AGBSuw_XH1M/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-16 14:36:06 (UTC)  
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-16T19:23:45Z_
   **مدت:** حدود 6.6 دقیقه  
   **عنوان:** [The most common prefixes for "gehen" | Super Easy German (60)](https://www.youtube.com/watch?v=AYglFlnVKWk)  
   ![](https://i.ytimg.com/vi/AYglFlnVKWk/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-12-31 19:33:36 (UTC)  
-  **مدت:** حدود 11.2 دقیقه  
-  **عنوان:** [Graz | Easy German 226](https://www.youtube.com/watch?v=iOZ5pD-GQNA)  
-  ![](https://i.ytimg.com/vi/iOZ5pD-GQNA/hqdefault.jpg)
