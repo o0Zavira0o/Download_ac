@@ -1,13 +1,29 @@
-# Last Run: 2026-12-18 12:09 UTC
+# Last Run: 2026-12-18 18:44 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] What Is the Future of GOP Foreign Policy?
+Published: 2026-12-18T17:28:45+00:00
+Link: https://foreignpolicy.com/2026/12/18/trump-vance-rubio-iran-republican-future/
+---
+[Foreign_Policy] Brazil Resists Trump at the G-20
+Published: 2026-12-18T13:00:42+00:00
+Link: https://foreignpolicy.com/2026/12/18/g20-summit-trump-lula-brazil-canada-mexico/
+---
 [Foreign_Policy] All Ukraine Wants for Christmas Is Weapons
 Published: 2026-12-18T11:00:42+00:00
 Link: https://foreignpolicy.com/2026/12/18/ukraine-weapons-f-16-pentagon-defense-approval-denys-sienik/
 ---
+[Foreign_Affairs] 為科技社群主義一辯
+Published: 2026-12-18T09:00:00+00:00
+Link: https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian
+---
 [Foreign_Affairs] The Case for Technocommunitarianism
 Published: 2026-12-18T09:00:00+00:00
 Link: https://www.foreignaffairs.com/case-technocommunitarianism
+---
+[Foreign_Policy] China Is Writing the AI Rulebook
+Published: 2026-12-18T05:01:02+00:00
+Link: https://foreignpolicy.com/2026/12/18/china-us-ai-race-competition-models-chips/
 ---
 [Foreign_Policy] China Is Writing the AI Rulebook
 Published: 2026-12-18T05:01:02+00:00
@@ -76,12 +92,4 @@ Link: https://foreignpolicy.com/2026/12/15/xi-trump-g20-summit-meeting-us-china-
 [Foreign_Policy] The Tough Prospects for World Peace in 2027
 Published: 2026-12-15T20:51:10+00:00
 Link: https://foreignpolicy.com/2026/12/15/world-peace-war-conflict-2027-realism/
----
-[Foreign_Policy] The Pipeline Threatening Bosnia
-Published: 2026-12-15T18:08:05+00:00
-Link: https://foreignpolicy.com/2026/12/15/bosnia-pipeline-dodik-putin-trump-property/
----
-[Foreign_Policy] Where Does Myanmar Stand With ASEAN?
-Published: 2026-12-15T16:51:07+00:00
-Link: https://foreignpolicy.com/2026/12/15/myanmar-asean-engagement-singapore-malaysia-icj-ruling/
 ---
