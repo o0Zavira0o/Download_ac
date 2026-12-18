@@ -1,6 +1,18 @@
-# Last Run: 2026-12-18 04:18 UTC
+# Last Run: 2026-12-18 12:09 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] All Ukraine Wants for Christmas Is Weapons
+Published: 2026-12-18T11:00:42+00:00
+Link: https://foreignpolicy.com/2026/12/18/ukraine-weapons-f-16-pentagon-defense-approval-denys-sienik/
+---
+[Foreign_Affairs] The Case for Technocommunitarianism
+Published: 2026-12-18T09:00:00+00:00
+Link: https://www.foreignaffairs.com/case-technocommunitarianism
+---
+[Foreign_Policy] China Is Writing the AI Rulebook
+Published: 2026-12-18T05:01:02+00:00
+Link: https://foreignpolicy.com/2026/12/18/china-ai-rulebook-us-competition/
+---
 [Foreign_Policy] Will Trump Take Military Action in Cuba?
 Published: 2026-12-17T23:11:06+00:00
 Link: https://foreignpolicy.com/2026/12/17/trump-cuba-rubio-military-action-lutnick-nvidia/
@@ -72,36 +84,4 @@ Link: https://foreignpolicy.com/2026/12/15/bosnia-pipeline-dodik-putin-trump-pro
 [Foreign_Policy] Where Does Myanmar Stand With ASEAN?
 Published: 2026-12-15T16:51:07+00:00
 Link: https://foreignpolicy.com/2026/12/15/myanmar-asean-engagement-singapore-malaysia-icj-ruling/
----
-[Foreign_Policy] Trump Wants a Stronger Government in Baghdad to Counter Iran—But It Could Backfire
-Published: 2026-12-15T12:00:43+00:00
-Link: https://foreignpolicy.com/2026/12/15/trump-baghdad-iraq-iran-war-kurds-zaidi/
----
-[Foreign_Affairs] The World Is Re-Risking
-Published: 2026-12-15T05:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/world-re-risking-brad-setser
----
-[Foreign_Affairs] India After America
-Published: 2026-12-15T05:00:00+00:00
-Link: https://www.foreignaffairs.com/india/india-after-america-rao
----
-[Foreign_Affairs] China’s New World Order
-Published: 2026-12-15T05:00:00+00:00
-Link: https://www.foreignaffairs.com/china/chinas-new-world-order-kevin-rudd
----
-[Foreign_Affairs] After Populist Economics
-Published: 2026-12-15T05:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/after-populist-economics-clausing
----
-[Foreign_Affairs] The End of Lebanon
-Published: 2026-12-15T05:00:00+00:00
-Link: https://www.foreignaffairs.com/lebanon/end-lebanon-iran-israel-maha-yahya
----
-[Foreign_Affairs] “Thinking Through the China Problem”
-Published: 2026-12-15T05:00:00+00:00
-Link: https://www.foreignaffairs.com/the-back-page/thinking-through-china-problem
----
-[Foreign_Affairs] The Age of Great-Power Dysfunction
-Published: 2026-12-15T05:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/age-great-power-dysfunction-brands
 ---
