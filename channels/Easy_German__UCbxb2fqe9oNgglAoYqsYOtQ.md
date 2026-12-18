@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
+_آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-18 10:50:01 (UTC)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Was hast du am Wochenende vor?](https://www.youtube.com/watch?v=_zC-I1x966g)  
+  ![](https://i.ytimg.com/vi/_zC-I1x966g/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-17 06:41:31 (UTC)  
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
   **مدت:** حدود 18.0 دقیقه  
   **عنوان:** [10 Common Mistakes German Learners Make | Easy German 227](https://www.youtube.com/watch?v=EqQQuyTUlMo)  
   ![](https://i.ytimg.com/vi/EqQQuyTUlMo/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2018-01-03 20:51:22 (UTC)  
-  **مدت:** حدود 6.6 دقیقه  
-  **عنوان:** [The most common prefixes for "gehen" | Super Easy German (60)](https://www.youtube.com/watch?v=AYglFlnVKWk)  
-  ![](https://i.ytimg.com/vi/AYglFlnVKWk/hqdefault.jpg)

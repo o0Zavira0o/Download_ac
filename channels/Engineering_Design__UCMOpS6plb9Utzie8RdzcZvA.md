@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
+_آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-18 06:04:27 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [How To Read Micrometer Screw Gauge | Micrometer MCQ](https://www.youtube.com/watch?v=op7sp5HE2Dg)  
+  ![](https://i.ytimg.com/vi/op7sp5HE2Dg/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-18 02:29:15 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [6 Types of Micrometers Explained! | Outside, Disk, Digital, Point, Screw Thread & Spline](https://www.youtube.com/watch?v=k6yaZfECzYg)  
+  ![](https://i.ytimg.com/vi/k6yaZfECzYg/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-17 11:41:47 (UTC)  
@@ -32,7 +44,7 @@ _آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
 
 - **تاریخ انتشار:** 2026-12-16 04:07:36 (UTC)  
   **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Dial Gauge Parts Name! | 9 Parts Explained in 10 Seconds | ITI / Diploma / SSC JE 😱](https://www.youtube.com/watch?v=Am5Me6lJoZo)  
+  **عنوان:** [Don't Fail Your Exam! Dial Gauge Parts Explained Fast 😱](https://www.youtube.com/watch?v=Am5Me6lJoZo)  
   ![](https://i.ytimg.com/vi/Am5Me6lJoZo/hqdefault.jpg)
 
 
@@ -254,7 +266,7 @@ _آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
 
 - **تاریخ انتشار:** 2026-12-03 01:08:15 (UTC)  
   **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Brass Nozzle 3D Modelling #jlcmc #shorts](https://www.youtube.com/watch?v=cuyONr_lqoU)  
+  **عنوان:** [Is This the Best Way to Model a Nozzle? #jlcmc #shorts](https://www.youtube.com/watch?v=cuyONr_lqoU)  
   ![](https://i.ytimg.com/vi/cuyONr_lqoU/hqdefault.jpg)
 
 
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
   **مدت:** حدود 0.1 دقیقه  
   **عنوان:** [✅Drafter Works! 📏 #shorts](https://www.youtube.com/watch?v=vGuguYFA01c)  
   ![](https://i.ytimg.com/vi/vGuguYFA01c/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-18 02:16:37 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [✅Comparative Design Variations of Nutating and Swashplate Mechanical Drives](https://www.youtube.com/watch?v=J1QSugTXIyE)  
-  ![](https://i.ytimg.com/vi/J1QSugTXIyE/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-17 03:06:47 (UTC)  
-  **مدت:** حدود 4.7 دقیقه  
-  **عنوان:** [SolidWorks Weldments Tutorial: C-Shape Modern Coffee Table Design](https://www.youtube.com/watch?v=kIcMbtivbn0)  
-  ![](https://i.ytimg.com/vi/kIcMbtivbn0/hqdefault.jpg)

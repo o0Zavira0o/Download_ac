@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
+_آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-18 07:30:11 (UTC)  
+  **مدت:** حدود 13.2 دقیقه  
+  **عنوان:** [Apply 3D Dimensions in SolidWorks Drawing](https://www.youtube.com/watch?v=hOWhaiKkG_Q)  
+  ![](https://i.ytimg.com/vi/hOWhaiKkG_Q/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-17 05:04:30 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
   **مدت:** حدود 38.2 دقیقه  
   **عنوان:** [Solidworks tutorial | Design of Caster wheel in Solidworks](https://www.youtube.com/watch?v=-VwESMkrmS4)  
   ![](https://i.ytimg.com/vi/-VwESMkrmS4/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-08-03 20:20:29 (UTC)  
-  **مدت:** حدود 15.7 دقیقه  
-  **عنوان:** [Solidworks tutorial | Design of Mobius Bracelet in Solidworks](https://www.youtube.com/watch?v=nIA2s96fcpI)  
-  ![](https://i.ytimg.com/vi/nIA2s96fcpI/hqdefault.jpg)

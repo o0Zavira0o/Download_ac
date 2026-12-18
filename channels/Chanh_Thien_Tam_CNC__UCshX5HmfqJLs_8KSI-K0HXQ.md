@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Chanh Thien Tam CNC
 
-_آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
+_آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
 
 
 **لینک استاندارد کانال:** [Chanh Thien Tam CNC](https://www.youtube.com/channel/UCshX5HmfqJLs_8KSI-K0HXQ)  
+
+
+- **تاریخ انتشار:** 2026-12-18 14:01:21 (UTC)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Mastercam 5 trục](https://www.youtube.com/watch?v=z0lzs4NzT_4)  
+  ![](https://i.ytimg.com/vi/z0lzs4NzT_4/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-16 09:31:23 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
   **مدت:** حدود 47.3 دقیقه  
   **عنوان:** [Vận hành máy tiện SSCNC](https://www.youtube.com/watch?v=y2FPyj_SRso)  
   ![](https://i.ytimg.com/vi/y2FPyj_SRso/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-04-13 11:01:16 (UTC)  
-  **مدت:** حدود 7.2 دقیقه  
-  **عنوان:** [Vẽ cánh quạt turbo Solidworks](https://www.youtube.com/watch?v=h2e-9eY47bA)  
-  ![](https://i.ytimg.com/vi/h2e-9eY47bA/hqdefault.jpg)

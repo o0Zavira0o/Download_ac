@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Malviya CAD Solution
 
-_آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
+_آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
 
 
 **لینک استاندارد کانال:** [Malviya CAD Solution](https://www.youtube.com/channel/UCDS54PfYTOOgOSexAYc9qbw)  
+
+
+- **تاریخ انتشار:** 2026-12-18 02:54:45 (UTC)  
+  **مدت:** حدود 12.3 دقیقه  
+  **عنوان:** [SOLIDWORKS MODEL MANIA DECEMBER 2026](https://www.youtube.com/watch?v=z2r6_-cO0k8)  
+  ![](https://i.ytimg.com/vi/z2r6_-cO0k8/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-16 03:49:06 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
   **مدت:** حدود 1.7 دقیقه  
   **عنوان:** [How to apply chamfer on hole in hole wizard 😀 #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=4s6OLReNYgM)  
   ![](https://i.ytimg.com/vi/4s6OLReNYgM/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-01-07 03:19:35 (UTC)  
-  **مدت:** حدود 1.6 دقیقه  
-  **عنوان:** [How to apply face fillet in solidworks 😀#shorts #ytshorts #solidworks #cad #malviyacadsolution](https://www.youtube.com/watch?v=OTvLj1EV8dg)  
-  ![](https://i.ytimg.com/vi/OTvLj1EV8dg/hqdefault.jpg)

@@ -1,14 +1,20 @@
 # آرشیو ویدیوهای کانال SolidWorks With Aryan Fallahi
 
-_آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
+_آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
 
 
 **لینک استاندارد کانال:** [SolidWorks With Aryan Fallahi](https://www.youtube.com/channel/UCRmLnVaHsSAH0HkXfeoxG6w)  
 
 
+- **تاریخ انتشار:** 2026-12-18 15:00:23 (UTC)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [Protect this egg, Win a 3D Printer  #mastermodeler #solidworks](https://www.youtube.com/watch?v=B9bPEqVOfVQ)  
+  ![](https://i.ytimg.com/vi/B9bPEqVOfVQ/hqdefault.jpg)
+
+
 - **تاریخ انتشار:** 2026-12-16 15:00:07 (UTC)  
   **مدت:** حدود 39.4 دقیقه  
-  **عنوان:** [3D Print an Egg Protector in 4 Hours for $7,000](https://www.youtube.com/watch?v=iSaNNrQABN0)  
+  **عنوان:** [3D Print an Egg Protector in 4 Hours | win $7,000](https://www.youtube.com/watch?v=iSaNNrQABN0)  
   ![](https://i.ytimg.com/vi/iSaNNrQABN0/hqdefault.jpg)
 
 
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-17T15:43:03Z_
   **مدت:** حدود 1.0 دقیقه  
   **عنوان:** [SOLIDWORKS | Vent Sheet Metal  #solidworks2023](https://www.youtube.com/watch?v=sMc0BawQI5I)  
   ![](https://i.ytimg.com/vi/sMc0BawQI5I/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2023-11-20 13:35:03 (UTC)  
-  **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [SOLIDWORKS Intersect Tip #solidworks2023](https://www.youtube.com/watch?v=HEv0SnrUTkI)  
-  ![](https://i.ytimg.com/vi/HEv0SnrUTkI/hqdefault.jpg)
