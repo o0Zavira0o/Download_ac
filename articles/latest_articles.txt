@@ -1,6 +1,26 @@
-# Last Run: 2026-12-18 18:44 UTC
+# Last Run: 2026-12-18 23:37 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] Is Japan Still a Pacifist Nation?
+Published: 2026-12-18T20:57:46+00:00
+Link: https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/
+---
+[Foreign_Policy] The Harrowing Story of a Young Man and His Father in Egypt’s Penitentiary System
+Published: 2026-12-18T19:39:17+00:00
+Link: https://foreignpolicy.com/2026/12/18/egypt-prison-national-book-award-elgendy-morsi-sisi/
+---
+[Foreign_Policy] What Happens If the U.N. Doesn’t Pick a Secretary-General?
+Published: 2026-12-18T19:31:15+00:00
+Link: https://foreignpolicy.com/2026/12/18/un-secretary-general-race-deadlock-vote-guterres-successor/
+---
+[Foreign_Policy] What in the World?
+Published: 2026-12-18T19:03:28+00:00
+Link: https://foreignpolicy.com/2026/12/18/news-quiz-israel-commission-inquiry-g20-taiwan-japan-agreement/
+---
+[Foreign_Policy] How Sonia Gandhi Chose India
+Published: 2026-12-18T19:00:51+00:00
+Link: https://foreignpolicy.com/2026/12/18/sonia-gandhi-memoir-india-congress-party-politics-belonging/
+---
 [Foreign_Policy] What Is the Future of GOP Foreign Policy?
 Published: 2026-12-18T17:28:45+00:00
 Link: https://foreignpolicy.com/2026/12/18/trump-vance-rubio-iran-republican-future/
@@ -80,16 +100,4 @@ Link: https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai
 [Foreign_Policy] France’s New Hope Is a Different Far Right
 Published: 2026-12-16T07:44:28+00:00
 Link: https://foreignpolicy.com/2026/12/16/france-lisnard-election-president-le-pen-far-right/
----
-[Foreign_Policy] Trump, Xi Prepare for High-Stakes Trade Talks
-Published: 2026-12-15T21:33:58+00:00
-Link: https://foreignpolicy.com/2026/12/15/trump-xi-g20-summit-trade-truce-export-controls-nvidia-soybeans/
----
-[Foreign_Policy] Xi Brings His Game Face to G-20 Summit
-Published: 2026-12-15T21:23:08+00:00
-Link: https://foreignpolicy.com/2026/12/15/xi-trump-g20-summit-meeting-us-china-trade/
----
-[Foreign_Policy] The Tough Prospects for World Peace in 2027
-Published: 2026-12-15T20:51:10+00:00
-Link: https://foreignpolicy.com/2026/12/15/world-peace-war-conflict-2027-realism/
 ---
