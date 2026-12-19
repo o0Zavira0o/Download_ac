@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Origami☆Man
 
-_آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
+_آخرین به‌روزرسانی: 2026-12-19T14:56:07Z_
 
 
 **لینک استاندارد کانال:** [Origami☆Man](https://www.youtube.com/channel/UCYLbku4yKjzazuwF89NYC0A)  
+
+
+- **تاریخ انتشار:** 2026-12-19 10:00:25 (UTC)  
+  **مدت:** حدود 28.4 دقیقه  
+  **عنوان:** [57.BLACK CROW | Realistic Origami Bird | カラスの折り紙【無言の折り紙】](https://www.youtube.com/watch?v=0WkqtpfqqSk)  
+  ![](https://i.ytimg.com/vi/0WkqtpfqqSk/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-12 10:00:20 (UTC)  

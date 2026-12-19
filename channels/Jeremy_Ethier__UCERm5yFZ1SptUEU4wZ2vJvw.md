@@ -1,6 +1,6 @@
 # آرشیو ویدیوهای کانال Jeremy Ethier
 
-_آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
+_آخرین به‌روزرسانی: 2026-12-19T14:56:07Z_
 
 
 **لینک استاندارد کانال:** [Jeremy Ethier](https://www.youtube.com/channel/UCERm5yFZ1SptUEU4wZ2vJvw)  
@@ -298,7 +298,7 @@ _آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
 
 - **تاریخ انتشار:** 2025-04-06 13:25:01 (UTC)  
   **مدت:** حدود 15.9 دقیقه  
-  **عنوان:** [The Dark Science Behind America's Most Obese City](https://www.youtube.com/watch?v=t8dkUevKUmw)  
+  **عنوان:** [I Investigated The City Where It’s Illegal To Be Healthy](https://www.youtube.com/watch?v=t8dkUevKUmw)  
   ![](https://i.ytimg.com/vi/t8dkUevKUmw/hqdefault.jpg)
 
 

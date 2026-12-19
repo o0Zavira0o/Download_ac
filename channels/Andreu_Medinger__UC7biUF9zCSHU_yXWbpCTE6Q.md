@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Andreu Medinger
 
-_آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
+_آخرین به‌روزرسانی: 2026-12-19T14:56:07Z_
 
 
 **لینک استاندارد کانال:** [Andreu Medinger](https://www.youtube.com/channel/UC7biUF9zCSHU_yXWbpCTE6Q)  
+
+
+- **تاریخ انتشار:** 2026-12-18 22:30:19 (UTC)  
+  **مدت:** حدود 26.6 دقیقه  
+  **عنوان:** [AULA 50 | CURSO: SOLIDWORKS NA PRÁTICA | PROJETO: Linha de Produção #solidworks](https://www.youtube.com/watch?v=dZEDaVvUwA8)  
+  ![](https://i.ytimg.com/vi/dZEDaVvUwA8/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-16 22:38:08 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
   **مدت:** حدود 29.7 دقیقه  
   **عنوان:** [AULA 62 | CURSO: SOLIDWORKS NA PRÁTICA | PROJETO: Ensacadora de Silagem Dupla #solidworks](https://www.youtube.com/watch?v=o63aFx0gVzo)  
   ![](https://i.ytimg.com/vi/o63aFx0gVzo/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-08-09 01:13:16 (UTC)  
-  **مدت:** حدود 2.3 دقیقه  
-  **عنوان:** [Conteúdo Metalmecânico - Siga o perfil para receber mais conteúdos. #solidworks #engenhariamecanica](https://www.youtube.com/watch?v=7pvHcacJFjc)  
-  ![](https://i.ytimg.com/vi/7pvHcacJFjc/hqdefault.jpg)

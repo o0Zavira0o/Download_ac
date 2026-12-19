@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
+_آخرین به‌روزرسانی: 2026-12-19T14:56:07Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-19 08:44:30 (UTC)  
+  **مدت:** حدود 12.1 دقیقه  
+  **عنوان:** [Fan Grille Modeling in SolidWorks (Split Feature)](https://www.youtube.com/watch?v=WsxO4sLNyZA)  
+  ![](https://i.ytimg.com/vi/WsxO4sLNyZA/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-18 07:30:11 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
   **مدت:** حدود 14.2 دقیقه  
   **عنوان:** [Solidworks surface tutorial | How to make Magician hat in Solidworks](https://www.youtube.com/watch?v=h_CZDlEC4e8)  
   ![](https://i.ytimg.com/vi/h_CZDlEC4e8/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-08-07 20:25:38 (UTC)  
-  **مدت:** حدود 38.2 دقیقه  
-  **عنوان:** [Solidworks tutorial | Design of Caster wheel in Solidworks](https://www.youtube.com/watch?v=-VwESMkrmS4)  
-  ![](https://i.ytimg.com/vi/-VwESMkrmS4/hqdefault.jpg)

@@ -1,9 +1,27 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
+_آخرین به‌روزرسانی: 2026-12-19T14:56:07Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-19 10:40:02 (UTC)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [How to Measure with High Precision Using a Digital Vernier Caliper 🎯 #shorts](https://www.youtube.com/watch?v=v2zzpuJ7aZU)  
+  ![](https://i.ytimg.com/vi/v2zzpuJ7aZU/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-19 07:12:25 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Welding Symbols Explained ⚡ | Fillet Weld Symbol vs Actual Weld | 99% Fail This!](https://www.youtube.com/watch?v=sgZ-hfE4BM0)  
+  ![](https://i.ytimg.com/vi/sgZ-hfE4BM0/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-19 02:59:59 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Guess The Reading 😱 | Vernier Caliper Reading | 99% Get It WRONG](https://www.youtube.com/watch?v=gQakK9Sprno)  
+  ![](https://i.ytimg.com/vi/gQakK9Sprno/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-18 06:04:27 (UTC)  
@@ -32,7 +50,7 @@ _آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
 
 - **تاریخ انتشار:** 2026-12-17 02:28:13 (UTC)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [10 Pliers You MUST Know! 🔥 Electrician, Fitter, ITI Exam](https://www.youtube.com/watch?v=F5EndRcf_Iw)  
+  **عنوان:** [Stop Using the Wrong Pliers: 10 Essential Types](https://www.youtube.com/watch?v=F5EndRcf_Iw)  
   ![](https://i.ytimg.com/vi/F5EndRcf_Iw/hqdefault.jpg)
 
 
@@ -248,19 +266,19 @@ _آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
 
 - **تاریخ انتشار:** 2026-12-04 02:59:45 (UTC)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [18 Types Of Measuring Instruments Every Engineer Must Know! 📏 | Save This Before Exam & Interview!](https://www.youtube.com/watch?v=YjKMEqjq5U8)  
+  **عنوان:** [18 Types Of Measuring Instruments Every Engineer Must Know! 📏](https://www.youtube.com/watch?v=YjKMEqjq5U8)  
   ![](https://i.ytimg.com/vi/YjKMEqjq5U8/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-03 06:33:30 (UTC)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [48 Types Of Screws Every Engineer Must Know! 🔩 | Save This Before Your Exam, Interview & Site Visit!](https://www.youtube.com/watch?v=dqXG3wUysMM)  
+  **عنوان:** [48 Types Of Screws Every Engineer Must Know! 🔩](https://www.youtube.com/watch?v=dqXG3wUysMM)  
   ![](https://i.ytimg.com/vi/dqXG3wUysMM/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-03 03:11:15 (UTC)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Are You an Engineer? Prove It With These 4 Formulas! 🧠 #engineering #mechanical #challenge #shorts](https://www.youtube.com/watch?v=Qvkxd6iz7xw)  
+  **عنوان:** [4 Mechanical Formulas Every Engineer MUST Know! 🤯 | Stress, Torsion, Power, Heat](https://www.youtube.com/watch?v=Qvkxd6iz7xw)  
   ![](https://i.ytimg.com/vi/Qvkxd6iz7xw/hqdefault.jpg)
 
 
@@ -272,13 +290,13 @@ _آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
 
 - **تاریخ انتشار:** 2026-12-02 12:11:25 (UTC)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [10 Types Of Circlips Every Mechanical Engineer MUST Know! 🤯](https://www.youtube.com/watch?v=MX4sj6NbJtk)  
+  **عنوان:** [10 Types Of Circlips In 10 Seconds! 🤯 | Save This Video!](https://www.youtube.com/watch?v=MX4sj6NbJtk)  
   ![](https://i.ytimg.com/vi/MX4sj6NbJtk/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-02 07:17:06 (UTC)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Welding Types Explained With Real Equipment!](https://www.youtube.com/watch?v=Kk2DySQJ8IE)  
+  **عنوان:** [9 Types Of Welding With Real Equipment!](https://www.youtube.com/watch?v=Kk2DySQJ8IE)  
   ![](https://i.ytimg.com/vi/Kk2DySQJ8IE/hqdefault.jpg)
 
 
@@ -314,19 +332,19 @@ _آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
 
 - **تاریخ انتشار:** 2026-11-30 08:55:13 (UTC)  
   **مدت:** حدود 0.3 دقیقه  
-  **عنوان:** [Bolt Size Is NOT Wrench Size! Most People Get It WRONG! 🤯🔧](https://www.youtube.com/watch?v=Oj2k48idTgA)  
+  **عنوان:** [Bolt Size = Wrench Size? Most People Get It WRONG! 🤯🔧](https://www.youtube.com/watch?v=Oj2k48idTgA)  
   ![](https://i.ytimg.com/vi/Oj2k48idTgA/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-30 02:00:01 (UTC)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Which Tank Will Empty First? 99% Fail! 🤯💧](https://www.youtube.com/watch?v=IGbae4aVLgw)  
+  **عنوان:** [Which One Will Empty First? Tank X OR Tank Y?](https://www.youtube.com/watch?v=IGbae4aVLgw)  
   ![](https://i.ytimg.com/vi/IGbae4aVLgw/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-29 09:18:12 (UTC)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [How Hydraulic Clutch Works? 🤯 Pedal To Flywheel Full System!](https://www.youtube.com/watch?v=T_QGoDJf8NI)  
+  **عنوان:** [How Hydraulic Clutch Works In Car](https://www.youtube.com/watch?v=T_QGoDJf8NI)  
   ![](https://i.ytimg.com/vi/T_QGoDJf8NI/hqdefault.jpg)
 
 
@@ -350,7 +368,7 @@ _آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
 
 - **تاریخ انتشار:** 2026-11-28 04:04:11 (UTC)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [Check This Letter On Your Tyre Or You Will Die! 😱](https://www.youtube.com/watch?v=cgwEuKO3WVM)  
+  **عنوان:** [Your Tyre Has A Secret Speed Limit!See *R17 96 H* — That *H Means 210 km/h MAX!](https://www.youtube.com/watch?v=cgwEuKO3WVM)  
   ![](https://i.ytimg.com/vi/cgwEuKO3WVM/hqdefault.jpg)
 
 
@@ -422,13 +440,13 @@ _آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
 
 - **تاریخ انتشار:** 2026-11-20 03:12:51 (UTC)  
   **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Stop Using Wrong Drill Bit! ❌ This Chart Will Save Your Drill!](https://www.youtube.com/watch?v=gjlpDhgp7zc)  
+  **عنوان:** [Stop Using Wrong Drill Bit!](https://www.youtube.com/watch?v=gjlpDhgp7zc)  
   ![](https://i.ytimg.com/vi/gjlpDhgp7zc/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-11-19 02:46:02 (UTC)  
   **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [How Engine Valve Mechanism Works? 🔥 | All Components Explained!](https://www.youtube.com/watch?v=tzJP7iyO_fY)  
+  **عنوان:** [How does the Engine Valve Mechanism work? 🔥 | All Components Explained!](https://www.youtube.com/watch?v=tzJP7iyO_fY)  
   ![](https://i.ytimg.com/vi/tzJP7iyO_fY/hqdefault.jpg)
 
 
@@ -886,21 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-18T15:41:34Z_
   **مدت:** حدود 9.9 دقیقه  
   **عنوان:** [SolidWorks Sheet Metal Basics: Everything You Need to Know](https://www.youtube.com/watch?v=6jJE60uJsYc)  
   ![](https://i.ytimg.com/vi/6jJE60uJsYc/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-20 18:14:49 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [✅Would You Build These Mechanical Pets? 🧐](https://www.youtube.com/watch?v=YrrA0ixHLKw)  
-  ![](https://i.ytimg.com/vi/YrrA0ixHLKw/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-20 05:00:22 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [✅ Which Single Cylinder Design Do You Want?](https://www.youtube.com/watch?v=Rkf5DAOQI-E)  
-  ![](https://i.ytimg.com/vi/Rkf5DAOQI-E/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-19 03:06:14 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [✅Drafter Works! 📏 #shorts](https://www.youtube.com/watch?v=vGuguYFA01c)  
-  ![](https://i.ytimg.com/vi/vGuguYFA01c/hqdefault.jpg)
