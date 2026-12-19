@@ -1,4 +1,4 @@
-# Last Run: 2026-12-19 04:17 UTC
+# Last Run: 2026-12-19 11:39 UTC
 # Articles published in last 72 hours
 
 [Foreign_Policy] Is Japan Still a Pacifist Nation?
@@ -88,16 +88,4 @@ Link: https://foreignpolicy.com/2026/12/16/us-india-trade-deal-modi-trump-g20-su
 [Foreign_Policy] Russia and Ukraine Conduct Their Biggest Prisoner Swap to Date
 Published: 2026-12-16T20:34:13+00:00
 Link: https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/
----
-[New_Yorker_Magazine] Marina Abramović’s Balkan Extravaganza
-Published: 2026-12-16T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/balkan-erotic-epic-marina-abramovic-dance-review
----
-[Foreign_Affairs] Only AI Can Govern AI
-Published: 2026-12-16T09:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/only-ai-can-govern-ai
----
-[Foreign_Policy] France’s New Hope Is a Different Far Right
-Published: 2026-12-16T07:44:28+00:00
-Link: https://foreignpolicy.com/2026/12/16/france-lisnard-election-president-le-pen-far-right/
 ---
