@@ -1,4 +1,4 @@
-# Last Run: 2026-12-19 16:40 UTC
+# Last Run: 2026-12-19 21:01 UTC
 # Articles published in last 72 hours
 
 [Foreign_Policy] Is Japan Still a Pacifist Nation?
@@ -84,8 +84,4 @@ Link: https://foreignpolicy.com/2026/12/16/nigeria-pre-election-violence-abubaka
 [Foreign_Policy] Trump and Modi Announce ‘Interim’ Trade Deal
 Published: 2026-12-16T21:49:17+00:00
 Link: https://foreignpolicy.com/2026/12/16/us-india-trade-deal-modi-trump-g20-summit/
----
-[Foreign_Policy] Russia and Ukraine Conduct Their Biggest Prisoner Swap to Date
-Published: 2026-12-16T20:34:13+00:00
-Link: https://foreignpolicy.com/2026/12/16/russia-ukraine-prisoner-swap-diplomacy-zelensky-putin-trump-g20/
 ---
