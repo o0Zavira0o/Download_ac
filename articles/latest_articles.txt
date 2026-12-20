@@ -1,4 +1,4 @@
-# Last Run: 2026-12-20 14:09 UTC
+# Last Run: 2026-12-20 19:56 UTC
 # Articles published in last 72 hours
 
 [New_Yorker_Magazine] Can World Leaders Get a Grip on A.I.?
@@ -80,16 +80,4 @@ Link: https://foreignpolicy.com/2026/12/17/trump-cuba-rubio-military-action-lutn
 [Foreign_Policy] Lutnick’s Blame Game
 Published: 2026-12-17T22:37:57+00:00
 Link: https://foreignpolicy.com/2026/12/17/lutnick-senate-testimony-nvidia-chips-china-megaspeed-bessent-greer/
----
-[Foreign_Policy] The U.N. Could Soon Be Leaderless
-Published: 2026-12-17T17:28:14+00:00
-Link: https://foreignpolicy.com/2026/12/17/un-secretary-general-security-council-deadlock-guterres-espinosa-nusseibeh-grynspan-straw-poll/
----
-[Foreign_Policy] Does Israel’s Gadi Eisenkot Really Represent Change?
-Published: 2026-12-17T17:04:00+00:00
-Link: https://foreignpolicy.com/2026/12/17/eisenkot-israel-prime-minister-policies-netanyahu-gaza-daniel-levy/
----
-[Foreign_Policy] Congressional Leaders Should Make the Moral Case Against the Iran War
-Published: 2026-12-17T14:58:51+00:00
-Link: https://foreignpolicy.com/2026/12/17/congress-iran-war-trump-blockade-voters/
 ---
