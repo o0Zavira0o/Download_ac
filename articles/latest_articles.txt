@@ -1,4 +1,4 @@
-# Last Run: 2026-12-20 19:56 UTC
+# Last Run: 2026-12-20 23:09 UTC
 # Articles published in last 72 hours
 
 [New_Yorker_Magazine] Can World Leaders Get a Grip on A.I.?
@@ -76,8 +76,4 @@ Link: https://foreignpolicy.com/2026/12/18/china-ai-rulebook-us-competition/
 [Foreign_Policy] Will Trump Take Military Action in Cuba?
 Published: 2026-12-17T23:11:06+00:00
 Link: https://foreignpolicy.com/2026/12/17/trump-cuba-rubio-military-action-lutnick-nvidia/
----
-[Foreign_Policy] Lutnick’s Blame Game
-Published: 2026-12-17T22:37:57+00:00
-Link: https://foreignpolicy.com/2026/12/17/lutnick-senate-testimony-nvidia-chips-china-megaspeed-bessent-greer/
 ---
