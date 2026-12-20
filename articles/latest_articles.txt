@@ -1,6 +1,26 @@
-# Last Run: 2026-12-20 07:44 UTC
+# Last Run: 2026-12-20 14:09 UTC
 # Articles published in last 72 hours
 
+[New_Yorker_Magazine] Can World Leaders Get a Grip on A.I.?
+Published: 2026-12-20T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/can-world-leaders-get-a-grip-on-ai
+---
+[New_Yorker_Magazine] “Medieval Love Affair,” by Molly Peacock
+Published: 2026-12-20T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/medieval-love-affair-molly-peacock-poem
+---
+[New_Yorker_Magazine] “Private Detective Hired by Children,” by Jonathan Lethem
+Published: 2026-12-20T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/private-detective-hired-by-children-fiction-jonathan-lethem
+---
+[New_Yorker_Magazine] Wild Things in “Spring Awakening” and “Hole!”
+Published: 2026-12-19T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/spring-awakening-theatre-review-hole
+---
+[New_Yorker_Magazine] The Cobble Hill Rumor Mill
+Published: 2026-12-19T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/the-cobble-hill-rumor-mill
+---
 [Foreign_Policy] Is Japan Still a Pacifist Nation?
 Published: 2026-12-18T20:57:46+00:00
 Link: https://foreignpolicy.com/2026/12/18/japan-national-security-defense-strategy-military-spending-takaichi/
@@ -32,6 +52,10 @@ Link: https://foreignpolicy.com/2026/12/18/g20-summit-trump-lula-brazil-canada-m
 [Foreign_Policy] All Ukraine Wants for Christmas Is Weapons
 Published: 2026-12-18T11:00:42+00:00
 Link: https://foreignpolicy.com/2026/12/18/ukraine-weapons-f-16-pentagon-defense-approval-denys-sienik/
+---
+[New_Yorker_Magazine] The Neutered Drama of “Artificial”
+Published: 2026-12-18T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/artificial-movie-review
 ---
 [Foreign_Affairs] 為科技社群主義一辯
 Published: 2026-12-18T09:00:00+00:00
@@ -68,12 +92,4 @@ Link: https://foreignpolicy.com/2026/12/17/eisenkot-israel-prime-minister-polici
 [Foreign_Policy] Congressional Leaders Should Make the Moral Case Against the Iran War
 Published: 2026-12-17T14:58:51+00:00
 Link: https://foreignpolicy.com/2026/12/17/congress-iran-war-trump-blockade-voters/
----
-[Foreign_Policy] Ukraine’s Resilience Has Its Limits
-Published: 2026-12-17T14:00:56+00:00
-Link: https://foreignpolicy.com/2026/12/17/ukraine-war-russia-society-resilience-economy-recruitment/
----
-[Foreign_Affairs] An Even Bigger War in the Horn of Africa
-Published: 2026-12-17T09:00:01+00:00
-Link: https://www.foreignaffairs.com/africa/even-bigger-war-horn-africa
 ---
