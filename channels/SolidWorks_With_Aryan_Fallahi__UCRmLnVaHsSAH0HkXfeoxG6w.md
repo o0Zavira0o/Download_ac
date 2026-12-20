@@ -1,6 +1,6 @@
 # آرشیو ویدیوهای کانال SolidWorks With Aryan Fallahi
 
-_آخرین به‌روزرسانی: 2026-12-19T14:56:07Z_
+_آخرین به‌روزرسانی: 2026-12-20T15:11:08Z_
 
 
 **لینک استاندارد کانال:** [SolidWorks With Aryan Fallahi](https://www.youtube.com/channel/UCRmLnVaHsSAH0HkXfeoxG6w)  
@@ -20,7 +20,7 @@ _آخرین به‌روزرسانی: 2026-12-19T14:56:07Z_
 
 - **تاریخ انتشار:** 2026-12-16 15:00:07 (UTC)  
   **مدت:** حدود 39.4 دقیقه  
-  **عنوان:** [3 Engineers Try to Protect an Egg: Who Wins?](https://www.youtube.com/watch?v=iSaNNrQABN0)  
+  **عنوان:** [Which 3D Print Protects This Egg? (3 Engineers Compete)](https://www.youtube.com/watch?v=iSaNNrQABN0)  
   ![](https://i.ytimg.com/vi/iSaNNrQABN0/hqdefault.jpg)
 
 

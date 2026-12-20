@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-19T14:56:07Z_
+_آخرین به‌روزرسانی: 2026-12-20T15:11:08Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-20 08:23:34 (UTC)  
+  **مدت:** حدود 9.9 دقیقه  
+  **عنوان:** [Convert 3D Part to Sheet Metal Part in SolidWorks](https://www.youtube.com/watch?v=Z-M0lcItFeY)  
+  ![](https://i.ytimg.com/vi/Z-M0lcItFeY/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-19 08:44:30 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-19T14:56:07Z_
   **مدت:** حدود 14.7 دقیقه  
   **عنوان:** [Solidworks tutorial | Composite curve in Solidworks](https://www.youtube.com/watch?v=xb8duCmyoTQ)  
   ![](https://i.ytimg.com/vi/xb8duCmyoTQ/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-08-09 16:42:31 (UTC)  
-  **مدت:** حدود 14.2 دقیقه  
-  **عنوان:** [Solidworks surface tutorial | How to make Magician hat in Solidworks](https://www.youtube.com/watch?v=h_CZDlEC4e8)  
-  ![](https://i.ytimg.com/vi/h_CZDlEC4e8/hqdefault.jpg)

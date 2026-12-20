@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-19T14:56:07Z_
+_آخرین به‌روزرسانی: 2026-12-20T15:11:08Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-19 17:43:53 (UTC)  
+  **مدت:** حدود 0.9 دقیقه  
+  **عنوان:** [Freunde oder Bekannte?](https://www.youtube.com/watch?v=JXb8xg1f4L0)  
+  ![](https://i.ytimg.com/vi/JXb8xg1f4L0/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-18 10:50:01 (UTC)  
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-19T14:56:07Z_
   **مدت:** حدود 8.1 دقیقه  
   **عنوان:** [German Road Signs | Super Easy German (61)](https://www.youtube.com/watch?v=iU2aMi4bLNs)  
   ![](https://i.ytimg.com/vi/iU2aMi4bLNs/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2018-01-07 22:51:07 (UTC)  
-  **مدت:** حدود 18.0 دقیقه  
-  **عنوان:** [10 Common Mistakes German Learners Make | Easy German 227](https://www.youtube.com/watch?v=EqQQuyTUlMo)  
-  ![](https://i.ytimg.com/vi/EqQQuyTUlMo/hqdefault.jpg)

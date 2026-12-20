@@ -1,11 +1,17 @@
 # آرشیو ویدیوهای کانال Hwaufranc
 
-_آخرین به‌روزرسانی: 2026-12-19T14:56:07Z_
+_آخرین به‌روزرسانی: 2026-12-20T15:11:08Z_
 
 
 **لینک استاندارد کانال:** [Hwaufranc](https://www.youtube.com/channel/UCMOhBfxzEQoucrZiGQn6dBQ)  
 
 **آدرسی که به بات دادی:** https://www.youtube.com/@hwaufranc  
+
+
+- **تاریخ انتشار:** 2026-12-20 12:00:09 (UTC)  
+  **مدت:** حدود 72.9 دقیقه  
+  **عنوان:** [다꾸 ASMR 힐링 타임🌟 다이어리 꾸미기 스트레스 해소 영상 Journaling Scrapbooking コラージュ](https://www.youtube.com/watch?v=YIFAfOfCLdg)  
+  ![](https://i.ytimg.com/vi/YIFAfOfCLdg/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-19 13:00:05 (UTC)  
@@ -5400,9 +5406,3 @@ _آخرین به‌روزرسانی: 2026-12-19T14:56:07Z_
   **مدت:** حدود 0.9 دقیقه  
   **عنوان:** [Journaling 다꾸 ASMR #journaling #asmr #scrabooking #다꾸 #hwaufranc](https://www.youtube.com/watch?v=XArs1MAs9G8)  
   ![](https://i.ytimg.com/vi/XArs1MAs9G8/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-09-04 12:57:00 (UTC)  
-  **مدت:** حدود 0.8 دقیقه  
-  **عنوان:** [ASMR Journal With Me 다꾸 #journaling #asmr #scrabooking #다꾸 #빈티지다꾸](https://www.youtube.com/watch?v=zsCQ17I3Feg)  
-  ![](https://i.ytimg.com/vi/zsCQ17I3Feg/hqdefault.jpg)

@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Malviya CAD Solution
 
-_آخرین به‌روزرسانی: 2026-12-19T14:56:07Z_
+_آخرین به‌روزرسانی: 2026-12-20T15:11:08Z_
 
 
 **لینک استاندارد کانال:** [Malviya CAD Solution](https://www.youtube.com/channel/UCDS54PfYTOOgOSexAYc9qbw)  
+
+
+- **تاریخ انتشار:** 2026-12-20 03:16:35 (UTC)  
+  **مدت:** حدود 2.6 دقیقه  
+  **عنوان:** [How to make spring with the help of variable pitch in solidworks 😀 #shorts #ytshorts #solidworks](https://www.youtube.com/watch?v=AGc7DZRuCjg)  
+  ![](https://i.ytimg.com/vi/AGc7DZRuCjg/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-18 02:54:45 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-19T14:56:07Z_
   **مدت:** حدود 2.8 دقیقه  
   **عنوان:** [Thread with 2 types of features in solidworks 😀 #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=16NzwdblP_s)  
   ![](https://i.ytimg.com/vi/16NzwdblP_s/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-01-08 03:30:17 (UTC)  
-  **مدت:** حدود 1.7 دقیقه  
-  **عنوان:** [How to apply chamfer on hole in hole wizard 😀 #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=4s6OLReNYgM)  
-  ![](https://i.ytimg.com/vi/4s6OLReNYgM/hqdefault.jpg)
