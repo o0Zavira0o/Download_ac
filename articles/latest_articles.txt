@@ -1,4 +1,4 @@
-# Last Run: 2026-12-19 21:01 UTC
+# Last Run: 2026-12-20 00:34 UTC
 # Articles published in last 72 hours
 
 [Foreign_Policy] Is Japan Still a Pacifist Nation?
@@ -76,12 +76,4 @@ Link: https://foreignpolicy.com/2026/12/17/ukraine-war-russia-society-resilience
 [Foreign_Affairs] An Even Bigger War in the Horn of Africa
 Published: 2026-12-17T09:00:01+00:00
 Link: https://www.foreignaffairs.com/africa/even-bigger-war-horn-africa
----
-[Foreign_Policy] Violence Mars Nigeria’s Upcoming Elections
-Published: 2026-12-16T23:30:54+00:00
-Link: https://foreignpolicy.com/2026/12/16/nigeria-pre-election-violence-abubakar-attack-vote/
----
-[Foreign_Policy] Trump and Modi Announce ‘Interim’ Trade Deal
-Published: 2026-12-16T21:49:17+00:00
-Link: https://foreignpolicy.com/2026/12/16/us-india-trade-deal-modi-trump-g20-summit/
 ---
