@@ -1,6 +1,34 @@
-# Last Run: 2026-12-21 04:24 UTC
+# Last Run: 2026-12-21 14:30 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] The Problem With Cameroon’s Succession Plan
+Published: 2026-12-21T12:00:24+00:00
+Link: https://foreignpolicy.com/2026/12/21/cameroon-biya-succession-united-states-russia-security-terrorism/
+---
+[Foreign_Policy] The Last Time a President Testified Before Congress
+Published: 2026-12-21T11:00:58+00:00
+Link: https://foreignpolicy.com/2026/12/21/ford-nixon-pardon-congress-investigation/
+---
+[Foreign_Policy] The Year Audiences Turned to Video
+Published: 2026-12-21T11:00:46+00:00
+Link: https://foreignpolicy.com/2026/12/21/the-year-audiences-turned-to-video/
+---
+[Foreign_Affairs] What If Europe Abandons Ukraine?
+Published: 2026-12-21T09:00:00+00:00
+Link: https://www.foreignaffairs.com/russia/what-if-europe-abandons-ukraine
+---
+[Foreign_Policy] How American Allies Can Work Together on AI
+Published: 2026-12-21T06:00:21+00:00
+Link: https://foreignpolicy.com/2026/12/21/american-allies-ai-middle-powers/
+---
+[Foreign_Policy] What the Restrainers Miss
+Published: 2026-12-21T05:01:54+00:00
+Link: https://foreignpolicy.com/2026/12/21/restrainers-miss-asia-united-states/
+---
+[Foreign_Policy] Houthi Attacks Are Fueled by U.S. Software
+Published: 2026-12-21T05:01:46+00:00
+Link: https://foreignpolicy.com/2026/12/21/houthi-attacks-ai-software/
+---
 [New_Yorker_Magazine] Can World Leaders Get a Grip on A.I.?
 Published: 2026-12-20T11:00:00+00:00
 Link: https://www.newyorker.com/magazine/2026/12/28/can-world-leaders-get-a-grip-on-ai
@@ -44,32 +72,4 @@ Link: https://foreignpolicy.com/2026/12/18/sonia-gandhi-memoir-india-congress-pa
 [Foreign_Policy] What Is the Future of GOP Foreign Policy?
 Published: 2026-12-18T17:28:45+00:00
 Link: https://foreignpolicy.com/2026/12/18/trump-vance-rubio-iran-republican-future/
----
-[Foreign_Policy] Brazil Resists Trump at the G-20
-Published: 2026-12-18T13:00:42+00:00
-Link: https://foreignpolicy.com/2026/12/18/g20-summit-trump-lula-brazil-canada-mexico/
----
-[Foreign_Policy] All Ukraine Wants for Christmas Is Weapons
-Published: 2026-12-18T11:00:42+00:00
-Link: https://foreignpolicy.com/2026/12/18/ukraine-weapons-f-16-pentagon-defense-approval-denys-sienik/
----
-[New_Yorker_Magazine] The Neutered Drama of “Artificial”
-Published: 2026-12-18T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/artificial-movie-review
----
-[Foreign_Affairs] 為科技社群主義一辯
-Published: 2026-12-18T09:00:00+00:00
-Link: https://www.foreignaffairs.com/zh-hans/weikejishequnzhuyiyibian
----
-[Foreign_Affairs] The Case for Technocommunitarianism
-Published: 2026-12-18T09:00:00+00:00
-Link: https://www.foreignaffairs.com/case-technocommunitarianism
----
-[Foreign_Policy] China Is Writing the AI Rulebook
-Published: 2026-12-18T05:01:02+00:00
-Link: https://foreignpolicy.com/2026/12/18/china-us-ai-race-competition-models-chips/
----
-[Foreign_Policy] China Is Writing the AI Rulebook
-Published: 2026-12-18T05:01:02+00:00
-Link: https://foreignpolicy.com/2026/12/18/china-ai-rulebook-us-competition/
 ---
