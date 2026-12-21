@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-20T15:11:08Z_
+_آخرین به‌روزرسانی: 2026-12-21T18:49:19Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-21 14:31:05 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Micrometer Reading Challenge | Guess The Correct Reading | A 16.50mm or B 17.00mm?](https://www.youtube.com/watch?v=bW5oSjmiUQE)  
+  ![](https://i.ytimg.com/vi/bW5oSjmiUQE/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-21 02:44:11 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [What Is The Correct Size? | Vernier Reading Test | A, B, C or D?](https://www.youtube.com/watch?v=CC58AzTcefM)  
+  ![](https://i.ytimg.com/vi/CC58AzTcefM/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-19 10:40:02 (UTC)  
@@ -278,7 +290,7 @@ _آخرین به‌روزرسانی: 2026-12-20T15:11:08Z_
 
 - **تاریخ انتشار:** 2026-12-03 03:11:15 (UTC)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [4 Mechanical Formulas Every Engineer MUST Know! 🤯 | Stress, Torsion, Power, Heat](https://www.youtube.com/watch?v=Qvkxd6iz7xw)  
+  **عنوان:** [Are You Using These 4 Mechanical Formulas Correctly?](https://www.youtube.com/watch?v=Qvkxd6iz7xw)  
   ![](https://i.ytimg.com/vi/Qvkxd6iz7xw/hqdefault.jpg)
 
 
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-20T15:11:08Z_
   **مدت:** حدود 5.9 دقیقه  
   **عنوان:** [The Beginner's Guide to Modeling an M12 Hex Bolt in SOLIDWORKS](https://www.youtube.com/watch?v=ba1nsaxKtyM)  
   ![](https://i.ytimg.com/vi/ba1nsaxKtyM/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-24 03:42:51 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [Why This Mechanism is Genius #shorts #engineering](https://www.youtube.com/watch?v=mQnCBAJnjLY)  
-  ![](https://i.ytimg.com/vi/mQnCBAJnjLY/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-22 10:22:01 (UTC)  
-  **مدت:** حدود 9.9 دقیقه  
-  **عنوان:** [SolidWorks Sheet Metal Basics: Everything You Need to Know](https://www.youtube.com/watch?v=6jJE60uJsYc)  
-  ![](https://i.ytimg.com/vi/6jJE60uJsYc/hqdefault.jpg)

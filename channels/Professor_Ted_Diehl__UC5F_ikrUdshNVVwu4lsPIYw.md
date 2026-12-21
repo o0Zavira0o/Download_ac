@@ -1,6 +1,6 @@
 # آرشیو ویدیوهای کانال Professor Ted Diehl
 
-_آخرین به‌روزرسانی: 2026-12-20T15:11:08Z_
+_آخرین به‌روزرسانی: 2026-12-21T18:49:19Z_
 
 
 **لینک استاندارد کانال:** [Professor Ted Diehl](https://www.youtube.com/channel/UC5F_ikrUdshNVVwu4lsPIYw)  
@@ -1436,66 +1436,6 @@ _آخرین به‌روزرسانی: 2026-12-20T15:11:08Z_
   ![](https://i.ytimg.com/vi/KDgrzcjrZ4c/hqdefault.jpg)
 
 
-- **تاریخ انتشار:** 2025-04-12 17:45:44 (UTC)  
-  **مدت:** حدود 12.5 دقیقه  
-  **عنوان:** [S24 ME401 Homework 6 MATLAB explanation](https://www.youtube.com/watch?v=ZTRmFD-JOAA)  
-  ![](https://i.ytimg.com/vi/ZTRmFD-JOAA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-04-12 17:45:44 (UTC)  
-  **مدت:** حدود 44.5 دقیقه  
-  **عنوان:** [S24 ME401 Project Example Graphing Data for Slideshow](https://www.youtube.com/watch?v=c5dazPBWmmU)  
-  ![](https://i.ytimg.com/vi/c5dazPBWmmU/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-04-12 17:45:44 (UTC)  
-  **مدت:** حدود 18.9 دقیقه  
-  **عنوان:** [F24 ME401 Mechanisms Class 7 Statics Example Beer Johnson 6.128](https://www.youtube.com/watch?v=lspt5SF8-Ss)  
-  ![](https://i.ytimg.com/vi/lspt5SF8-Ss/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-04-12 17:45:44 (UTC)  
-  **مدت:** حدود 33.7 دقیقه  
-  **عنوان:** [S24 ME401 Gear Crank SolidWorks Assembly for Project](https://www.youtube.com/watch?v=m0B7txQ-uWw)  
-  ![](https://i.ytimg.com/vi/m0B7txQ-uWw/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-04-12 17:45:42 (UTC)  
-  **مدت:** حدود 60.4 دقیقه  
-  **عنوان:** [S22 ME401/501 Presentations Part 2](https://www.youtube.com/watch?v=MkkHVIwAqjg)  
-  ![](https://i.ytimg.com/vi/MkkHVIwAqjg/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-04-12 17:45:42 (UTC)  
-  **مدت:** حدود 56.2 دقیقه  
-  **عنوان:** [S24 ME401 Project 3D Printing Tutorial Ender3 Pro and V2](https://www.youtube.com/watch?v=TA1yv5ri6sk)  
-  ![](https://i.ytimg.com/vi/TA1yv5ri6sk/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-04-12 17:45:40 (UTC)  
-  **مدت:** حدود 18.9 دقیقه  
-  **عنوان:** [F24 ME401 Mechanisms Class 7 Intro to Statics Review](https://www.youtube.com/watch?v=HNc4GnDDy9Y)  
-  ![](https://i.ytimg.com/vi/HNc4GnDDy9Y/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-04-12 17:45:40 (UTC)  
-  **مدت:** حدود 71.7 دقیقه  
-  **عنوان:** [S21 ME401 Mechanisms:  Exam 2 Prep Example Problem 1 Norton 7-43](https://www.youtube.com/watch?v=Hz6k2sBDwyU)  
-  ![](https://i.ytimg.com/vi/Hz6k2sBDwyU/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-04-12 17:45:39 (UTC)  
-  **مدت:** حدود 67.0 دقیقه  
-  **عنوان:** [S21 ME401 Mechanisms Exam 2 Prep Example Problem 2 Norton 7-44](https://www.youtube.com/watch?v=7FzS5BKtcYg)  
-  ![](https://i.ytimg.com/vi/7FzS5BKtcYg/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-04-12 17:45:38 (UTC)  
-  **مدت:** حدود 18.4 دقیقه  
-  **عنوان:** [EF24 ME401 Mechanisms Class 7 Statics Example Myszka 13-18](https://www.youtube.com/watch?v=2PCd3b0MKZI)  
-  ![](https://i.ytimg.com/vi/2PCd3b0MKZI/hqdefault.jpg)
-
-
 - **تاریخ انتشار:** 2025-04-12 17:44:54 (UTC)  
   **مدت:** حدود 28.3 دقیقه  
   **عنوان:** [S25 ME401/501 Welcome to Mechanisms!](https://www.youtube.com/watch?v=KNvGbHRK8mI)  
@@ -1506,24 +1446,6 @@ _آخرین به‌روزرسانی: 2026-12-20T15:11:08Z_
   **مدت:** حدود 22.6 دقیقه  
   **عنوان:** [FE Exam Review Course Information, Tips, and Strategies](https://www.youtube.com/watch?v=pLCrSSCE10w)  
   ![](https://i.ytimg.com/vi/pLCrSSCE10w/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-12-30 02:15:24 (UTC)  
-  **مدت:** حدود 89.2 دقیقه  
-  **عنوان:** [S24 ES211 Dynamics Exam 1 Review Session](https://www.youtube.com/watch?v=zV7n_MNPfoI)  
-  ![](https://i.ytimg.com/vi/zV7n_MNPfoI/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-12-30 02:15:18 (UTC)  
-  **مدت:** حدود 80.2 دقیقه  
-  **عنوان:** [S24 ES211 Dynamics Exam 2 Review Session](https://www.youtube.com/watch?v=je7lmBpG6xU)  
-  ![](https://i.ytimg.com/vi/je7lmBpG6xU/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-12-30 02:15:14 (UTC)  
-  **مدت:** حدود 120.8 دقیقه  
-  **عنوان:** [S24 ES211 Final Exam Review Session](https://www.youtube.com/watch?v=EFIEqXCZXQM)  
-  ![](https://i.ytimg.com/vi/EFIEqXCZXQM/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2024-12-30 01:26:00 (UTC)  

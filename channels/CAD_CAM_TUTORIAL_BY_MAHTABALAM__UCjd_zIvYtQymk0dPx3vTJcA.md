@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-20T15:11:08Z_
+_آخرین به‌روزرسانی: 2026-12-21T18:49:19Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-21 10:14:37 (UTC)  
+  **مدت:** حدود 23.8 دقیقه  
+  **عنوان:** [SolidWorks Advanced Sheet Metal Exercise-Casing (Convert 3D Part to Sheet Metal Parts)](https://www.youtube.com/watch?v=dztxWRak41c)  
+  ![](https://i.ytimg.com/vi/dztxWRak41c/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-20 08:23:34 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-20T15:11:08Z_
   **مدت:** حدود 19.4 دقیقه  
   **عنوان:** [Solidworks tutorial | old ham coupling in Solidworks](https://www.youtube.com/watch?v=hAAYTim_cMo)  
   ![](https://i.ytimg.com/vi/hAAYTim_cMo/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-08-11 20:01:01 (UTC)  
-  **مدت:** حدود 14.7 دقیقه  
-  **عنوان:** [Solidworks tutorial | Composite curve in Solidworks](https://www.youtube.com/watch?v=xb8duCmyoTQ)  
-  ![](https://i.ytimg.com/vi/xb8duCmyoTQ/hqdefault.jpg)

@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-20T15:11:08Z_
+_آخرین به‌روزرسانی: 2026-12-21T18:49:19Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-21 11:45:34 (UTC)  
+  **مدت:** حدود 1.7 دقیقه  
+  **عنوان:** [Ist es in Deutschland schwierig Freunde zu finden?](https://www.youtube.com/watch?v=o6myH5OdYJ0)  
+  ![](https://i.ytimg.com/vi/o6myH5OdYJ0/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-20 18:00:11 (UTC)  
+  **مدت:** حدود 24.8 دقیقه  
+  **عنوان:** [How to Apply for a German Visa](https://www.youtube.com/watch?v=sair-IRuuFA)  
+  ![](https://i.ytimg.com/vi/sair-IRuuFA/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-19 17:43:53 (UTC)  
@@ -9592,15 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-20T15:11:08Z_
   **مدت:** حدود 7.3 دقیقه  
   **عنوان:** [Haben vs. Sein | Super Easy German (62)](https://www.youtube.com/watch?v=hTvyNDDhG2M)  
   ![](https://i.ytimg.com/vi/hTvyNDDhG2M/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2018-01-14 16:55:35 (UTC)  
-  **مدت:** حدود 9.0 دقیقه  
-  **عنوان:** [Giving Presents in Germany | Easy German 228](https://www.youtube.com/watch?v=cVs7kCBxanY)  
-  ![](https://i.ytimg.com/vi/cVs7kCBxanY/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2018-01-10 19:19:27 (UTC)  
-  **مدت:** حدود 8.1 دقیقه  
-  **عنوان:** [German Road Signs | Super Easy German (61)](https://www.youtube.com/watch?v=iU2aMi4bLNs)  
-  ![](https://i.ytimg.com/vi/iU2aMi4bLNs/hqdefault.jpg)
