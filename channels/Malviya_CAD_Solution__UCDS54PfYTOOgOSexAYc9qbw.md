@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Malviya CAD Solution
 
-_آخرین به‌روزرسانی: 2026-12-21T18:49:19Z_
+_آخرین به‌روزرسانی: 2026-12-22T16:36:46Z_
 
 
 **لینک استاندارد کانال:** [Malviya CAD Solution](https://www.youtube.com/channel/UCDS54PfYTOOgOSexAYc9qbw)  
+
+
+- **تاریخ انتشار:** 2026-12-22 03:16:27 (UTC)  
+  **مدت:** حدود 18.2 دقیقه  
+  **عنوان:** [Advanced Surface Modelling in Solidworks | Solidworks surface tutorial](https://www.youtube.com/watch?v=Irjd0to8_Po)  
+  ![](https://i.ytimg.com/vi/Irjd0to8_Po/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-20 03:16:35 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-21T18:49:19Z_
   **مدت:** حدود 6.0 دقیقه  
   **عنوان:** [Solidworks 3d Sketch Advanced modelling 2025 | Loft feature | Swept feature](https://www.youtube.com/watch?v=Sq3lt_ntESc)  
   ![](https://i.ytimg.com/vi/Sq3lt_ntESc/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-01-09 03:33:36 (UTC)  
-  **مدت:** حدود 2.8 دقیقه  
-  **عنوان:** [Thread with 2 types of features in solidworks 😀 #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=16NzwdblP_s)  
-  ![](https://i.ytimg.com/vi/16NzwdblP_s/hqdefault.jpg)

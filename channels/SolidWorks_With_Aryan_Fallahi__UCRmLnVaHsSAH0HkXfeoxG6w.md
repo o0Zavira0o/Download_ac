@@ -1,6 +1,6 @@
 # آرشیو ویدیوهای کانال SolidWorks With Aryan Fallahi
 
-_آخرین به‌روزرسانی: 2026-12-21T18:49:19Z_
+_آخرین به‌روزرسانی: 2026-12-22T16:36:46Z_
 
 
 **لینک استاندارد کانال:** [SolidWorks With Aryan Fallahi](https://www.youtube.com/channel/UCRmLnVaHsSAH0HkXfeoxG6w)  
@@ -20,7 +20,7 @@ _آخرین به‌روزرسانی: 2026-12-21T18:49:19Z_
 
 - **تاریخ انتشار:** 2026-12-16 15:00:07 (UTC)  
   **مدت:** حدود 39.4 دقیقه  
-  **عنوان:** [Which Engineer Can Save This Egg with 3D PRINTERS?](https://www.youtube.com/watch?v=iSaNNrQABN0)  
+  **عنوان:** [3D Printing Pro vs 2 Engineers: The Egg Drop Challenge](https://www.youtube.com/watch?v=iSaNNrQABN0)  
   ![](https://i.ytimg.com/vi/iSaNNrQABN0/hqdefault.jpg)
 
 

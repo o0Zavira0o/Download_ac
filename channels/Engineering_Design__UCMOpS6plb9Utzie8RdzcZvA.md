@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-21T18:49:19Z_
+_آخرین به‌روزرسانی: 2026-12-22T16:36:46Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-22 10:40:03 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [How To Convert Any Measurement Quickly? | Memory Trick for Engineering](https://www.youtube.com/watch?v=VRivkPaXCxU)  
+  ![](https://i.ytimg.com/vi/VRivkPaXCxU/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-22 07:07:47 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Types of Brass Ball Valve Series | All Types In 1 Video | Must Save 🤯](https://www.youtube.com/watch?v=rciOa1wNrR0)  
+  ![](https://i.ytimg.com/vi/rciOa1wNrR0/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-21 14:31:05 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-21T18:49:19Z_
   **مدت:** حدود 0.1 دقیقه  
   **عنوان:** [✅How Gyroscope Mechanism Works?](https://www.youtube.com/watch?v=EjDx-1chG3Y)  
   ![](https://i.ytimg.com/vi/EjDx-1chG3Y/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-25 12:40:19 (UTC)  
-  **مدت:** حدود 3.6 دقیقه  
-  **عنوان:** [✅Can You Model This? SolidWorks S-Groove Sphere Tutorial](https://www.youtube.com/watch?v=D0T620Ua5gw)  
-  ![](https://i.ytimg.com/vi/D0T620Ua5gw/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-24 13:04:15 (UTC)  
-  **مدت:** حدود 5.9 دقیقه  
-  **عنوان:** [The Beginner's Guide to Modeling an M12 Hex Bolt in SOLIDWORKS](https://www.youtube.com/watch?v=ba1nsaxKtyM)  
-  ![](https://i.ytimg.com/vi/ba1nsaxKtyM/hqdefault.jpg)

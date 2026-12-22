@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-21T18:49:19Z_
+_آخرین به‌روزرسانی: 2026-12-22T16:36:46Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-22 11:33:19 (UTC)  
+  **مدت:** حدود 39.7 دقیقه  
+  **عنوان:** [SolidWorks tutorial for beginners-Exercise 269](https://www.youtube.com/watch?v=_xThKzhXPKA)  
+  ![](https://i.ytimg.com/vi/_xThKzhXPKA/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-21 10:14:37 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-21T18:49:19Z_
   **مدت:** حدود 48.6 دقیقه  
   **عنوان:** [Solidworks tutorial | toy Cannon in Solidworks](https://www.youtube.com/watch?v=O_MXbFdN4sE)  
   ![](https://i.ytimg.com/vi/O_MXbFdN4sE/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-08-13 18:18:08 (UTC)  
-  **مدت:** حدود 19.4 دقیقه  
-  **عنوان:** [Solidworks tutorial | old ham coupling in Solidworks](https://www.youtube.com/watch?v=hAAYTim_cMo)  
-  ![](https://i.ytimg.com/vi/hAAYTim_cMo/hqdefault.jpg)
