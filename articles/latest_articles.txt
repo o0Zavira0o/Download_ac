@@ -1,6 +1,30 @@
-# Last Run: 2026-12-23 08:42 UTC
+# Last Run: 2026-12-23 17:05 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] The Stories That Stood Out in South Asia This Year
+Published: 2026-12-23T15:45:09+00:00
+Link: https://foreignpolicy.com/2026/12/23/south-asia-year-review-india-cockroach-pakistan-iran-nepal-floods/
+---
+[Foreign_Policy] The Best Conversations of the Year
+Published: 2026-12-23T12:00:45+00:00
+Link: https://foreignpolicy.com/2026/12/23/best-interviews-conversations-year-fp-live-2026/
+---
+[Foreign_Policy] This Year’s U.S.-China Summitry Lacked Substance
+Published: 2026-12-23T11:00:13+00:00
+Link: https://foreignpolicy.com/2026/12/23/china-us-trump-xi-competition-summits-ai-trade-huang/
+---
+[New_Yorker_Magazine] Where to Drink Eggnog When It’s Seventy Degrees Out
+Published: 2026-12-23T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/where-to-drink-eggnog-when-its-seventy-degrees-out
+---
+[Foreign_Affairs] The Myth of Chinese Tech Imperialism
+Published: 2026-12-23T09:00:00+00:00
+Link: https://www.foreignaffairs.com/china/myth-chinese-tech-imperialism
+---
+[Foreign_Affairs] How Iran Made America Pay
+Published: 2026-12-23T09:00:00+00:00
+Link: https://www.foreignaffairs.com/iran/how-iran-made-america-pay
+---
 [Foreign_Policy] The Through Lines of an Eventful Year in Southeast Asia
 Published: 2026-12-23T06:00:07+00:00
 Link: https://foreignpolicy.com/2026/12/23/southeast-asia-2026-year-in-review/
@@ -73,6 +97,94 @@ Link: https://foreignpolicy.com/2026/12/21/vertical-video-journalism-social-medi
 Published: 2026-12-21T11:00:46+00:00
 Link: https://foreignpolicy.com/2026/12/21/the-year-audiences-turned-to-video/
 ---
+[New_Yorker_Magazine] Lisa Hanawalt, Certified Horse Girl
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/lisa-hanawalt-certified-horse-girl
+---
+[New_Yorker_Magazine] You Better Watch Out
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/you-better-watch-out
+---
+[New_Yorker_Magazine] Scrooge’s Good News
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/scrooges-good-news
+---
+[New_Yorker_Magazine] Greetings, Friends!
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/greetings-friends
+---
+[New_Yorker_Magazine] Holiday Party Etiquette
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/holiday-party-etiquette
+---
+[New_Yorker_Magazine] Spot the Space Oddities
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/spot-the-space-oddities
+---
+[New_Yorker_Magazine] Earth Guide 2.0
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/earth-guide-2-0
+---
+[New_Yorker_Magazine] Higher Intelligence
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/higher-intelligence
+---
+[New_Yorker_Magazine] Visiting Hours
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/visiting-hours
+---
+[New_Yorker_Magazine] Mixed Signals
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/mixed-signals
+---
+[New_Yorker_Magazine] How The Onion Took Over Infowars
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/area-man-buys-paper
+---
+[New_Yorker_Magazine] How the Grinch Really Stole Christmas
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/how-the-grinch-really-stole-christmas
+---
+[New_Yorker_Magazine] The Plaza, Under Cover
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/the-plaza-under-cover
+---
+[New_Yorker_Magazine] Briefly Noted Book Reviews
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/crossing-the-rubicon-how-flowers-made-our-world-bright-monday-roadshow
+---
+[New_Yorker_Magazine] Robert Ryman’s Reality
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/the-real-thing-robert-ryman-art-review
+---
+[New_Yorker_Magazine] The Tractor Beam
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/the-tractor-beam
+---
+[New_Yorker_Magazine] The Aliens Among Us
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/the-aliens-among-us
+---
+[New_Yorker_Magazine] What Mikey February Is Thinking
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/what-mikey-february-is-thinking
+---
+[New_Yorker_Magazine] Lost in Translation Cryptogram Puzzle
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/lost-in-translation
+---
+[New_Yorker_Magazine] Flying Saucer Caption Puzzle
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/flying-saucer
+---
+[New_Yorker_Magazine] Interplanetary Transplant
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/interplanetary-transplant
+---
+[New_Yorker_Magazine] Mid-Abduction Thoughts
+Published: 2026-12-21T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2026/12/28/mid-abduction-thoughts
+---
 [Foreign_Affairs] What If Europe Abandons Ukraine?
 Published: 2026-12-21T09:00:00+00:00
 Link: https://www.foreignaffairs.com/russia/what-if-europe-abandons-ukraine
@@ -92,16 +204,4 @@ Link: https://foreignpolicy.com/2026/12/21/restrainers-miss-asia-united-states/
 [Foreign_Policy] Houthi Attacks Are Fueled by U.S. Software
 Published: 2026-12-21T05:01:46+00:00
 Link: https://foreignpolicy.com/2026/12/21/houthi-attacks-ai-software/
----
-[New_Yorker_Magazine] Can World Leaders Get a Grip on A.I.?
-Published: 2026-12-20T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/can-world-leaders-get-a-grip-on-ai
----
-[New_Yorker_Magazine] “Medieval Love Affair,” by Molly Peacock
-Published: 2026-12-20T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/medieval-love-affair-molly-peacock-poem
----
-[New_Yorker_Magazine] “Private Detective Hired by Children,” by Jonathan Lethem
-Published: 2026-12-20T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/private-detective-hired-by-children-fiction-jonathan-lethem
 ---
