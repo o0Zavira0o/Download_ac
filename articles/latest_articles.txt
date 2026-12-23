@@ -1,6 +1,10 @@
-# Last Run: 2026-12-23 02:01 UTC
+# Last Run: 2026-12-23 08:42 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] The Through Lines of an Eventful Year in Southeast Asia
+Published: 2026-12-23T06:00:07+00:00
+Link: https://foreignpolicy.com/2026/12/23/southeast-asia-2026-year-in-review/
+---
 [Foreign_Policy] China’s Year on Edge
 Published: 2026-12-22T21:07:16+00:00
 Link: https://foreignpolicy.com/2026/12/22/china-year-review-2026-ccp-military-purge-huang-nvidia-ai-trump-economy/
