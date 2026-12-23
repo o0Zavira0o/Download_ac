@@ -1,9 +1,27 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-22T16:36:46Z_
+_آخرین به‌روزرسانی: 2026-12-23T16:27:32Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-23 12:04:12 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Vernier Reading Challenge! 😱 What Is The Correct Size Of This Pulley?](https://www.youtube.com/watch?v=JzGoF9E_qSM)  
+  ![](https://i.ytimg.com/vi/JzGoF9E_qSM/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-23 08:58:30 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [GD&T Symbols Finally Explained! 14 Symbols Every Engineer MUST Know](https://www.youtube.com/watch?v=o3kx2JCkqjk)  
+  ![](https://i.ytimg.com/vi/o3kx2JCkqjk/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-23 02:18:16 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [How To Read Micrometer Screw Gauge? | MSR + TSR x 0.01 | Practical Test](https://www.youtube.com/watch?v=hYHYoA74w_M)  
+  ![](https://i.ytimg.com/vi/hYHYoA74w_M/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-22 10:40:03 (UTC)  
@@ -886,21 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-22T16:36:46Z_
   **مدت:** حدود 4.4 دقیقه  
   **عنوان:** [✅How to Create a Perfect Weldment Cut List & BOM in SOLIDWORKS](https://www.youtube.com/watch?v=n2DGk0ZgcFI)  
   ![](https://i.ytimg.com/vi/n2DGk0ZgcFI/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-29 13:29:36 (UTC)  
-  **مدت:** حدود 4.1 دقیقه  
-  **عنوان:** [Why Your Sheet Metal Drawings Fail (And How to Fix Them in SolidWorks)](https://www.youtube.com/watch?v=epzV-wUijOw)  
-  ![](https://i.ytimg.com/vi/epzV-wUijOw/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-27 10:00:37 (UTC)  
-  **مدت:** حدود 13.1 دقیقه  
-  **عنوان:** [✅SOLIDWORKS Tutorial: Industrial Stair & Platform Design | Weldments](https://www.youtube.com/watch?v=_stuA--PGas)  
-  ![](https://i.ytimg.com/vi/_stuA--PGas/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-26 02:49:05 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [✅How Gyroscope Mechanism Works?](https://www.youtube.com/watch?v=EjDx-1chG3Y)  
-  ![](https://i.ytimg.com/vi/EjDx-1chG3Y/hqdefault.jpg)

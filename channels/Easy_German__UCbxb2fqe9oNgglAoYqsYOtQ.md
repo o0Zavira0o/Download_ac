@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-22T16:36:46Z_
+_آخرین به‌روزرسانی: 2026-12-23T16:27:32Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-22 20:18:16 (UTC)  
+  **مدت:** حدود 1.0 دقیقه  
+  **عنوان:** [Was hast du heute noch vor?](https://www.youtube.com/watch?v=dOcCG6GvkOs)  
+  ![](https://i.ytimg.com/vi/dOcCG6GvkOs/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-21 11:45:34 (UTC)  
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-22T16:36:46Z_
   **مدت:** حدود 12.5 دقیقه  
   **عنوان:** [We Visited Vietnam! | Easy German 229](https://www.youtube.com/watch?v=MPvD5tzAI18)  
   ![](https://i.ytimg.com/vi/MPvD5tzAI18/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2018-01-20 06:16:45 (UTC)  
-  **مدت:** حدود 7.3 دقیقه  
-  **عنوان:** [Haben vs. Sein | Super Easy German (62)](https://www.youtube.com/watch?v=hTvyNDDhG2M)  
-  ![](https://i.ytimg.com/vi/hTvyNDDhG2M/hqdefault.jpg)

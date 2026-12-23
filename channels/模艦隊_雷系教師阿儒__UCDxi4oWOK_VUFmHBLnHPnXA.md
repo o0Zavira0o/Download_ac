@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال 模艦隊 雷系教師阿儒
 
-_آخرین به‌روزرسانی: 2026-12-22T16:36:46Z_
+_آخرین به‌روزرسانی: 2026-12-23T16:27:32Z_
 
 
 **لینک استاندارد کانال:** [模艦隊 雷系教師阿儒](https://www.youtube.com/channel/UCDxi4oWOK_VUFmHBLnHPnXA)  
+
+
+- **تاریخ انتشار:** 2026-12-23 11:00:10 (UTC)  
+  **مدت:** حدود 23.6 دقیقه  
+  **عنوان:** [【SolidWorks】產品練習：水壺｜簡單工程圖](https://www.youtube.com/watch?v=Y0zJyd3GHUM)  
+  ![](https://i.ytimg.com/vi/Y0zJyd3GHUM/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-23 02:00:09 (UTC)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [【SolidWorks精華】產品練習：水壺｜簡單工程圖](https://www.youtube.com/watch?v=EHRHK6BHeqM)  
+  ![](https://i.ytimg.com/vi/EHRHK6BHeqM/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-18 11:00:14 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-22T16:36:46Z_
   **مدت:** حدود 19.7 دقیقه  
   **عنوان:** [【SolidWorks】分區處理練習｜彈性建模技巧大公開](https://www.youtube.com/watch?v=V7RJQvaomu8)  
   ![](https://i.ytimg.com/vi/V7RJQvaomu8/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-08-23 11:00:20 (UTC)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [短片看建模：Onshape檢定題練習](https://www.youtube.com/watch?v=EeFMuJvFXWA)  
-  ![](https://i.ytimg.com/vi/EeFMuJvFXWA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-08-22 11:00:52 (UTC)  
-  **مدت:** حدود 15.0 دقیقه  
-  **عنوان:** [【onshape】產品練習：馬克杯｜兩種做握把的方法](https://www.youtube.com/watch?v=QFBvR-Qof2I)  
-  ![](https://i.ytimg.com/vi/QFBvR-Qof2I/hqdefault.jpg)

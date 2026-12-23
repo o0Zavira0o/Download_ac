@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-22T16:36:46Z_
+_آخرین به‌روزرسانی: 2026-12-23T16:27:32Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-23 13:16:07 (UTC)  
+  **مدت:** حدود 41.4 دقیقه  
+  **عنوان:** [Pump Body Modeling in SolidWorks (Revolved Boss/Base, Revolved Cut, Swept Cut)](https://www.youtube.com/watch?v=FFYOblcWGO4)  
+  ![](https://i.ytimg.com/vi/FFYOblcWGO4/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-22 11:33:19 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-22T16:36:46Z_
   **مدت:** حدود 60.0 دقیقه  
   **عنوان:** [Solidworks tutorial | Design of Steel Almirah in Solidworks (Sheet metal)](https://www.youtube.com/watch?v=_KpnX4RNiIE)  
   ![](https://i.ytimg.com/vi/_KpnX4RNiIE/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-08-16 20:10:14 (UTC)  
-  **مدت:** حدود 48.6 دقیقه  
-  **عنوان:** [Solidworks tutorial | toy Cannon in Solidworks](https://www.youtube.com/watch?v=O_MXbFdN4sE)  
-  ![](https://i.ytimg.com/vi/O_MXbFdN4sE/hqdefault.jpg)
