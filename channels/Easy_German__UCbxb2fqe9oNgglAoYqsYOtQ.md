@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-23T16:27:32Z_
+_آخرین به‌روزرسانی: 2026-12-24T16:18:22Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-23 18:00:25 (UTC)  
+  **مدت:** حدود 57.5 دقیقه  
+  **عنوان:** [1 Hour of Slow German Conversations for Beginners](https://www.youtube.com/watch?v=N6nCMvY7br0)  
+  ![](https://i.ytimg.com/vi/N6nCMvY7br0/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-22 20:18:16 (UTC)  
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-23T16:27:32Z_
   **مدت:** حدود 10.9 دقیقه  
   **عنوان:** [Why is Easy German not easy? | Easy German in Vietnam - Cari antwortet (48) (without subs)](https://www.youtube.com/watch?v=b6rEr62SMeM)  
   ![](https://i.ytimg.com/vi/b6rEr62SMeM/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2018-01-21 18:37:28 (UTC)  
-  **مدت:** حدود 12.5 دقیقه  
-  **عنوان:** [We Visited Vietnam! | Easy German 229](https://www.youtube.com/watch?v=MPvD5tzAI18)  
-  ![](https://i.ytimg.com/vi/MPvD5tzAI18/hqdefault.jpg)

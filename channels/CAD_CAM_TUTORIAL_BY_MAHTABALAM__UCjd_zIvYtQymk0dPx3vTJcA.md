@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-23T16:27:32Z_
+_آخرین به‌روزرسانی: 2026-12-24T16:18:22Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-24 13:35:14 (UTC)  
+  **مدت:** حدود 27.1 دقیقه  
+  **عنوان:** [SolidWorks Fixed Plate Engineering Drawing-Broken Sectional View](https://www.youtube.com/watch?v=froFYREAjRo)  
+  ![](https://i.ytimg.com/vi/froFYREAjRo/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-23 13:16:07 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-23T16:27:32Z_
   **مدت:** حدود 58.8 دقیقه  
   **عنوان:** [Solidworks tutorial | Design of Bottle in Solidworks ( surfacing tutorial)](https://www.youtube.com/watch?v=FSzgv9r2oso)  
   ![](https://i.ytimg.com/vi/FSzgv9r2oso/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-08-20 01:14:06 (UTC)  
-  **مدت:** حدود 60.0 دقیقه  
-  **عنوان:** [Solidworks tutorial | Design of Steel Almirah in Solidworks (Sheet metal)](https://www.youtube.com/watch?v=_KpnX4RNiIE)  
-  ![](https://i.ytimg.com/vi/_KpnX4RNiIE/hqdefault.jpg)

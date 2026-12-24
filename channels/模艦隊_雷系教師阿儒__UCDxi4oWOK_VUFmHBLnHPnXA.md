@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال 模艦隊 雷系教師阿儒
 
-_آخرین به‌روزرسانی: 2026-12-23T16:27:32Z_
+_آخرین به‌روزرسانی: 2026-12-24T16:18:22Z_
 
 
 **لینک استاندارد کانال:** [模艦隊 雷系教師阿儒](https://www.youtube.com/channel/UCDxi4oWOK_VUFmHBLnHPnXA)  
+
+
+- **تاریخ انتشار:** 2026-12-24 02:00:28 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [【短影片】渲染練習：外罩｜SolidVents工具](https://www.youtube.com/watch?v=y0ogSKSvMqo)  
+  ![](https://i.ytimg.com/vi/y0ogSKSvMqo/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-23 11:00:10 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-23T16:27:32Z_
   **مدت:** حدود 14.7 دقیقه  
   **عنوان:** [【onshape】產品練習：椅子｜燈籠骨架概念×布林運算，輕鬆省事完成造型！](https://www.youtube.com/watch?v=V4-N7PXje44)  
   ![](https://i.ytimg.com/vi/V4-N7PXje44/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-08-27 11:01:01 (UTC)  
-  **مدت:** حدود 19.7 دقیقه  
-  **عنوان:** [【SolidWorks】分區處理練習｜彈性建模技巧大公開](https://www.youtube.com/watch?v=V7RJQvaomu8)  
-  ![](https://i.ytimg.com/vi/V7RJQvaomu8/hqdefault.jpg)

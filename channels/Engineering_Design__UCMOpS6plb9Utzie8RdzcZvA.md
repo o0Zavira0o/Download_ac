@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-23T16:27:32Z_
+_آخرین به‌روزرسانی: 2026-12-24T16:18:22Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-24 07:58:00 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Allen Bolt Explained! | Head, Shank, Thread | Size Chart M6 to M20 | Allen Key Size 😱](https://www.youtube.com/watch?v=Ry-zbneYEsY)  
+  ![](https://i.ytimg.com/vi/Ry-zbneYEsY/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-24 02:39:26 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [99% of Mechanical Engineers Can't Identify This GD&T Symbol! 😱 | Geometric Tolerance Quiz](https://www.youtube.com/watch?v=HOqEv8KGbIA)  
+  ![](https://i.ytimg.com/vi/HOqEv8KGbIA/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-23 12:04:12 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-23T16:27:32Z_
   **مدت:** حدود 2.7 دقیقه  
   **عنوان:** [Design, Assembly, and Motion Simulation of a Hex Bolt and Nut in SolidWorks #jlcmc](https://www.youtube.com/watch?v=3qE1UyM76L8)  
   ![](https://i.ytimg.com/vi/3qE1UyM76L8/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-09-02 15:09:48 (UTC)  
-  **مدت:** حدود 5.2 دقیقه  
-  **عنوان:** [✅SOLIDWORKS Motion Simulation with Gravity | Beginner Tutorial Step-by-Step](https://www.youtube.com/watch?v=EtY658SbsXE)  
-  ![](https://i.ytimg.com/vi/EtY658SbsXE/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-08-31 10:00:38 (UTC)  
-  **مدت:** حدود 4.4 دقیقه  
-  **عنوان:** [✅How to Create a Perfect Weldment Cut List & BOM in SOLIDWORKS](https://www.youtube.com/watch?v=n2DGk0ZgcFI)  
-  ![](https://i.ytimg.com/vi/n2DGk0ZgcFI/hqdefault.jpg)
