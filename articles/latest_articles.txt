@@ -1,4 +1,4 @@
-# Last Run: 2026-12-24 19:51 UTC
+# Last Run: 2026-12-24 23:59 UTC
 # Articles published in last 72 hours
 
 [Foreign_Policy] The Books That Made FP Contributors Reflect This Year
@@ -104,8 +104,4 @@ Link: https://foreignpolicy.com/2026/12/22/europe-russia-security-deal-ukraine-p
 [Foreign_Affairs] Don’t Squander America’s Greatest Strategic Advantage
 Published: 2026-12-22T09:00:00+00:00
 Link: https://www.foreignaffairs.com/united-states/dont-squander-americas-greatest-strategic-advantage
----
-[Foreign_Policy] Ukraine Takes Down Putin’s Bridge
-Published: 2026-12-21T21:23:10+00:00
-Link: https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/
 ---
