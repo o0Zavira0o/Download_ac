@@ -1,4 +1,4 @@
-# Last Run: 2026-12-24 13:24 UTC
+# Last Run: 2026-12-24 19:51 UTC
 # Articles published in last 72 hours
 
 [Foreign_Policy] The Books That Made FP Contributors Reflect This Year
@@ -108,16 +108,4 @@ Link: https://www.foreignaffairs.com/united-states/dont-squander-americas-greate
 [Foreign_Policy] Ukraine Takes Down Putin’s Bridge
 Published: 2026-12-21T21:23:10+00:00
 Link: https://foreignpolicy.com/2026/12/21/ukraine-russia-crimea-bridge-strikes-greenland-serbia-gaza/
----
-[Foreign_Policy] How Putin’s Imaginary Victories Are Blocking Peace in Ukraine
-Published: 2026-12-21T17:46:40+00:00
-Link: https://foreignpolicy.com/2026/12/21/putin-russia-ukraine-war-imaginary-peace/
----
-[Foreign_Policy] Ukraine’s Front Line Now Runs Through Slovakia
-Published: 2026-12-21T15:55:46+00:00
-Link: https://foreignpolicy.com/2026/12/21/slovakia-election-fico-ukraine-russia/
----
-[Foreign_Affairs] What Eisenkot Must Do
-Published: 2026-12-21T14:32:00+00:00
-Link: https://www.foreignaffairs.com/israel/what-eisenkot-must-do
 ---
