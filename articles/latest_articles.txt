@@ -1,6 +1,30 @@
-# Last Run: 2026-12-24 05:11 UTC
+# Last Run: 2026-12-24 13:24 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] The Books That Made FP Contributors Reflect This Year
+Published: 2026-12-24T13:00:08+00:00
+Link: https://foreignpolicy.com/2026/12/24/international-books-2026-top-reviews/
+---
+[Foreign_Policy] Why Anger Boiled Over in Europe This Year
+Published: 2026-12-24T12:00:42+00:00
+Link: https://foreignpolicy.com/2026/12/24/protest-cost-living-economic-frustration-youth-europe-france-india/
+---
+[Foreign_Policy] In 2026, Israel’s Ties With the United States Peaked—and Plummeted
+Published: 2026-12-24T11:00:09+00:00
+Link: https://foreignpolicy.com/2026/12/24/israel-netanyahu-trump-united-states-gaza-war/
+---
+[Foreign_Affairs] The Real Threat of Chinese Car Dominance
+Published: 2026-12-24T09:00:00+00:00
+Link: https://www.foreignaffairs.com/china/real-threat-chinese-car-dominance
+---
+[Foreign_Affairs] Russia’s Endless Conflict With the West
+Published: 2026-12-24T09:00:00+00:00
+Link: https://www.foreignaffairs.com/ukraine/russias-endless-conflict-west
+---
+[Foreign_Policy] How a Piece of Sandpaper Roughed Up Australia’s Self-Image
+Published: 2026-12-24T05:01:53+00:00
+Link: https://foreignpolicy.com/2026/12/24/cricket-australia-cameron-bancroft-sandpaper-scandal/
+---
 [Foreign_Policy] Trump’s Cryptic Cuba Threats
 Published: 2026-12-23T22:56:08+00:00
 Link: https://foreignpolicy.com/2026/12/23/trump-cuba-drones-military-action-guantanamo-bay-congress/
@@ -96,120 +120,4 @@ Link: https://foreignpolicy.com/2026/12/21/slovakia-election-fico-ukraine-russia
 [Foreign_Affairs] What Eisenkot Must Do
 Published: 2026-12-21T14:32:00+00:00
 Link: https://www.foreignaffairs.com/israel/what-eisenkot-must-do
----
-[Foreign_Policy] The Problem With Cameroon’s Succession Plan
-Published: 2026-12-21T12:00:24+00:00
-Link: https://foreignpolicy.com/2026/12/21/cameroon-biya-succession-united-states-russia-security-terrorism/
----
-[Foreign_Policy] The Last Time a President Testified Before Congress
-Published: 2026-12-21T11:00:58+00:00
-Link: https://foreignpolicy.com/2026/12/21/ford-nixon-pardon-congress-investigation/
----
-[Foreign_Policy] The Year Audiences Turned to Video
-Published: 2026-12-21T11:00:46+00:00
-Link: https://foreignpolicy.com/2026/12/21/vertical-video-journalism-social-media-primary-news-source/
----
-[Foreign_Policy] The Year Audiences Turned to Video
-Published: 2026-12-21T11:00:46+00:00
-Link: https://foreignpolicy.com/2026/12/21/the-year-audiences-turned-to-video/
----
-[New_Yorker_Magazine] Lisa Hanawalt, Certified Horse Girl
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/lisa-hanawalt-certified-horse-girl
----
-[New_Yorker_Magazine] You Better Watch Out
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/you-better-watch-out
----
-[New_Yorker_Magazine] Scrooge’s Good News
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/scrooges-good-news
----
-[New_Yorker_Magazine] Greetings, Friends!
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/greetings-friends
----
-[New_Yorker_Magazine] Holiday Party Etiquette
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/holiday-party-etiquette
----
-[New_Yorker_Magazine] Spot the Space Oddities
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/spot-the-space-oddities
----
-[New_Yorker_Magazine] Earth Guide 2.0
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/earth-guide-2-0
----
-[New_Yorker_Magazine] Higher Intelligence
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/higher-intelligence
----
-[New_Yorker_Magazine] Visiting Hours
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/visiting-hours
----
-[New_Yorker_Magazine] Mixed Signals
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/mixed-signals
----
-[New_Yorker_Magazine] How The Onion Took Over Infowars
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/area-man-buys-paper
----
-[New_Yorker_Magazine] How the Grinch Really Stole Christmas
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/how-the-grinch-really-stole-christmas
----
-[New_Yorker_Magazine] The Plaza, Under Cover
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/the-plaza-under-cover
----
-[New_Yorker_Magazine] Briefly Noted Book Reviews
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/crossing-the-rubicon-how-flowers-made-our-world-bright-monday-roadshow
----
-[New_Yorker_Magazine] Robert Ryman’s Reality
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/the-real-thing-robert-ryman-art-review
----
-[New_Yorker_Magazine] The Tractor Beam
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/the-tractor-beam
----
-[New_Yorker_Magazine] The Aliens Among Us
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/the-aliens-among-us
----
-[New_Yorker_Magazine] What Mikey February Is Thinking
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/what-mikey-february-is-thinking
----
-[New_Yorker_Magazine] Lost in Translation Cryptogram Puzzle
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/lost-in-translation
----
-[New_Yorker_Magazine] Flying Saucer Caption Puzzle
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/flying-saucer
----
-[New_Yorker_Magazine] Interplanetary Transplant
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/interplanetary-transplant
----
-[New_Yorker_Magazine] Mid-Abduction Thoughts
-Published: 2026-12-21T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2026/12/28/mid-abduction-thoughts
----
-[Foreign_Affairs] What If Europe Abandons Ukraine?
-Published: 2026-12-21T09:00:00+00:00
-Link: https://www.foreignaffairs.com/russia/what-if-europe-abandons-ukraine
----
-[Foreign_Policy] How American Allies Can Work Together on AI
-Published: 2026-12-21T06:00:21+00:00
-Link: https://foreignpolicy.com/2026/12/21/europe-ai-frontier-models-supply-chain-american-allies/
----
-[Foreign_Policy] How American Allies Can Work Together on AI
-Published: 2026-12-21T06:00:21+00:00
-Link: https://foreignpolicy.com/2026/12/21/american-allies-ai-middle-powers/
 ---
