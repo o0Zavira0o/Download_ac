@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-24T16:18:22Z_
+_آخرین به‌روزرسانی: 2026-12-25T16:25:39Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-25 13:14:10 (UTC)  
+  **مدت:** حدود 16.1 دقیقه  
+  **عنوان:** [An Arch Bridge modeling in SolidWorks (Split, curve driven pattern, cut with surface)](https://www.youtube.com/watch?v=vf-ZmlzEFeI)  
+  ![](https://i.ytimg.com/vi/vf-ZmlzEFeI/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-24 13:35:14 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-24T16:18:22Z_
   **مدت:** حدود 13.3 دقیقه  
   **عنوان:** [Solidworks tutorial | Design of Spur gear with Solidworks toolbox](https://www.youtube.com/watch?v=xey6WL873-E)  
   ![](https://i.ytimg.com/vi/xey6WL873-E/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-08-21 04:44:07 (UTC)  
-  **مدت:** حدود 58.8 دقیقه  
-  **عنوان:** [Solidworks tutorial | Design of Bottle in Solidworks ( surfacing tutorial)](https://www.youtube.com/watch?v=FSzgv9r2oso)  
-  ![](https://i.ytimg.com/vi/FSzgv9r2oso/hqdefault.jpg)

@@ -1,11 +1,17 @@
 # آرشیو ویدیوهای کانال Hwaufranc
 
-_آخرین به‌روزرسانی: 2026-12-24T16:18:22Z_
+_آخرین به‌روزرسانی: 2026-12-25T16:25:39Z_
 
 
 **لینک استاندارد کانال:** [Hwaufranc](https://www.youtube.com/channel/UCMOhBfxzEQoucrZiGQn6dBQ)  
 
 **آدرسی که به بات دادی:** https://www.youtube.com/@hwaufranc  
+
+
+- **تاریخ انتشار:** 2026-12-25 14:40:09 (UTC)  
+  **مدت:** حدود 11.3 دقیقه  
+  **عنوان:** [크리스마스에 어울리는 ASMR 언박싱🎁 수지니아 비밀서랍 다꾸 문구 협찬 Journal Unboxing](https://www.youtube.com/watch?v=Xf1YHveB_TM)  
+  ![](https://i.ytimg.com/vi/Xf1YHveB_TM/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-24 14:45:13 (UTC)  
@@ -5400,9 +5406,3 @@ _آخرین به‌روزرسانی: 2026-12-24T16:18:22Z_
   **مدت:** حدود 12.1 دقیقه  
   **عنوان:** [ASMR Vintage Journal 📜 빈티지 다꾸 Scrapbooking | Journaling Sounds | hwaufranc](https://www.youtube.com/watch?v=uhjhLi8HpnI)  
   ![](https://i.ytimg.com/vi/uhjhLi8HpnI/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-09-08 00:00:36 (UTC)  
-  **مدت:** حدود 69.8 دقیقه  
-  **عنوان:** [ASMR Aesthetic Vintage Journaling [1H] 빈티지 다꾸 Variety of Scrapbooking Journal | hwaufranc](https://www.youtube.com/watch?v=w2rFXSnmFF4)  
-  ![](https://i.ytimg.com/vi/w2rFXSnmFF4/hqdefault.jpg)

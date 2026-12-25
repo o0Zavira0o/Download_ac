@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-24T16:18:22Z_
+_آخرین به‌روزرسانی: 2026-12-25T16:25:39Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-25 10:13:17 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Can You Read This Micrometer? 🤔📏 | Only 1% Get It Right! #Shorts](https://www.youtube.com/watch?v=2ZSnPTAcJ90)  
+  ![](https://i.ytimg.com/vi/2ZSnPTAcJ90/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-25 03:04:41 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [5 Welding Symbols Every Fabricator Must Know | ISO 2553 Guide](https://www.youtube.com/watch?v=oBE_ydbnfKs)  
+  ![](https://i.ytimg.com/vi/oBE_ydbnfKs/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-24 07:58:00 (UTC)  
@@ -26,7 +38,7 @@ _آخرین به‌روزرسانی: 2026-12-24T16:18:22Z_
 
 - **تاریخ انتشار:** 2026-12-23 08:58:30 (UTC)  
   **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [GD&T Symbols Finally Explained! 14 Symbols Every Engineer MUST Know](https://www.youtube.com/watch?v=o3kx2JCkqjk)  
+  **عنوان:** [Why You're Using GD&T Wrong (And How to Fix It)](https://www.youtube.com/watch?v=o3kx2JCkqjk)  
   ![](https://i.ytimg.com/vi/o3kx2JCkqjk/hqdefault.jpg)
 
 
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-24T16:18:22Z_
   **مدت:** حدود 15.8 دقیقه  
   **عنوان:** [✅SOLIDWORKS Sheet Metal Tutorial | Design This Amazing Mechanical Elephant Step-by-Step](https://www.youtube.com/watch?v=3Ou1BS3yMvE)  
   ![](https://i.ytimg.com/vi/3Ou1BS3yMvE/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-09-07 02:30:19 (UTC)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [🔧 Find everything you need for your next project at JLCMC #mechanicalcomponents](https://www.youtube.com/watch?v=ZlLgYzOPIvs)  
-  ![](https://i.ytimg.com/vi/ZlLgYzOPIvs/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-09-03 04:37:38 (UTC)  
-  **مدت:** حدود 2.7 دقیقه  
-  **عنوان:** [Design, Assembly, and Motion Simulation of a Hex Bolt and Nut in SolidWorks #jlcmc](https://www.youtube.com/watch?v=3qE1UyM76L8)  
-  ![](https://i.ytimg.com/vi/3qE1UyM76L8/hqdefault.jpg)

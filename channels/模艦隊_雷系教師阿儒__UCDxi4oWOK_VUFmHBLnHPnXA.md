@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال 模艦隊 雷系教師阿儒
 
-_آخرین به‌روزرسانی: 2026-12-24T16:18:22Z_
+_آخرین به‌روزرسانی: 2026-12-25T16:25:39Z_
 
 
 **لینک استاندارد کانال:** [模艦隊 雷系教師阿儒](https://www.youtube.com/channel/UCDxi4oWOK_VUFmHBLnHPnXA)  
+
+
+- **تاریخ انتشار:** 2026-12-25 11:00:04 (UTC)  
+  **مدت:** حدود 22.9 دقیقه  
+  **عنوان:** [【onshape】認證題目：數學關係式｜簡單建模](https://www.youtube.com/watch?v=6C4dG-bwsnw)  
+  ![](https://i.ytimg.com/vi/6C4dG-bwsnw/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-25 02:00:15 (UTC)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [【onshape精華】認證題目：數學關係式｜簡單建模](https://www.youtube.com/watch?v=GZYhUUWA7P4)  
+  ![](https://i.ytimg.com/vi/GZYhUUWA7P4/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-24 02:00:28 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-24T16:18:22Z_
   **مدت:** حدود 14.0 دقیقه  
   **عنوان:** [【SolidWorks】加入拔模練習｜建模的原型食物 Taper Tutorial | The Tasty Prototype of Design Modeling](https://www.youtube.com/watch?v=eur7X53sAwk)  
   ![](https://i.ytimg.com/vi/eur7X53sAwk/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-08-30 11:01:29 (UTC)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [短片看建模：Onshape日常練習](https://www.youtube.com/watch?v=ub1Sk23ltP0)  
-  ![](https://i.ytimg.com/vi/ub1Sk23ltP0/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-08-29 11:01:02 (UTC)  
-  **مدت:** حدود 14.7 دقیقه  
-  **عنوان:** [【onshape】產品練習：椅子｜燈籠骨架概念×布林運算，輕鬆省事完成造型！](https://www.youtube.com/watch?v=V4-N7PXje44)  
-  ![](https://i.ytimg.com/vi/V4-N7PXje44/hqdefault.jpg)
