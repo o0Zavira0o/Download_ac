@@ -1,4 +1,4 @@
-# Last Run: 2026-12-25 19:42 UTC
+# Last Run: 2026-12-25 23:47 UTC
 # Articles published in last 72 hours
 
 [Foreign_Policy] Our Best Profiles of 2026
@@ -92,16 +92,4 @@ Link: https://www.foreignaffairs.com/iran/how-iran-made-america-pay
 [Foreign_Policy] The Through Lines of an Eventful Year in Southeast Asia
 Published: 2026-12-23T06:00:07+00:00
 Link: https://foreignpolicy.com/2026/12/23/southeast-asia-2026-year-in-review/
----
-[Foreign_Policy] China’s Year on Edge
-Published: 2026-12-22T21:07:16+00:00
-Link: https://foreignpolicy.com/2026/12/22/china-year-review-2026-ccp-military-purge-huang-nvidia-ai-trump-economy/
----
-[Foreign_Policy] Eisenkot Heads to Mar-a-Lago
-Published: 2026-12-22T20:52:59+00:00
-Link: https://foreignpolicy.com/2026/12/22/eisenkot-trump-meeting-us-israel-gaza-iran-security-military-aid-iraq-north-korea/
----
-[Foreign_Policy] 2026 Was an Annus Horribilis. Will 2027 Turn Out Better?
-Published: 2026-12-22T20:14:36+00:00
-Link: https://foreignpolicy.com/2026/12/22/2026-annus-horribilis-2027-lookahead/
 ---
