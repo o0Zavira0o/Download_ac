@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Origami☆Man
 
-_آخرین به‌روزرسانی: 2026-12-25T16:25:39Z_
+_آخرین به‌روزرسانی: 2026-12-26T15:37:22Z_
 
 
 **لینک استاندارد کانال:** [Origami☆Man](https://www.youtube.com/channel/UCYLbku4yKjzazuwF89NYC0A)  
+
+
+- **تاریخ انتشار:** 2026-12-26 10:00:03 (UTC)  
+  **مدت:** حدود 22.9 دقیقه  
+  **عنوان:** [58,3-HEADED CRANE | Three-Headed Origami Bird | 三つ首の鶴の折り紙【無言の折り紙】](https://www.youtube.com/watch?v=dFxw-6HQbrw)  
+  ![](https://i.ytimg.com/vi/dFxw-6HQbrw/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-19 10:00:25 (UTC)  

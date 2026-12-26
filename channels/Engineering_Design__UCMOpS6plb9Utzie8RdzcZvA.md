@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-25T16:25:39Z_
+_آخرین به‌روزرسانی: 2026-12-26T15:37:22Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-26 10:11:51 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [What Is This Vernier Caliper Reading? (6204-2RS Bearing Test) #shorts](https://www.youtube.com/watch?v=Gs9q6IJxXRI)  
+  ![](https://i.ytimg.com/vi/Gs9q6IJxXRI/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-26 02:57:14 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Indian Railways Foot Over Bridge Evolution 😍 | Old Wooden vs Modern Steel vs Skywalk! 🚆](https://www.youtube.com/watch?v=OvjUYIzvWtE)  
+  ![](https://i.ytimg.com/vi/OvjUYIzvWtE/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-25 10:13:17 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-25T16:25:39Z_
   **مدت:** حدود 8.7 دقیقه  
   **عنوان:** [✅SolidWorks Weldment Tutorial | How to Model a Welded Frame Structure (Step-by-Step)](https://www.youtube.com/watch?v=jMv2TytcabU)  
   ![](https://i.ytimg.com/vi/jMv2TytcabU/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-09-10 06:35:03 (UTC)  
-  **مدت:** حدود 7.0 دقیقه  
-  **عنوان:** [✅Finally! An Easy Way to Design Interlocking Chains in SOLIDWORKS](https://www.youtube.com/watch?v=7UTqAiJmFKk)  
-  ![](https://i.ytimg.com/vi/7UTqAiJmFKk/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-09-08 12:06:00 (UTC)  
-  **مدت:** حدود 15.8 دقیقه  
-  **عنوان:** [✅SOLIDWORKS Sheet Metal Tutorial | Design This Amazing Mechanical Elephant Step-by-Step](https://www.youtube.com/watch?v=3Ou1BS3yMvE)  
-  ![](https://i.ytimg.com/vi/3Ou1BS3yMvE/hqdefault.jpg)
