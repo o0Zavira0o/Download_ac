@@ -1,4 +1,4 @@
-# Last Run: 2026-12-26 04:55 UTC
+# Last Run: 2026-12-26 12:35 UTC
 # Articles published in last 72 hours
 
 [Foreign_Policy] Our Best Profiles of 2026
@@ -68,28 +68,4 @@ Link: https://foreignpolicy.com/2026/12/23/haiti-gangs-violence-el-salvador-troo
 [Foreign_Policy] The Stories That Stood Out in South Asia This Year
 Published: 2026-12-23T15:45:09+00:00
 Link: https://foreignpolicy.com/2026/12/23/south-asia-year-review-india-cockroach-pakistan-iran-nepal-floods/
----
-[Foreign_Policy] The Best Conversations of the Year
-Published: 2026-12-23T12:00:45+00:00
-Link: https://foreignpolicy.com/2026/12/23/best-interviews-conversations-year-fp-live-2026/
----
-[Foreign_Policy] This Year’s U.S.-China Summitry Lacked Substance
-Published: 2026-12-23T11:00:13+00:00
-Link: https://foreignpolicy.com/2026/12/23/china-us-trump-xi-competition-summits-ai-trade-huang/
----
-[New_Yorker_Magazine] Where to Drink Eggnog When It’s Seventy Degrees Out
-Published: 2026-12-23T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/where-to-drink-eggnog-when-its-seventy-degrees-out
----
-[Foreign_Affairs] The Myth of Chinese Tech Imperialism
-Published: 2026-12-23T09:00:00+00:00
-Link: https://www.foreignaffairs.com/china/myth-chinese-tech-imperialism
----
-[Foreign_Affairs] How Iran Made America Pay
-Published: 2026-12-23T09:00:00+00:00
-Link: https://www.foreignaffairs.com/iran/how-iran-made-america-pay
----
-[Foreign_Policy] The Through Lines of an Eventful Year in Southeast Asia
-Published: 2026-12-23T06:00:07+00:00
-Link: https://foreignpolicy.com/2026/12/23/southeast-asia-2026-year-in-review/
 ---
