@@ -1,6 +1,10 @@
-# Last Run: 2026-12-26 12:35 UTC
+# Last Run: 2026-12-26 18:43 UTC
 # Articles published in last 72 hours
 
+[New_Yorker_Magazine] Luca Guadagnino Believes in Imperfection
+Published: 2026-12-26T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/luca-guadagnino-believes-in-imperfection
+---
 [Foreign_Policy] Our Best Profiles of 2026
 Published: 2026-12-25T13:00:03+00:00
 Link: https://foreignpolicy.com/2026/12/25/profiles-best-metreweli-ghalibaf-mcgurk-aoc-sarah-rogers/
@@ -20,6 +24,10 @@ Link: https://foreignpolicy.com/2026/12/25/us-absence-global-order-middle-powers
 [Foreign_Policy] What Has Trump’s Trade War Ever Done For Us?
 Published: 2026-12-25T11:00:04+00:00
 Link: https://foreignpolicy.com/2026/12/25/trump-trade-war-tariffs-second-term-deficit-china/
+---
+[New_Yorker_Magazine] LeBron James’s Race Against Time
+Published: 2026-12-25T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/lebron-james-race-against-time
 ---
 [Foreign_Affairs] How to Open the Strait of Hormuz
 Published: 2026-12-25T09:00:00+00:00
@@ -64,8 +72,4 @@ Link: https://foreignpolicy.com/2026/12/23/africa-year-review-nigeria-trump-dang
 [Foreign_Policy] El Salvador Says Its Troops Are Turning the Tide in Haiti. Is That True?
 Published: 2026-12-23T20:15:26+00:00
 Link: https://foreignpolicy.com/2026/12/23/haiti-gangs-violence-el-salvador-troops-bukele-gsf/
----
-[Foreign_Policy] The Stories That Stood Out in South Asia This Year
-Published: 2026-12-23T15:45:09+00:00
-Link: https://foreignpolicy.com/2026/12/23/south-asia-year-review-india-cockroach-pakistan-iran-nepal-floods/
 ---

@@ -1,15 +1,17 @@
-[2026-12-26 12:35:47] === Job Started (articles only, no archive.*) ===
-[2026-12-26 12:35:47] History loaded: 2460 URLs
-[2026-12-26 12:35:47] State loaded for sources: ['Foreign_Affairs', 'Foreign_Policy', 'New_Yorker_Magazine']
+[2026-12-26 18:43:46] === Job Started (articles only, no archive.*) ===
+[2026-12-26 18:43:46] History loaded: 2460 URLs
+[2026-12-26 18:43:46] State loaded for sources: ['Foreign_Affairs', 'Foreign_Policy', 'New_Yorker_Magazine']
 
-[2026-12-26 12:35:47] Fetching RSS for Foreign_Affairs: https://www.foreignaffairs.com/rss.xml
-[2026-12-26 12:35:47] RSS Foreign_Affairs: 3 recent articles.
-[2026-12-26 12:35:47] Fetching RSS for Foreign_Policy: https://foreignpolicy.com/feed/
-[2026-12-26 12:35:47] RSS Foreign_Policy: 14 recent articles.
-[2026-12-26 12:35:47] Skipping New_Yorker_Magazine: last checked 67.5 hours ago (min 72h).
-[2026-12-26 12:35:47] 
-Total new articles found: 0
-[2026-12-26 12:35:47] 
-Output written with 17 entries.
-[2026-12-26 12:35:47] Source state saved.
-[2026-12-26 12:35:47] === Job Finished ===
+[2026-12-26 18:43:46] Fetching RSS for Foreign_Affairs: https://www.foreignaffairs.com/rss.xml
+[2026-12-26 18:43:46] RSS Foreign_Affairs: 3 recent articles.
+[2026-12-26 18:43:46] Fetching RSS for Foreign_Policy: https://foreignpolicy.com/feed/
+[2026-12-26 18:43:46] RSS Foreign_Policy: 13 recent articles.
+[2026-12-26 18:43:46] Fetching RSS for New_Yorker_Magazine: https://www.newyorker.com/feed/everything
+[2026-12-26 18:43:46] RSS New_Yorker_Magazine: 2 recent articles.
+[2026-12-26 18:43:46] 
+Total new articles found: 2
+[2026-12-26 18:43:46] History updated (+2 URLs).
+[2026-12-26 18:43:46] 
+Output written with 18 entries.
+[2026-12-26 18:43:46] Source state saved.
+[2026-12-26 18:43:46] === Job Finished ===
