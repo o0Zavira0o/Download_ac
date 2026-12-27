@@ -1,4 +1,4 @@
-# Last Run: 2026-12-27 04:43 UTC
+# Last Run: 2026-12-27 12:47 UTC
 # Articles published in last 72 hours
 
 [New_Yorker_Magazine] Luca Guadagnino Believes in Imperfection
@@ -36,24 +36,4 @@ Link: https://www.foreignaffairs.com/iran/how-open-strait-hormuz
 [Foreign_Policy] The Books That Made FP Contributors Reflect This Year
 Published: 2026-12-24T13:00:08+00:00
 Link: https://foreignpolicy.com/2026/12/24/international-books-2026-top-reviews/
----
-[Foreign_Policy] Why Anger Boiled Over in Europe This Year
-Published: 2026-12-24T12:00:42+00:00
-Link: https://foreignpolicy.com/2026/12/24/protest-cost-living-economic-frustration-youth-europe-france-india/
----
-[Foreign_Policy] In 2026, Israel’s Ties With the United States Peaked—and Plummeted
-Published: 2026-12-24T11:00:09+00:00
-Link: https://foreignpolicy.com/2026/12/24/israel-netanyahu-trump-united-states-gaza-war/
----
-[Foreign_Affairs] The Real Threat of Chinese Car Dominance
-Published: 2026-12-24T09:00:00+00:00
-Link: https://www.foreignaffairs.com/china/real-threat-chinese-car-dominance
----
-[Foreign_Affairs] Russia’s Endless Conflict With the West
-Published: 2026-12-24T09:00:00+00:00
-Link: https://www.foreignaffairs.com/ukraine/russias-endless-conflict-west
----
-[Foreign_Policy] How a Piece of Sandpaper Roughed Up Australia’s Self-Image
-Published: 2026-12-24T05:01:53+00:00
-Link: https://foreignpolicy.com/2026/12/24/cricket-australia-cameron-bancroft-sandpaper-scandal/
 ---
