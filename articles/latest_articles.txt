@@ -1,4 +1,4 @@
-# Last Run: 2026-12-27 12:47 UTC
+# Last Run: 2026-12-27 18:46 UTC
 # Articles published in last 72 hours
 
 [New_Yorker_Magazine] Luca Guadagnino Believes in Imperfection
@@ -32,8 +32,4 @@ Link: https://www.newyorker.com/magazine/2027/01/04/lebron-james-race-against-ti
 [Foreign_Affairs] How to Open the Strait of Hormuz
 Published: 2026-12-25T09:00:00+00:00
 Link: https://www.foreignaffairs.com/iran/how-open-strait-hormuz
----
-[Foreign_Policy] The Books That Made FP Contributors Reflect This Year
-Published: 2026-12-24T13:00:08+00:00
-Link: https://foreignpolicy.com/2026/12/24/international-books-2026-top-reviews/
 ---
