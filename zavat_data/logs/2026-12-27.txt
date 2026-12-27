@@ -1,4 +1,274 @@
 ================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | yoyoloit
+Title  : Terraform at Scale: Patterns, Practices, and Pitfalls of Enterprise Terraform and OpenTofu Development
+Details: English | 2026 | ISBN: 9798341649712 | 495 pages | True PDF | 8.17 MB
+Link   : http://zavat.pw/ebooks/9798341649712a.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | yoyoloit
+Title  : Practical MLflow for Generative AI on Databricks: Build High-Quality AI Agents from Prompt Design to Production
+Details: English | 2026 | ISBN: 9798341652750 | 319 pages | True PDF | 17.61 MB
+Link   : http://zavat.pw/ebooks/9798341652750a.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | yoyoloit
+Title  : Mapping Experiences: A Complete Guide to Activating Customer-Centered Collaboration
+Details: English | 2026 | ISBN: 9798341672291 | 379 pages | True PDF | 62.52 MB
+Link   : http://zavat.pw/ebooks/9798341672291a.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | yoyoloit
+Title  : MLOps with Databricks: Machine Learning and GenAI Applications End to End
+Details: English | 2026 | ISBN: 9798341608252 | 387 pages | True PDF | 14.54 MB
+Link   : http://zavat.pw/ebooks/9798341608252A.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | yoyoloit
+Title  : Java in a Nutshell: A Desktop Quick Reference, 9th Edition
+Details: English | 2026 | ISBN: 9798341669543 | 538 pages | True PDF | 5.56 MB
+Link   : http://zavat.pw/ebooks/9798341669543a.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | yoyoloit
+Title  : Building Live Voice Agents: Deploying Real-Time Multimodal AI Systems to Production
+Details: English | 2026 | ISBN: 9798341661127 | 564 pages | True PDF | 22.32 MB
+Link   : http://zavat.pw/ebooks/9798341661127a.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | yoyoloit
+Title  : CompTIA A+ Guide to IT Technical Support, 12th Edition
+Details: English | 2026 | ISBN: 8214409667 | 1252 pages | True PDF | 165.91 MB
+Link   : http://zavat.pw/ebooks/8214409667.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | yoyoloit
+Title  : Biology: The Dynamic Science, 6th Edition
+Details: English | 2026 | ISBN: 821444912X | 1340 pages | True PDF | 480.51 MB
+Link   : http://zavat.pw/ebooks/821444912X.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | yoyoloit
+Title  : Quantitative Methods for Business, 14th edition
+Details: English | 2026 | ISBN: 8214057566 | 850 pages | True PDF | 27.25 MB
+Link   : http://zavat.pw/ebooks/8214057566.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | yoyoloit
+Title  : Microeconomics, 15th Edition
+Details: English | 2026 | ISBN: 8214054842 | 530 pages | True PDF | 22.69 MB
+Link   : http://zavat.pw/ebooks/8214054842.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | yoyoloit
+Title  : An Invitation to Health: Brief Edition, 14th Edition (MindTap Course List)
+Details: English | 2026 | ISBN: 8214448883 | 626 pages | True PDF | 21.97 MB
+Link   : http://zavat.pw/ebooks/8214448883.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | yoyoloit
+Title  : Macroeconomics, 15th Edition
+Details: English | 2026 | ISBN: 8214054737 | 498 pages | True PDF | 21.6 MB
+Link   : http://zavat.pw/ebooks/8214054737.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | yoyoloit
+Title  : Electric Energy: An Introduction, 4th Edition
+Details: English | 2027 | ISBN: 103235383X | 1013 pages | True PDF EPUB | 236.49 MB
+Link   : http://zavat.pw/ebooks/103235383X.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | yoyoloit
+Title  : Mathematical Statistics with Applications, 8th Edition
+Details: English | 2026 | ISBN: 8214013437 | 786 pages | True PDF | 37.54 MB
+Link   : http://zavat.pw/ebooks/8214013437.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | yoyoloit
+Title  : Laboratory Experiments for General, Organic, and Biochemistry (MindTap Course List)
+Details: English | 2026 | ISBN: 1535883871 | 434 pages | True PDF | 37.42 MB
+Link   : http://zavat.pw/ebooks/1535883871.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | hill0
+Title  : Complex Systems, Resilience, and Tipping Points
+Details: English | 2027 | ISBN: 100965568X | 306 Pages | PDF | 7 MB
+Link   : http://zavat.pw/ebooks/100965568X.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | hill0
+Title  : Introductory Circuit Analysis (14th Edition)
+Details: English | 2023 | ISBN: 0137594119 | 1155 Pages | PDF (True) | 52 MB
+Link   : http://zavat.pw/ebooks/0137594119.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | hill0
+Title  : Graph Engineering for Agentic AI Systems
+Details: English | 2026 | ISBN: 9781809208279 | 372 Pages | PDF (True) | 7 MB
+Link   : http://zavat.pw/ebooks/9781809208279.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | hill0
+Title  : Learning OpenCV 5 Computer Vision with Python (4th Edition)
+Details: English | 2026 | ISBN: 9781803230221 | 536 Pages | PDF (True) | 54 MB
+Link   : http://zavat.pw/ebooks/9781803230221f.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | hill0
+Title  : 101 Design Methods (2nd Edition)
+Details: English | 2026 | ISBN: 1394382170 | 525 Pages | EPUB (True) | 69 MB
+Link   : http://zavat.pw/ebooks/1394382170.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | hill0
+Title  : Neural Grids: Artificial Intelligence in Power and Energy Systems
+Details: English | 2027 | ISBN: 1394464835 | 242 Pages | PDF | 64 MB
+Link   : http://zavat.pw/ebooks/1394464835.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | hill0
+Title  : The Unofficial TikTok Cookbook, Volume 2
+Details: English | 2025 | ISBN: 150722432X | 183 Pages | EPUB (True) | 102 MB
+Link   : http://zavat.pw/ebooks/150722432X.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | hill0
+Title  : The I Love Trader Joe's Party Cookbook
+Details: English | 2025 | ISBN: 1646048075 | 350 Pages | EPUB (True) | 25 MB
+Link   : http://zavat.pw/ebooks/1646048075.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | hill0
+Title  : Empire of Deterrence
+Details: English | 2025 | ISBN: 1917516037 | 91 Pages | EPUB (True) | 2 MB
+Link   : http://zavat.pw/ebooks/1917516037.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | hill0
+Title  : The Forever Home
+Details: English | 2025 | ISBN: 0593796934 | 292 Pages | EPUB (True) | 142 MB
+Link   : http://zavat.pw/ebooks/0593796934.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | hill0
+Title  : Indian Food Is Easy
+Details: English | 2025 | ISBN: 0525612424 | 344 Pages | EPUB (True) | 149 MB
+Link   : http://zavat.pw/ebooks/0525612424.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | hill0
+Title  : Advances in Material Science and Applications: Volume 1
+Details: English | 2026 | ISBN: 1009593439 | 629 Pages | PDF | 75 MB
+Link   : http://zavat.pw/ebooks/1009593439.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | hill0
+Title  : Convolutional Neural Networks for Medical Image Processing Applications
+Details: English | 2023 | ISBN: 1032104007 | 335 Pages | EPUB (True) | 17 MB
+Link   : http://zavat.pw/ebooks/1032104007e.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | hill0
+Title  : The Physics of Gas and Vapor Bubbles
+Details: English | 2026 | ISBN: 1009753827 | 612 Pages | PDF | 79 MB
+Link   : http://zavat.pw/ebooks/1009753827.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | hill0
+Title  : Optimization Modelling Using R
+Details: English | 2023 | ISBN: 0367507897 | 319 Pages | EPUB (True) | 21 MB
+Link   : http://zavat.pw/ebooks/0367507897E.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | crazy-slim
+Title  : Corriere dello Sport Stadio - 27 Dicembre 2026
+Details: Italiano | 40 pages | True PDF | 19 MB
+Link   : http://zavat.pw/newspapers/CorrieredelloSportStadio27Dicembre2026-47316.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | crazy-slim
+Title  : Il Tempo - 27 Dicembre 2026
+Details: Italiano | 24 pages | True PDF | 7 MB
+Link   : http://zavat.pw/newspapers/IlTempo27Dicembre2026-90730.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | crazy-slim
+Title  : Chicago Sun-Times - 27 December 2026
+Details: English | 108 pages | True PDF | 134 MB
+Link   : http://zavat.pw/newspapers/ChicagoSunTimes27December2026-48104.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | crazy-slim
+Title  : Sun Journal - 27 December 2026
+Details: English | 68 pages | True PDF | 107 MB
+Link   : http://zavat.pw/newspapers/SunJournal27December2026-95851.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | crazy-slim
+Title  : The Philadelphia Inquirer - December 27, 2026
+Details: English | 96 pages | True PDF | 68 MB
+Link   : http://zavat.pw/newspapers/ThePhiladelphiaInquirerDecember272026-61551.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | crazy-slim
+Title  : Portland Press Herald - 27 December 2026
+Details: English | 54 pages | True PDF | 106 MB
+Link   : http://zavat.pw/newspapers/PortlandPressHerald27December2026-56269.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | crazy-slim
+Title  : The Morning Call Morning Edition - 27 December 2026
+Details: English | 52 pages | True PDF | 37 MB
+Link   : http://zavat.pw/newspapers/TheMorningCallMorningEdition27December2026-79106.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | crazy-slim
+Title  : The Dallas Morning News - December 27, 2026
+Details: English | 77 pages | True PDF | 52 MB
+Link   : http://zavat.pw/newspapers/TheDallasMorningNewsDecember272026-89099.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | crazy-slim
+Title  : Chicago Tribune - 27 December 2026
+Details: English | 78 pages | True PDF | 81 MB
+Link   : http://zavat.pw/newspapers/ChicagoTribune27December2026-67959.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | crazy-slim
+Title  : USA Today - December 27, 2026
+Details: English | 11 pages | True PDF | 4 MB
+Link   : http://zavat.pw/newspapers/USATodayDecember272026-27159.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | crazy-slim
+Title  : Sun Sentinel - 27 December 2026
+Details: English | 88 pages | True PDF | 70 MB
+Link   : http://zavat.pw/newspapers/SunSentinel27December2026-38682.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | crazy-slim
+Title  : The Courier-News - 27 December 2026
+Details: English | 24 pages | True PDF | 20 MB
+Link   : http://zavat.pw/newspapers/TheCourierNews27December2026-26079.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | crazy-slim
+Title  : Orlando Sentinel - 27 December 2026
+Details: English | 68 pages | True PDF | 57 MB
+Link   : http://zavat.pw/newspapers/OrlandoSentinel27December2026-30323.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | crazy-slim
+Title  : The Beacon-News - 27 December 2026
+Details: English | 24 pages | True PDF | 20 MB
+Link   : http://zavat.pw/newspapers/TheBeaconNews27December2026-27238.html
+
+================================================================================
+2026-12-27 13:12:59 (Asia/Tehran) | crazy-slim
+Title  : Daily Press - 27 December 2026
+Details: English | 54 pages | True PDF | 43 MB
+Link   : http://zavat.pw/newspapers/DailyPress27December2026-63426.html
+
+================================================================================
 2026-12-27 06:12:09 (Asia/Tehran) | yoyoloit
 Title  : Cybersecurity for HR Systems: Technical Architectures, Threats, and Defenses
 Details: English | 2026 | ISBN: 1394449399 | 284 pages | True PDF | 3.77 MB
