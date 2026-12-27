@@ -1,9 +1,27 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-26T15:37:22Z_
+_آخرین به‌روزرسانی: 2026-12-27T15:59:36Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-27 13:56:11 (UTC)  
+  **مدت:** حدود 5.8 دقیقه  
+  **عنوان:** [SolidCraft Exercise #3 for beginners (Loft)](https://www.youtube.com/watch?v=hQdOmSQ7sE4)  
+  ![](https://i.ytimg.com/vi/hQdOmSQ7sE4/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-27 03:30:38 (UTC)  
+  **مدت:** حدود 13.5 دقیقه  
+  **عنوان:** [SolidCraft Exercise #2 for beginners (Extrude join, Extrude cut,Rib)](https://www.youtube.com/watch?v=kjc56vptlfY)  
+  ![](https://i.ytimg.com/vi/kjc56vptlfY/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-26 15:39:20 (UTC)  
+  **مدت:** حدود 26.8 دقیقه  
+  **عنوان:** [SolidCraft Exercise #1 for beginners (Extrude, Revolve, Hole, Mirror, Combine-add)](https://www.youtube.com/watch?v=Pzi4BRvRq2U)  
+  ![](https://i.ytimg.com/vi/Pzi4BRvRq2U/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-25 13:14:10 (UTC)  
@@ -8986,21 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-26T15:37:22Z_
   **مدت:** حدود 12.0 دقیقه  
   **عنوان:** [Solidworks tutorial | Design of Self tapping Screw in Solidworks](https://www.youtube.com/watch?v=YW0syte1yZU)  
   ![](https://i.ytimg.com/vi/YW0syte1yZU/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-08-30 20:11:09 (UTC)  
-  **مدت:** حدود 7.1 دقیقه  
-  **عنوان:** [Mivi Thunderbeats Bluetooth Earphone unboxing](https://www.youtube.com/watch?v=QSsD9H0r7E4)  
-  ![](https://i.ytimg.com/vi/QSsD9H0r7E4/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-08-29 04:40:39 (UTC)  
-  **مدت:** حدود 37.1 دقیقه  
-  **عنوان:** [Solidworks tutorial | Design of intermittent mechanism in Solidworks](https://www.youtube.com/watch?v=BJaQA0GSfEw)  
-  ![](https://i.ytimg.com/vi/BJaQA0GSfEw/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-08-24 20:50:22 (UTC)  
-  **مدت:** حدود 13.3 دقیقه  
-  **عنوان:** [Solidworks tutorial | Design of Spur gear with Solidworks toolbox](https://www.youtube.com/watch?v=xey6WL873-E)  
-  ![](https://i.ytimg.com/vi/xey6WL873-E/hqdefault.jpg)

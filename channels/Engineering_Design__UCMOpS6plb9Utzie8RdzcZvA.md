@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-26T15:37:22Z_
+_آخرین به‌روزرسانی: 2026-12-27T15:59:36Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-27 07:29:28 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Can You Read This Micrometer? 😱 | Micrometer Reading Challenge | Mechanical Engineering Quiz](https://www.youtube.com/watch?v=5eDkBPQN9mM)  
+  ![](https://i.ytimg.com/vi/5eDkBPQN9mM/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-26 10:11:51 (UTC)  
@@ -26,7 +32,7 @@ _آخرین به‌روزرسانی: 2026-12-26T15:37:22Z_
 
 - **تاریخ انتشار:** 2026-12-25 03:04:41 (UTC)  
   **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [5 Welding Symbols Every Fabricator Must Know | ISO 2553 Guide](https://www.youtube.com/watch?v=oBE_ydbnfKs)  
+  **عنوان:** [The 5 Welding Symbols You Can't Afford to Ignore](https://www.youtube.com/watch?v=oBE_ydbnfKs)  
   ![](https://i.ytimg.com/vi/oBE_ydbnfKs/hqdefault.jpg)
 
 
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-26T15:37:22Z_
   **مدت:** حدود 8.7 دقیقه  
   **عنوان:** [How to Model This Flange Housing in SolidWorks](https://www.youtube.com/watch?v=Hv2PZcRMuZ0)  
   ![](https://i.ytimg.com/vi/Hv2PZcRMuZ0/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-09-11 11:40:28 (UTC)  
-  **مدت:** حدود 8.7 دقیقه  
-  **عنوان:** [✅SolidWorks Weldment Tutorial | How to Model a Welded Frame Structure (Step-by-Step)](https://www.youtube.com/watch?v=jMv2TytcabU)  
-  ![](https://i.ytimg.com/vi/jMv2TytcabU/hqdefault.jpg)
