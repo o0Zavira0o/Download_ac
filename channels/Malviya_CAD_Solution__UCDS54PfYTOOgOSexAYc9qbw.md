@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Malviya CAD Solution
 
-_آخرین به‌روزرسانی: 2026-12-27T15:59:36Z_
+_آخرین به‌روزرسانی: 2026-12-28T19:56:41Z_
 
 
 **لینک استاندارد کانال:** [Malviya CAD Solution](https://www.youtube.com/channel/UCDS54PfYTOOgOSexAYc9qbw)  
+
+
+- **تاریخ انتشار:** 2026-12-28 15:15:35 (UTC)  
+  **مدت:** حدود 8.9 دقیقه  
+  **عنوان:** [Design of slider cube in solidworks | Loft cut feature](https://www.youtube.com/watch?v=zVpY6jo1NyQ)  
+  ![](https://i.ytimg.com/vi/zVpY6jo1NyQ/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-28 04:13:29 (UTC)  
+  **مدت:** حدود 1.0 دقیقه  
+  **عنوان:** [How to use jog line tool in solidworks 😀 #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=FZ0VI6ye0rs)  
+  ![](https://i.ytimg.com/vi/FZ0VI6ye0rs/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-22 03:16:27 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-27T15:59:36Z_
   **مدت:** حدود 11.2 دقیقه  
   **عنوان:** [Design of rectangle type cyclone in solidworks | Solidworks sheetmetal tutorial](https://www.youtube.com/watch?v=zv-jLUSVznY)  
   ![](https://i.ytimg.com/vi/zv-jLUSVznY/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-01-12 04:56:45 (UTC)  
-  **مدت:** حدود 3.0 دقیقه  
-  **عنوان:** [Advance Bottle thread in solidworks 😀 #shorts #ytshorts #cad #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=0Cg38pmT9gw)  
-  ![](https://i.ytimg.com/vi/0Cg38pmT9gw/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-01-10 03:00:50 (UTC)  
-  **مدت:** حدود 6.0 دقیقه  
-  **عنوان:** [Solidworks 3d Sketch Advanced modelling 2025 | Loft feature | Swept feature](https://www.youtube.com/watch?v=Sq3lt_ntESc)  
-  ![](https://i.ytimg.com/vi/Sq3lt_ntESc/hqdefault.jpg)

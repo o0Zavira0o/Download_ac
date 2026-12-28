@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-27T15:59:36Z_
+_آخرین به‌روزرسانی: 2026-12-28T19:56:41Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-28 07:50:05 (UTC)  
+  **مدت:** حدود 1.2 دقیقه  
+  **عنوان:** [Lieblingsmomente 2026](https://www.youtube.com/watch?v=H6vcnaHt9BA)  
+  ![](https://i.ytimg.com/vi/H6vcnaHt9BA/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-27 18:00:08 (UTC)  
+  **مدت:** حدود 18.2 دقیقه  
+  **عنوان:** [7 Tips to Learn German in 2027](https://www.youtube.com/watch?v=35ZuF9uAorg)  
+  ![](https://i.ytimg.com/vi/35ZuF9uAorg/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-23 18:00:25 (UTC)  
@@ -9592,15 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-27T15:59:36Z_
   **مدت:** حدود 12.7 دقیقه  
   **عنوان:** [What do Vietnamese people think about Germany? | Easy German 230](https://www.youtube.com/watch?v=cM47_uw5DK8)  
   ![](https://i.ytimg.com/vi/cM47_uw5DK8/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2018-01-31 18:43:23 (UTC)  
-  **مدت:** حدود 4.1 دقیقه  
-  **عنوان:** [Hoch, höher am höchsten! (German Comparative)](https://www.youtube.com/watch?v=8QTb4is_fKw)  
-  ![](https://i.ytimg.com/vi/8QTb4is_fKw/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2018-01-28 17:01:35 (UTC)  
-  **مدت:** حدود 10.9 دقیقه  
-  **عنوان:** [Why is Easy German not easy? | Easy German in Vietnam - Cari antwortet (48) (without subs)](https://www.youtube.com/watch?v=b6rEr62SMeM)  
-  ![](https://i.ytimg.com/vi/b6rEr62SMeM/hqdefault.jpg)

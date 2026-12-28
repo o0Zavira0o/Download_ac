@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-27T15:59:36Z_
+_آخرین به‌روزرسانی: 2026-12-28T19:56:41Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-28 14:30:17 (UTC)  
+  **مدت:** حدود 8.9 دقیقه  
+  **عنوان:** [SolidCraft Exercise #5 for beginners (Sweep and Thread)](https://www.youtube.com/watch?v=ciZBSDAyEsc)  
+  ![](https://i.ytimg.com/vi/ciZBSDAyEsc/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-28 03:30:32 (UTC)  
+  **مدت:** حدود 20.4 دقیقه  
+  **عنوان:** [SolidCraft Exercise #4 for beginners (Tapped Hole, Rib)](https://www.youtube.com/watch?v=gARl-MdMUME)  
+  ![](https://i.ytimg.com/vi/gARl-MdMUME/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-27 13:56:11 (UTC)  
@@ -8992,15 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-27T15:59:36Z_
   **مدت:** حدود 2.4 دقیقه  
   **عنوان:** [How to Hide Sketch Relations (Green Signs) in Solidworks](https://www.youtube.com/watch?v=UTgUSDWT5Fo)  
   ![](https://i.ytimg.com/vi/UTgUSDWT5Fo/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-09-08 15:52:51 (UTC)  
-  **مدت:** حدود 36.3 دقیقه  
-  **عنوان:** [Solidworks tutorial | Design of Turn Buckle in Solidworks](https://www.youtube.com/watch?v=0SErTSYm_tA)  
-  ![](https://i.ytimg.com/vi/0SErTSYm_tA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-09-07 03:28:14 (UTC)  
-  **مدت:** حدود 12.0 دقیقه  
-  **عنوان:** [Solidworks tutorial | Design of Self tapping Screw in Solidworks](https://www.youtube.com/watch?v=YW0syte1yZU)  
-  ![](https://i.ytimg.com/vi/YW0syte1yZU/hqdefault.jpg)

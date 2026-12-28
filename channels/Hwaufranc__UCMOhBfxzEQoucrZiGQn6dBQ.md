@@ -1,6 +1,6 @@
 # آرشیو ویدیوهای کانال Hwaufranc
 
-_آخرین به‌روزرسانی: 2026-12-27T15:59:36Z_
+_آخرین به‌روزرسانی: 2026-12-28T19:56:41Z_
 
 
 **لینک استاندارد کانال:** [Hwaufranc](https://www.youtube.com/channel/UCMOhBfxzEQoucrZiGQn6dBQ)  
@@ -8,9 +8,15 @@ _آخرین به‌روزرسانی: 2026-12-27T15:59:36Z_
 **آدرسی که به بات دادی:** https://www.youtube.com/@hwaufranc  
 
 
+- **تاریخ انتشار:** 2026-12-28 13:00:28 (UTC)  
+  **مدت:** حدود 0.6 دقیقه  
+  **عنوان:** [빛나는 탑로더 꾸미기✨️ ASMR Toploader DIY #asmr #toploader](https://www.youtube.com/watch?v=JXO3dC8UyJ8)  
+  ![](https://i.ytimg.com/vi/JXO3dC8UyJ8/hqdefault.jpg)
+
+
 - **تاریخ انتشار:** 2026-12-27 15:15:27 (UTC)  
   **مدت:** حدود 15.1 دقیقه  
-  **عنوان:** [다꾸 ASMR 즐겁고 편안한 콜라주 다이어리 꾸미고 일기쓰기 🔔 Journaling Scrapbooking コラージュ](https://www.youtube.com/watch?v=SmlkAvuJm0s)  
+  **عنوان:** [다꾸 ASMR 즐거운 패스포트 콜라주 다이어리 꾸미고 일기쓰기 🔔 Journaling Scrapbooking コラージュ](https://www.youtube.com/watch?v=SmlkAvuJm0s)  
   ![](https://i.ytimg.com/vi/SmlkAvuJm0s/hqdefault.jpg)
 
 
@@ -5400,9 +5406,3 @@ _آخرین به‌روزرسانی: 2026-12-27T15:59:36Z_
   **مدت:** حدود 1.0 دقیقه  
   **عنوان:** [Scrapbooking asmr #shorts #fairytales](https://www.youtube.com/watch?v=ryLegt7jSg4)  
   ![](https://i.ytimg.com/vi/ryLegt7jSg4/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-09-10 12:05:00 (UTC)  
-  **مدت:** حدود 11.6 دقیقه  
-  **عنوان:** [ASMR Journaling 🌌 Satisfying Journal Compilation 빈티지 다꾸 쇼츠 모아보기 scrapbooking | hwaufranc](https://www.youtube.com/watch?v=mGBBhx1uVqE)  
-  ![](https://i.ytimg.com/vi/mGBBhx1uVqE/hqdefault.jpg)

@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-27T15:59:36Z_
+_آخرین به‌روزرسانی: 2026-12-28T19:56:41Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-28 11:41:45 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Can You Read This Micrometer? 🤔 | 98% Get It Wrong! 🔥 #shorts](https://www.youtube.com/watch?v=IiEgWWaiGps)  
+  ![](https://i.ytimg.com/vi/IiEgWWaiGps/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-28 02:33:07 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Strength of Materials Quiz! | 100 kN Load on 50x50 mm | Can You Solve This? 😱](https://www.youtube.com/watch?v=fJ10lMCBfOY)  
+  ![](https://i.ytimg.com/vi/fJ10lMCBfOY/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-27 07:29:28 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-27T15:59:36Z_
   **مدت:** حدود 10.9 دقیقه  
   **عنوان:** [SolidWorks Sheet Metal Tutorial: Learn the Basics in 10 Minutes!](https://www.youtube.com/watch?v=2lZJy5g_Znw)  
   ![](https://i.ytimg.com/vi/2lZJy5g_Znw/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-09-15 05:28:47 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [✅CAD vs LEGO: Which design wins? 🤔#shorts #3dmodeling #lego](https://www.youtube.com/watch?v=SfB0Ub99aLI)  
-  ![](https://i.ytimg.com/vi/SfB0Ub99aLI/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-09-12 12:14:37 (UTC)  
-  **مدت:** حدود 8.7 دقیقه  
-  **عنوان:** [How to Model This Flange Housing in SolidWorks](https://www.youtube.com/watch?v=Hv2PZcRMuZ0)  
-  ![](https://i.ytimg.com/vi/Hv2PZcRMuZ0/hqdefault.jpg)
