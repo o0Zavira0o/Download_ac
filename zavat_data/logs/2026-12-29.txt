@@ -1,4 +1,274 @@
 ================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | yoyoloit
+Title  : Architecting Multi-Agent Systems: Design Patterns, Evaluation, and Production Practices for Enterprise Agentic Workflows
+Details: English | 2027 | ISBN: 1808089332 | 606 pages | True PDF | 55.38 MB
+Link   : http://zavat.pw/ebooks/1808089332a.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | yoyoloit
+Title  : Mastering Microsoft Defender XDR: Implement, operate, and optimise Defender XDR for threat protection
+Details: English | 2027 | ISBN: 1836643659 | 682 pages | True PDF | 65.99 MB
+Link   : http://zavat.pw/ebooks/1836643659a.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | yoyoloit
+Title  : Clean Code in Rust: Write idiomatic, maintainable, and scalable Rust code with practical clean code principles
+Details: English | 2027 | ISBN: 1835880436 | 526 pages | True PDF EPUB | 59.03 MB
+Link   : http://zavat.pw/ebooks/1835880436.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | yoyoloit
+Title  : Statistical Data Analysis Using R: A Practical Introduction
+Details: English | 2027 | ISBN: 1041307713 | 306 pages | True PDF EPUB | 29.65 MB
+Link   : http://zavat.pw/ebooks/1041307713.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | yoyoloit
+Title  : Agentic Coding with GitHub Copilot: Build and review full-stack .NET apps with Aspire, custom agents, reusable skills, and MCP
+Details: English | 2027 | ISBN: 1808822579 | 292 pages | True PDF EPUB | 28.68 MB
+Link   : http://zavat.pw/ebooks/1808822579.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | yoyoloit
+Title  : AWS Certified Machine Learning Engineer - Associate Study Guide: Pass the MLA-C02 exam with hands-on labs, case studies
+Details: English | 2027 | ISBN: 1807303551 | 522 pages | True PDF EPUB | 68.71 MB
+Link   : http://zavat.pw/ebooks/1807303551.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | yoyoloit
+Title  : Developing High-Frequency Trading Systems: Learn how to implement high-frequency trading from scratch with C++, Java, Python
+Details: English | 2027 | ISBN: 1806114119 | 366 pages | True PDF EPUB | 30.79 MB
+Link   : http://zavat.pw/ebooks/1806114119.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | yoyoloit
+Title  : An Illustrated Guide to AI Agents : Concepts and Code for Building Agents with LLMs, Tools, and Memory
+Details: English | 2026 | ISBN: 9798341662698 | 451 pages | True PDF | 27.43 MB
+Link   : http://zavat.pw/ebooks/9798341662698a.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | yoyoloit
+Title  : Building Agentic Solutions with Microsoft Foundry: Patterns, Workflows, and Best Practices for Intelligent Agents
+Details: English | 2026 | ISBN: 9798341673328 | 260 pages | True PDF | 24.9 MB
+Link   : http://zavat.pw/ebooks/9798341673328.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | yoyoloit
+Title  : RAG-Ready Patterns for Data Platforms: Making Systems Ready for Grounded Generative AI
+Details: English | 2026 | ISBN: 979-8341670846 | 363 pages | True/Retail PDF EPUB | 10.34 MB
+Link   : http://zavat.pw/ebooks/9798341670846.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | yoyoloit
+Title  : A Day in the Life of a Senior Leader: Navigating Time, People, and Purpose
+Details: English | 2026 | ISBN: 1098162935 | 242 pages | True PDF | 2.05 MB
+Link   : http://zavat.pw/ebooks/1098162935a.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | yoyoloit
+Title  : Databricks Certified Generative AI Engineer Associate Study Guide: Generative AI with Databricks
+Details: English | 2026 | ISBN: 9798341623453 | 373 pages | True PDF | 4.64 MB
+Link   : http://zavat.pw/ebooks/9798341623453a.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | yoyoloit
+Title  : Tube Amplifier Circuits: From SRPP and Mu-Follower to OTL Designs
+Details: English | 2026 | ISBN: 9783895767333 | 369 pages | True PDF | 13.16 MB
+Link   : http://zavat.pw/ebooks/9783895767333.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | yoyoloit
+Title  : Data Engineering for Multimodal AI: Architecting Scalable Systems for Next-Generation AI Applications
+Details: English | 2026 | ISBN: 1098190785 | 549 pages | True PDF | 17.89 MB
+Link   : http://zavat.pw/ebooks/1098190785a.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | yoyoloit
+Title  : AI Agents: The Definitive Guide: Design, Deployment, and Evaluation for Production
+Details: English | 2026 | ISBN: 9798341666931 | 379 pages | True PDF | 7.47 MB
+Link   : http://zavat.pw/ebooks/9798341666931a.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | hill0
+Title  : Building Agentic AI
+Details: English | 2026 | ISBN: 0135489687 | 238 Pages | AZW3 | 63 MB
+Link   : http://zavat.pw/ebooks/0135489687.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | hill0
+Title  : Agentic AI: The Insights You Need from Harvard Business Review
+Details: English | 2027 | ASIN: B0H6HS8RRB | 84 Pages | AZW3 MOBI | 1.1 MB
+Link   : http://zavat.pw/ebooks/B0H6HS8RRBM.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | hill0
+Title  : Rag with Python Cookbook
+Details: English | 2026 | ASIN: B0FTTFFNVF | 411 Pages | AZW3 | 17 MB
+Link   : http://zavat.pw/ebooks/B0FTTFFNVFM.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | hill0
+Title  : Denby and District in the First and Second World Wars
+Details: English | 2022 | ISBN: 1399099639 | 304 Pages | EPUB (True) | 12 MB
+Link   : http://zavat.pw/ebooks/1399099639.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | hill0
+Title  : The Fundamental Bodies of Stoic Physics
+Details: English | 2027 | ISBN: 1009619896 | 301 Pages | PDF | 3 MB
+Link   : http://zavat.pw/ebooks/1009619896.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | hill0
+Title  : The Fermionic Mind: A Thermodynamic Approach to Consciousness, Evolution, and the Cosmos
+Details: English | 2027 | ISBN: 3111634469 | 357 Pages | EPUB (True) | 3 MB
+Link   : http://zavat.pw/ebooks/3111634469.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | hill0
+Title  : Head First AI Agent Skills : un court métrage numérique
+Details: Français | 2027 | ISBN: 0642572518011 | 63 Pages | True EPUB | 26 MB
+Link   : http://zavat.pw/ebooks/0642572518011.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | hill0
+Title  : 2026-2027 Basic and Clinical Science Course, Section 3: Clinical Optics and Vision Rehabilitation
+Details: English | 2026 | ISBN: 1681049732 | 401 Pages | PDF (True) | 69 MB
+Link   : http://zavat.pw/ebooks/1681049732.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | hill0
+Title  : Agricultural Supply Chain Using Federated Learning
+Details: English | 2026 | ISBN: 1394461267 | 464 Pages | EPUB (True) | 19 MB
+Link   : http://zavat.pw/ebooks/1394461267E.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | hill0
+Title  : Hitler's Heavy Tiger Tank Battalions 1942–1945
+Details: English | 2020 | ISBN: 1526747871 | 168 Pages | EPUB | 145 MB
+Link   : http://zavat.pw/ebooks/1526747871E.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | hill0
+Title  : Garden to Table
+Details: English | 2018 | ISBN: 1681883600 | 145 Pages | PDF (True) | 50 MB
+Link   : http://zavat.pw/ebooks/1681883600.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | hill0
+Title  : Physiology of Purpose
+Details: English | 2025 | ISBN: 1960346814 | 255 Pages | EPUB (True) | 5 MB
+Link   : http://zavat.pw/ebooks/1960346814.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | hill0
+Title  : SEO & AI
+Details: Italiano | 2026 | ISBN: 885033964X | 378 Pages | PDF | 9 MB
+Link   : http://zavat.pw/ebooks/885033964XP.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | hill0
+Title  : Architettura dell'informazione. Guida alla trovabilità, dagli oggetti quotidiani al web
+Details: Italiano | 2008 | ISBN: 8850326688 | 195 Pages | EPUB | 3.5 MB
+Link   : http://zavat.pw/ebooks/8850326688.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | hill0
+Title  : Aging of Industrial Polymers 2: Durability of Industrial Polymers
+Details: English | 2026 | ISBN: 1789451906 | 435 Pages | EPUB (True) | 27 MB
+Link   : http://zavat.pw/ebooks/1789451906E.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | crazy-slim
+Title  : Literary Review of Canada - January-February 2027
+Details: English | 48 pages | True PDF | 20 MB
+Link   : http://zavat.pw/magazines/LiteraryReviewofCanadaJanuaryFebruary2027-09038.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | crazy-slim
+Title  : Hemmets Veckotidning - 7 Januari 2027
+Details: Svenska | 120 pages | True PDF | 113 MB
+Link   : http://zavat.pw/magazines/HemmetsVeckotidning7Januari2027-11184.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | crazy-slim
+Title  : TV Times - 2 January 2027
+Details: English | 116 pages | True PDF | 110 MB
+Link   : http://zavat.pw/magazines/TVTimes2January2027-42058.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | crazy-slim
+Title  : Auto Bild España - Enero 2027
+Details: Español | 100 pages | True PDF | 59 MB
+Link   : http://zavat.pw/magazines/AutoBildEspanaEnero2027-82650.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | crazy-slim
+Title  : Firearms News - January 2027
+Details: English | 100 pages | True PDF | 95 MB
+Link   : http://zavat.pw/magazines/FirearmsNewsJanuary2027-90574.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | crazy-slim
+Title  : Labores - 1 Enero 2027
+Details: Español | 116 pages | True PDF | 58 MB
+Link   : http://zavat.pw/magazines/Labores1Enero2027-45350.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | crazy-slim
+Title  : Motorcyclist (モーターサイクリスト) - 2026年12月29日
+Details: 日本語 | 110 pages | PDF | 57 MB
+Link   : http://zavat.pw/magazines/Motorcyclistmotasaikurisuto2026Nian12Yue29Ri-60670.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | crazy-slim
+Title  : VertdeVin Magazine - Winter 2026-2027
+Details: English | 124 pages | True PDF | 62 MB
+Link   : http://zavat.pw/magazines/VertdeVinMagazineWinter20262027-95868.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | crazy-slim
+Title  : Concealment - Issue 54 2026
+Details: English | 102 pages | True PDF | 58 MB
+Link   : http://zavat.pw/magazines/ConcealmentIssue542026-42620.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | crazy-slim
+Title  : Lens Magazine - December 2026
+Details: English | 162 pages | True PDF | 77 MB
+Link   : http://zavat.pw/magazines/LensMagazineDecember2026-98702.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | crazy-slim
+Title  : Boat International US Edition - January 2027
+Details: English | 156 pages | True PDF | 64 MB
+Link   : http://zavat.pw/magazines/BoatInternationalUSEditionJanuary2027-56244.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | crazy-slim
+Title  : PC Gamer USA - February 2027
+Details: English | 116 pages | True PDF | 55 MB
+Link   : http://zavat.pw/magazines/PCGamerUSAFebruary2027-07829.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | crazy-slim
+Title  : The Trapper - January 2027
+Details: English | 56 pages | True PDF | 33 MB
+Link   : http://zavat.pw/magazines/TheTrapperJanuary2027-54686.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | crazy-slim
+Title  : Astrologia - 29 Dezembro 2026
+Details: Portuguese | 32 pages | True PDF | 18 MB
+Link   : http://zavat.pw/magazines/Astrologia29Dezembro2026-75138.html
+
+================================================================================
+2026-12-29 21:43:09 (Asia/Tehran) | crazy-slim
+Title  : Old Cars Weekly - February 1, 2027
+Details: English | 132 pages | True PDF | 40 MB
+Link   : http://zavat.pw/magazines/OldCarsWeeklyFebruary12027-27860.html
+
+================================================================================
 2026-12-29 13:49:05 (Asia/Tehran) | yoyoloit
 Title  : Answer Engine Optimization : A Field Guide for Navigating AI-Driven Search and Discovery
 Details: English | 2026 | ISBN: 9798341672550 | 292 pages | True PDF | 8.3 MB
