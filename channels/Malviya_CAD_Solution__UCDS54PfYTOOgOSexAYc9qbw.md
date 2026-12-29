@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Malviya CAD Solution
 
-_آخرین به‌روزرسانی: 2026-12-28T19:56:41Z_
+_آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
 
 
 **لینک استاندارد کانال:** [Malviya CAD Solution](https://www.youtube.com/channel/UCDS54PfYTOOgOSexAYc9qbw)  
+
+
+- **تاریخ انتشار:** 2026-12-29 04:44:59 (UTC)  
+  **مدت:** حدود 0.8 دقیقه  
+  **عنوان:** [K factor solidworks sheetmetal explanation #shorts #ytshorts #malviyacadsolution #solidworks](https://www.youtube.com/watch?v=GHEIbrExUQs)  
+  ![](https://i.ytimg.com/vi/GHEIbrExUQs/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-28 15:15:35 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-28T19:56:41Z_
   **مدت:** حدود 1.1 دقیقه  
   **عنوان:** [Solidworks sheetmetal insert Bend 😀 #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=YjI5yrM4uCE)  
   ![](https://i.ytimg.com/vi/YjI5yrM4uCE/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-01-13 02:58:12 (UTC)  
-  **مدت:** حدود 11.2 دقیقه  
-  **عنوان:** [Design of rectangle type cyclone in solidworks | Solidworks sheetmetal tutorial](https://www.youtube.com/watch?v=zv-jLUSVznY)  
-  ![](https://i.ytimg.com/vi/zv-jLUSVznY/hqdefault.jpg)

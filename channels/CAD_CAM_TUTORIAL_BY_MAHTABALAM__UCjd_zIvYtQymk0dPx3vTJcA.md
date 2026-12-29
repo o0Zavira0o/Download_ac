@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-28T19:56:41Z_
+_آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-29 14:42:35 (UTC)  
+  **مدت:** حدود 17.1 دقیقه  
+  **عنوان:** [SolidCraft Exercise #6 (Rib, Circular Pattern, Plane)](https://www.youtube.com/watch?v=iPipW2H2vPc)  
+  ![](https://i.ytimg.com/vi/iPipW2H2vPc/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-29 03:30:04 (UTC)  
+  **مدت:** حدود 7.1 دقیقه  
+  **عنوان:** [SolidCraft tutorial-Hole Feature (Simple, Counterbore, Countersink, Tapped Hole)](https://www.youtube.com/watch?v=NlgVFFB9gc0)  
+  ![](https://i.ytimg.com/vi/NlgVFFB9gc0/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-28 14:30:17 (UTC)  
@@ -8992,15 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-28T19:56:41Z_
   **مدت:** حدود 15.7 دقیقه  
   **عنوان:** [Solidworks tutorial | Design of Fidget Spinner (2 lobes) in Solidworks](https://www.youtube.com/watch?v=d_1uU4DedQ8)  
   ![](https://i.ytimg.com/vi/d_1uU4DedQ8/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-09-10 22:04:19 (UTC)  
-  **مدت:** حدود 30.3 دقیقه  
-  **عنوان:** [Solidworks tutorial | Design of Fidget Spinner in Solidworks](https://www.youtube.com/watch?v=oSgmQ6JcKZk)  
-  ![](https://i.ytimg.com/vi/oSgmQ6JcKZk/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-09-09 09:30:01 (UTC)  
-  **مدت:** حدود 2.4 دقیقه  
-  **عنوان:** [How to Hide Sketch Relations (Green Signs) in Solidworks](https://www.youtube.com/watch?v=UTgUSDWT5Fo)  
-  ![](https://i.ytimg.com/vi/UTgUSDWT5Fo/hqdefault.jpg)

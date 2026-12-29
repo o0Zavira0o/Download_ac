@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-28T19:56:41Z_
+_آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-29 04:43:50 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Which Bracket Can Hold the MAXIMUM Load? 🤔 A vs B vs C vs D vs E vs F | Engineering Challenge](https://www.youtube.com/watch?v=2xTBGZUIAoE)  
+  ![](https://i.ytimg.com/vi/2xTBGZUIAoE/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-28 11:41:45 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-28T19:56:41Z_
   **مدت:** حدود 0.1 دقیقه  
   **عنوان:** [✅How Hand-Cranked Grinders Actually Work Inside! 🤯](https://www.youtube.com/watch?v=6l24n-jXm0I)  
   ![](https://i.ytimg.com/vi/6l24n-jXm0I/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-09-16 06:35:25 (UTC)  
-  **مدت:** حدود 10.9 دقیقه  
-  **عنوان:** [SolidWorks Sheet Metal Tutorial: Learn the Basics in 10 Minutes!](https://www.youtube.com/watch?v=2lZJy5g_Znw)  
-  ![](https://i.ytimg.com/vi/2lZJy5g_Znw/hqdefault.jpg)
