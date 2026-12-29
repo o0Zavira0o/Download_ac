@@ -1,6 +1,22 @@
-# Last Run: 2026-12-29 17:51 UTC
+# Last Run: 2026-12-29 23:14 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] Trump’s Cuba Strike Raises Taiwan Fears
+Published: 2026-12-29T21:26:26+00:00
+Link: https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china/
+---
+[Foreign_Policy] What Trump’s Cuba Attack Means for 2027
+Published: 2026-12-29T19:45:16+00:00
+Link: https://foreignpolicy.com/2026/12/29/us-cuba-strike-trump-security-latin-america-top-stories-2027/
+---
+[Foreign_Affairs] How to Lose Latin America
+Published: 2026-12-29T19:08:00+00:00
+Link: https://www.foreignaffairs.com/cuba/how-lose-latin-america
+---
+[Foreign_Policy] Republicans Will Pay a Price for Trump’s Legacy Obsession
+Published: 2026-12-29T18:12:38+00:00
+Link: https://foreignpolicy.com/2026/12/29/trump-united-states-cuba-strike-drones-rubio-vance-republicans/
+---
 [Foreign_Policy] 4 Predictions for China in 2027
 Published: 2026-12-29T15:27:39+00:00
 Link: https://foreignpolicy.com/2026/12/29/china-predictions-2027-party-congress-ai-trump-taiwan-invasion/
@@ -57,6 +73,54 @@ Link: https://foreignpolicy.com/2026/12/28/stats-war-conflict-myanmar-genocide-d
 Published: 2026-12-28T11:00:36+00:00
 Link: https://foreignpolicy.com/2026/12/28/russia-ukraine-hybrid-war-changes-europe-us-influence/
 ---
+[New_Yorker_Magazine] Meet David Sedaris, Tics and All
+Published: 2026-12-28T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/meet-david-sedaris-tics-and-all
+---
+[New_Yorker_Magazine] Is Congress as Broken as We Think?
+Published: 2026-12-28T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/is-congress-as-broken-as-we-think
+---
+[New_Yorker_Magazine] Jorma Kaukonen Keeps His Eyes on the Prize
+Published: 2026-12-28T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/jorma-kaukonen-keeps-his-eyes-on-the-prize
+---
+[New_Yorker_Magazine] Briefly Noted
+Published: 2026-12-28T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/death-of-an-ordinary-man-arendal-on-thin-ice-the-convert
+---
+[New_Yorker_Magazine] An Originalist Says the Supreme Court Gets Religion Wrong
+Published: 2026-12-28T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/the-free-exercise-clause-and-the-rights-of-conscience-donald-drakeman-book-review
+---
+[New_Yorker_Magazine] Is Michael Burry Right About the A.I. Boom?
+Published: 2026-12-28T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/is-michael-burry-right-about-the-ai-boom
+---
+[New_Yorker_Magazine] Letters from Our Readers
+Published: 2026-12-28T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/letters-from-the-january-4-and-11-2027-issue
+---
+[New_Yorker_Magazine] Most Likely to . . . Be from Brooklyn
+Published: 2026-12-28T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/most-likely-to-be-from-brooklyn
+---
+[New_Yorker_Magazine] New York Astrology
+Published: 2026-12-28T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/new-york-astrology
+---
+[New_Yorker_Magazine] Problem-Solving
+Published: 2026-12-28T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/problem-solving
+---
+[New_Yorker_Magazine] A New Year’s Day Inferno in the Swiss Mountains
+Published: 2026-12-28T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/a-new-years-day-inferno-in-the-swiss-mountains
+---
+[New_Yorker_Magazine] “My Eliot,” Reviewed
+Published: 2026-12-28T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/my-eliot-donald-antrim-book-review
+---
 [Foreign_Affairs] A Truth Commission for Trump’s Foreign Policy
 Published: 2026-12-28T09:00:00+00:00
 Link: https://www.foreignaffairs.com/united-states/truth-commission-trumps-foreign-policy
@@ -64,4 +128,20 @@ Link: https://www.foreignaffairs.com/united-states/truth-commission-trumps-forei
 [Foreign_Affairs] America’s Untapped Advantage in Africa
 Published: 2026-12-28T09:00:00+00:00
 Link: https://www.foreignaffairs.com/china/americas-untapped-advantage-africa
+---
+[New_Yorker_Magazine] What the Word of the Year Says About Us
+Published: 2026-12-27T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/what-the-word-of-the-year-says-about-us
+---
+[New_Yorker_Magazine] “Less,” by Peter Sirr
+Published: 2026-12-27T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/less-peter-sirr-poem
+---
+[New_Yorker_Magazine] “Venetian vedute,” by Robin Robertson
+Published: 2026-12-27T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/venetian-vedute-robin-robertson-poem
+---
+[New_Yorker_Magazine] “The Calcutta Affair,” by Taymour Soomro
+Published: 2026-12-27T11:00:00+00:00
+Link: https://www.newyorker.com/magazine/2027/01/04/the-calcutta-affair-fiction-taymour-soomro
 ---
