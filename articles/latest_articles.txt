@@ -1,6 +1,30 @@
-# Last Run: 2026-12-29 09:13 UTC
+# Last Run: 2026-12-29 17:51 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] 4 Predictions for China in 2027
+Published: 2026-12-29T15:27:39+00:00
+Link: https://foreignpolicy.com/2026/12/29/china-predictions-2027-party-congress-ai-trump-taiwan-invasion/
+---
+[Foreign_Policy] Trump’s Imperial Overstretch Could Be the Last Straw for NATO
+Published: 2026-12-29T13:44:18+00:00
+Link: https://foreignpolicy.com/2026/12/29/trump-nato-cuba-attack-alliance-russia-putin-war-military/
+---
+[Foreign_Policy] Read From This Year’s Buzziest Books
+Published: 2026-12-29T13:00:06+00:00
+Link: https://foreignpolicy.com/2026/12/29/international-books-2026-top-excerpts/
+---
+[Foreign_Affairs] Mexico Alone
+Published: 2026-12-29T12:15:00+00:00
+Link: https://www.foreignaffairs.com/mexico/mexico-alone
+---
+[Foreign_Policy] The Year That AI Warped the Global Order
+Published: 2026-12-29T12:00:20+00:00
+Link: https://foreignpolicy.com/2026/12/29/ai-geopolitics-technology-democracy-us-china-global-south/
+---
+[Foreign_Policy] How the Iran War Upended the World
+Published: 2026-12-29T11:00:33+00:00
+Link: https://foreignpolicy.com/2026/12/29/iran-war-top-reads-us-israel-geopolitics-energy/
+---
 [Foreign_Policy] How the World Is Reacting to Trump’s Cuba Strikes
 Published: 2026-12-28T21:22:12+00:00
 Link: https://foreignpolicy.com/2026/12/28/cuba-strikes-trump-military-united-states-regime-change-serbia-president-sudan-ethiopia/
@@ -40,8 +64,4 @@ Link: https://www.foreignaffairs.com/united-states/truth-commission-trumps-forei
 [Foreign_Affairs] America’s Untapped Advantage in Africa
 Published: 2026-12-28T09:00:00+00:00
 Link: https://www.foreignaffairs.com/china/americas-untapped-advantage-africa
----
-[New_Yorker_Magazine] Luca Guadagnino Believes in Imperfection
-Published: 2026-12-26T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/luca-guadagnino-believes-in-imperfection
 ---
