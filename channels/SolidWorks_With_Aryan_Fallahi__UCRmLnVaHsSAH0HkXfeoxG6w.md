@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال SolidWorks With Aryan Fallahi
 
-_آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
+_آخرین به‌روزرسانی: 2026-12-30T16:55:43Z_
 
 
 **لینک استاندارد کانال:** [SolidWorks With Aryan Fallahi](https://www.youtube.com/channel/UCRmLnVaHsSAH0HkXfeoxG6w)  
+
+
+- **تاریخ انتشار:** 2026-12-30 10:24:29 (UTC)  
+  **مدت:** حدود 10.2 دقیقه  
+  **عنوان:** [Claude 3D Replacing CAD Designers already?](https://www.youtube.com/watch?v=dNwW3P7lMeA)  
+  ![](https://i.ytimg.com/vi/dNwW3P7lMeA/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-19 14:45:18 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
   **مدت:** حدود 1.0 دقیقه  
   **عنوان:** [SOLIDWORKS | Weldments  #solidworks2023 #solidworks #weldments](https://www.youtube.com/watch?v=Lh0azZRONdA)  
   ![](https://i.ytimg.com/vi/Lh0azZRONdA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2023-11-21 18:23:26 (UTC)  
-  **مدت:** حدود 1.0 دقیقه  
-  **عنوان:** [SOLIDWORKS Move Face - Tip for manufacturing - Offset](https://www.youtube.com/watch?v=_Y52t3c_4eA)  
-  ![](https://i.ytimg.com/vi/_Y52t3c_4eA/hqdefault.jpg)

@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
+_آخرین به‌روزرسانی: 2026-12-30T16:55:43Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-30 12:56:02 (UTC)  
+  **مدت:** حدود 23.0 دقیقه  
+  **عنوان:** [SolidWorks Advanced Exercise-3D Modeling Shell Part](https://www.youtube.com/watch?v=LjSrE2O6cUs)  
+  ![](https://i.ytimg.com/vi/LjSrE2O6cUs/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-30 03:30:21 (UTC)  
+  **مدت:** حدود 14.4 دقیقه  
+  **عنوان:** [SolidCraft for Absolute Beginners-3D Modeling](https://www.youtube.com/watch?v=QXQNL90bo6U)  
+  ![](https://i.ytimg.com/vi/QXQNL90bo6U/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-29 14:42:35 (UTC)  
@@ -8992,15 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
   **مدت:** حدود 85.6 دقیقه  
   **عنوان:** [Solidworks tutorial | Design of Compass (divider) in Solidworks](https://www.youtube.com/watch?v=dYInQxNcmzM)  
   ![](https://i.ytimg.com/vi/dYInQxNcmzM/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-09-18 18:30:20 (UTC)  
-  **مدت:** حدود 7.4 دقیقه  
-  **عنوان:** [Solidworks tutorial | Using Decals (insert images) in Solidworks](https://www.youtube.com/watch?v=m3F_iLue4FI)  
-  ![](https://i.ytimg.com/vi/m3F_iLue4FI/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-09-12 03:31:18 (UTC)  
-  **مدت:** حدود 15.7 دقیقه  
-  **عنوان:** [Solidworks tutorial | Design of Fidget Spinner (2 lobes) in Solidworks](https://www.youtube.com/watch?v=d_1uU4DedQ8)  
-  ![](https://i.ytimg.com/vi/d_1uU4DedQ8/hqdefault.jpg)

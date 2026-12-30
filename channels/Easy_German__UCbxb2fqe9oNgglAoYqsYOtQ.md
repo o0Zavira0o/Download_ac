@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
+_آخرین به‌روزرسانی: 2026-12-30T16:55:43Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-29 18:34:42 (UTC)  
+  **مدت:** حدود 1.3 دقیقه  
+  **عنوان:** [Deine Deutschziele 2027](https://www.youtube.com/watch?v=Z-42Z7Qu9YM)  
+  ![](https://i.ytimg.com/vi/Z-42Z7Qu9YM/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-28 07:50:05 (UTC)  
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
   **مدت:** حدود 6.1 دقیقه  
   **عنوان:** [Comparatives und Superlatives 2 | Super Easy German (64)](https://www.youtube.com/watch?v=dp2HrUCylDo)  
   ![](https://i.ytimg.com/vi/dp2HrUCylDo/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2018-02-04 19:53:31 (UTC)  
-  **مدت:** حدود 12.7 دقیقه  
-  **عنوان:** [What do Vietnamese people think about Germany? | Easy German 230](https://www.youtube.com/watch?v=cM47_uw5DK8)  
-  ![](https://i.ytimg.com/vi/cM47_uw5DK8/hqdefault.jpg)

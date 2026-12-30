@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال 模艦隊 雷系教師阿儒
 
-_آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
+_آخرین به‌روزرسانی: 2026-12-30T16:55:43Z_
 
 
 **لینک استاندارد کانال:** [模艦隊 雷系教師阿儒](https://www.youtube.com/channel/UCDxi4oWOK_VUFmHBLnHPnXA)  
+
+
+- **تاریخ انتشار:** 2026-12-30 11:00:21 (UTC)  
+  **مدت:** حدود 28.9 دقیقه  
+  **عنوان:** [【SolidWorks】練習題庫：3D18-M07｜複雜工程圖怎麼變簡單](https://www.youtube.com/watch?v=ZlZ2rfODnhU)  
+  ![](https://i.ytimg.com/vi/ZlZ2rfODnhU/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-30 02:00:01 (UTC)  
+  **مدت:** حدود 0.5 دقیقه  
+  **عنوان:** [【SolidWorks精華】練習題庫：3D18-M07｜複雜工程圖怎麼變簡單](https://www.youtube.com/watch?v=vCQDoP_vuPM)  
+  ![](https://i.ytimg.com/vi/vCQDoP_vuPM/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-25 11:00:04 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
   **مدت:** حدود 0.4 دقیقه  
   **عنوان:** [短片看建模：Solidworks建模作品分享](https://www.youtube.com/watch?v=07Cvjz9xn4A)  
   ![](https://i.ytimg.com/vi/07Cvjz9xn4A/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-09-05 11:01:50 (UTC)  
-  **مدت:** حدود 37.0 دقیقه  
-  **عنوان:** [【onshape】證照題庫練習｜加上曲面變簡單 CSWP Exam Practice｜The Secret to Easy 3D Modeling](https://www.youtube.com/watch?v=xH3GSkefD5Y)  
-  ![](https://i.ytimg.com/vi/xH3GSkefD5Y/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-09-03 11:01:14 (UTC)  
-  **مدت:** حدود 14.0 دقیقه  
-  **عنوان:** [【SolidWorks】加入拔模練習｜建模的原型食物 Taper Tutorial | The Tasty Prototype of Design Modeling](https://www.youtube.com/watch?v=eur7X53sAwk)  
-  ![](https://i.ytimg.com/vi/eur7X53sAwk/hqdefault.jpg)

@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
+_آخرین به‌روزرسانی: 2026-12-30T16:55:43Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-30 02:29:28 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Can You Read This Vernier Caliper Correctly? 📏🤔 | Engineering Measurement Challenge #Shorts](https://www.youtube.com/watch?v=xHMa7tZTFq0)  
+  ![](https://i.ytimg.com/vi/xHMa7tZTFq0/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-29 04:43:50 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
   **مدت:** حدود 0.1 دقیقه  
   **عنوان:** [✅Automated vs. Manual Rowing Mechanisms #3danimation](https://www.youtube.com/watch?v=F5-H6mBLvZM)  
   ![](https://i.ytimg.com/vi/F5-H6mBLvZM/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-09-18 12:30:01 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [✅How Hand-Cranked Grinders Actually Work Inside! 🤯](https://www.youtube.com/watch?v=6l24n-jXm0I)  
-  ![](https://i.ytimg.com/vi/6l24n-jXm0I/hqdefault.jpg)

@@ -1,11 +1,17 @@
 # آرشیو ویدیوهای کانال Hwaufranc
 
-_آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
+_آخرین به‌روزرسانی: 2026-12-30T16:55:43Z_
 
 
 **لینک استاندارد کانال:** [Hwaufranc](https://www.youtube.com/channel/UCMOhBfxzEQoucrZiGQn6dBQ)  
 
 **آدرسی که به بات دادی:** https://www.youtube.com/@hwaufranc  
+
+
+- **تاریخ انتشار:** 2026-12-30 12:00:30 (UTC)  
+  **مدت:** حدود 11.2 دقیقه  
+  **عنوان:** [스탬프 아트 카드 만들기 ASMR Card 다꾸 Stamp on it コラージュ Art](https://www.youtube.com/watch?v=nqFRrNA5A-Y)  
+  ![](https://i.ytimg.com/vi/nqFRrNA5A-Y/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-29 15:30:28 (UTC)  
@@ -5400,9 +5406,3 @@ _آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
   **مدت:** حدود 12.2 دقیقه  
   **عنوان:** [ASMR Fantasy Journaling 🔮 판타지 테마 다꾸 Scrapbooking | Journal Ideas diy | hwaufranc](https://www.youtube.com/watch?v=iBqCr4OloS0)  
   ![](https://i.ytimg.com/vi/iBqCr4OloS0/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2024-09-10 14:33:00 (UTC)  
-  **مدت:** حدود 0.9 دقیقه  
-  **عنوان:** [Scrapbooking asmr #shorts #egyptian](https://www.youtube.com/watch?v=dQPoKc9ZBXU)  
-  ![](https://i.ytimg.com/vi/dQPoKc9ZBXU/hqdefault.jpg)

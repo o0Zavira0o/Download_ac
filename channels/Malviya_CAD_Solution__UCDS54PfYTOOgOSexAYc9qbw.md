@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Malviya CAD Solution
 
-_آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
+_آخرین به‌روزرسانی: 2026-12-30T16:55:43Z_
 
 
 **لینک استاندارد کانال:** [Malviya CAD Solution](https://www.youtube.com/channel/UCDS54PfYTOOgOSexAYc9qbw)  
+
+
+- **تاریخ انتشار:** 2026-12-30 06:49:20 (UTC)  
+  **مدت:** حدود 1.3 دقیقه  
+  **عنوان:** [Solidworks tips for tapper slot ....#shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=r4b6NZBzQqQ)  
+  ![](https://i.ytimg.com/vi/r4b6NZBzQqQ/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-29 04:44:59 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-29T17:04:38Z_
   **مدت:** حدود 3.0 دقیقه  
   **عنوان:** [Solidworks Routing Assembly tutorial 😀 #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=4365I67vb94)  
   ![](https://i.ytimg.com/vi/4365I67vb94/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-01-14 08:52:45 (UTC)  
-  **مدت:** حدود 1.1 دقیقه  
-  **عنوان:** [Solidworks sheetmetal insert Bend 😀 #shorts #ytshorts #solidworks #malviyacadsolution](https://www.youtube.com/watch?v=YjI5yrM4uCE)  
-  ![](https://i.ytimg.com/vi/YjI5yrM4uCE/hqdefault.jpg)
