@@ -1,6 +1,22 @@
-# Last Run: 2026-12-30 05:18 UTC
+# Last Run: 2026-12-30 13:47 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] The Middle Power Moment
+Published: 2026-12-30T12:00:52+00:00
+Link: https://foreignpolicy.com/2026/12/30/middle-powers-moment-davos-carney-speech-world-order-iran-war/
+---
+[Foreign_Policy] Our Most Read Stories of 2026
+Published: 2026-12-30T12:00:39+00:00
+Link: https://foreignpolicy.com/2026/12/30/us-trump-foreign-policy-iran-war-diplomacy-news-top-stories/
+---
+[Foreign_Policy] What Comes After the Blue Wave?
+Published: 2026-12-30T11:00:40+00:00
+Link: https://foreignpolicy.com/2026/12/30/us-midterm-elections-blue-wave-what-comes-next-trump-middle-east-trade/
+---
+[Foreign_Affairs] The AI Accidents Waiting to Happen
+Published: 2026-12-30T09:00:00+00:00
+Link: https://www.foreignaffairs.com/united-states/ai-accidents-waiting-happen
+---
 [Foreign_Policy] Trump’s Cuba Strike Raises Taiwan Fears
 Published: 2026-12-29T21:26:26+00:00
 Link: https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china/
@@ -128,20 +144,4 @@ Link: https://www.foreignaffairs.com/united-states/truth-commission-trumps-forei
 [Foreign_Affairs] America’s Untapped Advantage in Africa
 Published: 2026-12-28T09:00:00+00:00
 Link: https://www.foreignaffairs.com/china/americas-untapped-advantage-africa
----
-[New_Yorker_Magazine] What the Word of the Year Says About Us
-Published: 2026-12-27T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/what-the-word-of-the-year-says-about-us
----
-[New_Yorker_Magazine] “Less,” by Peter Sirr
-Published: 2026-12-27T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/less-peter-sirr-poem
----
-[New_Yorker_Magazine] “Venetian vedute,” by Robin Robertson
-Published: 2026-12-27T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/venetian-vedute-robin-robertson-poem
----
-[New_Yorker_Magazine] “The Calcutta Affair,” by Taymour Soomro
-Published: 2026-12-27T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/the-calcutta-affair-fiction-taymour-soomro
 ---
