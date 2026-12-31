@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-30T16:55:43Z_
+_آخرین به‌روزرسانی: 2026-12-31T17:04:33Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2026-12-31 10:45:57 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Micrometer Screw Gauge Explained 🔥 | Engineering Tutorial](https://www.youtube.com/watch?v=MAWGa5DarYw)  
+  ![](https://i.ytimg.com/vi/MAWGa5DarYw/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2026-12-31 02:37:52 (UTC)  
+  **مدت:** حدود 0.2 دقیقه  
+  **عنوان:** [Centrifugal Pump Power Calculation | Find Motor Power in kW ⚙️💧 | Mechanical Engineering](https://www.youtube.com/watch?v=-Ah_uoC1cWU)  
+  ![](https://i.ytimg.com/vi/-Ah_uoC1cWU/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-30 02:29:28 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-30T16:55:43Z_
   **مدت:** حدود 0.2 دقیقه  
   **عنوان:** [✅Mechanical Movement #3ddesign #mechanical #shorts](https://www.youtube.com/watch?v=I67LPBkirho)  
   ![](https://i.ytimg.com/vi/I67LPBkirho/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-09-20 04:54:47 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [✅Push-Pull Toggle Clamp💡](https://www.youtube.com/watch?v=YBP97BRDCBk)  
-  ![](https://i.ytimg.com/vi/YBP97BRDCBk/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-09-19 05:30:28 (UTC)  
-  **مدت:** حدود 0.1 دقیقه  
-  **عنوان:** [✅Automated vs. Manual Rowing Mechanisms #3danimation](https://www.youtube.com/watch?v=F5-H6mBLvZM)  
-  ![](https://i.ytimg.com/vi/F5-H6mBLvZM/hqdefault.jpg)

@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-30T16:55:43Z_
+_آخرین به‌روزرسانی: 2026-12-31T17:04:33Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2026-12-31 08:20:32 (UTC)  
+  **مدت:** حدود 16.8 دقیقه  
+  **عنوان:** [SolidCraft Exercise #7 (Hole Feature-Counterbore hole)](https://www.youtube.com/watch?v=9jnXcwCr3HE)  
+  ![](https://i.ytimg.com/vi/9jnXcwCr3HE/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-30 12:56:02 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-30T16:55:43Z_
   **مدت:** حدود 10.3 دقیقه  
   **عنوان:** [Solidworks tutorial | Design of Tetrapod concrete Block in Solidworks](https://www.youtube.com/watch?v=eB95GAnEbVY)  
   ![](https://i.ytimg.com/vi/eB95GAnEbVY/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-09-21 01:19:20 (UTC)  
-  **مدت:** حدود 85.6 دقیقه  
-  **عنوان:** [Solidworks tutorial | Design of Compass (divider) in Solidworks](https://www.youtube.com/watch?v=dYInQxNcmzM)  
-  ![](https://i.ytimg.com/vi/dYInQxNcmzM/hqdefault.jpg)

@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Easy German
 
-_آخرین به‌روزرسانی: 2026-12-30T16:55:43Z_
+_آخرین به‌روزرسانی: 2026-12-31T17:04:33Z_
 
 
 **لینک استاندارد کانال:** [Easy German](https://www.youtube.com/channel/UCbxb2fqe9oNgglAoYqsYOtQ)  
+
+
+- **تاریخ انتشار:** 2026-12-30 17:58:21 (UTC)  
+  **مدت:** حدود 1.2 دقیقه  
+  **عنوان:** [Mach mit bei unserer New Year Challenge!](https://www.youtube.com/watch?v=dOGPhtOjbYM)  
+  ![](https://i.ytimg.com/vi/dOGPhtOjbYM/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-29 18:34:42 (UTC)  
@@ -9598,9 +9604,3 @@ _آخرین به‌روزرسانی: 2026-12-30T16:55:43Z_
   **مدت:** حدود 21.4 دقیقه  
   **عنوان:** [Doch, Halt, Mal, Eben & Ja - German modal particles explained! | Easy German 231](https://www.youtube.com/watch?v=-Awhco_VHWE)  
   ![](https://i.ytimg.com/vi/-Awhco_VHWE/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2018-02-07 19:17:00 (UTC)  
-  **مدت:** حدود 6.1 دقیقه  
-  **عنوان:** [Comparatives und Superlatives 2 | Super Easy German (64)](https://www.youtube.com/watch?v=dp2HrUCylDo)  
-  ![](https://i.ytimg.com/vi/dp2HrUCylDo/hqdefault.jpg)
