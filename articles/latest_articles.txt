@@ -1,6 +1,18 @@
-# Last Run: 2026-12-31 02:16 UTC
+# Last Run: 2026-12-31 12:01 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] The Most Notable Obituaries of 2026
+Published: 2026-12-31T11:00:23+00:00
+Link: https://foreignpolicy.com/2026/12/31/obituary-notable-deaths-khamenei-habermas-mueller-greenspan-caine/
+---
+[Foreign_Policy] Elections to Watch in 2027
+Published: 2026-12-31T11:00:09+00:00
+Link: https://foreignpolicy.com/2026/12/31/top-world-elections-2027-france-argentina-nigeria-italy-el-salvador-kenya/
+---
+[Foreign_Affairs] Imagining Other Russias
+Published: 2026-12-31T08:00:00+00:00
+Link: https://www.foreignaffairs.com/russia/imagining-other-russias
+---
 [Foreign_Policy] Trump Collects Cuba Endorsements at Mar-a-Lago
 Published: 2026-12-30T22:14:02+00:00
 Link: https://foreignpolicy.com/2026/12/30/trump-cuba-strikes-rubio-shield-americas-mar-lago/
@@ -100,72 +112,4 @@ Link: https://foreignpolicy.com/2026/12/28/us-strike-cuba-trump-drones-missiles-
 [Foreign_Policy] The Movies That Helped Us Make Sense of 2026
 Published: 2026-12-28T13:00:24+00:00
 Link: https://foreignpolicy.com/2026/12/28/movie-film-world-2026-top-reviews/
----
-[Foreign_Policy] Trump’s Corrupt Year
-Published: 2026-12-28T12:00:24+00:00
-Link: https://foreignpolicy.com/2026/12/28/trump-corruption-foreign-policy-qatar-saudi-arabia-nvidia/
----
-[Foreign_Policy] 5 Key Stats on Conflict in 2026
-Published: 2026-12-28T11:00:58+00:00
-Link: https://foreignpolicy.com/2026/12/28/stats-war-conflict-myanmar-genocide-drones-weapons-spending-iran-missiles-hunger/
----
-[Foreign_Policy] How the Russia-Ukraine War Has Shifted
-Published: 2026-12-28T11:00:36+00:00
-Link: https://foreignpolicy.com/2026/12/28/russia-ukraine-hybrid-war-changes-europe-us-influence/
----
-[New_Yorker_Magazine] Meet David Sedaris, Tics and All
-Published: 2026-12-28T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/meet-david-sedaris-tics-and-all
----
-[New_Yorker_Magazine] Is Congress as Broken as We Think?
-Published: 2026-12-28T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/is-congress-as-broken-as-we-think
----
-[New_Yorker_Magazine] Jorma Kaukonen Keeps His Eyes on the Prize
-Published: 2026-12-28T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/jorma-kaukonen-keeps-his-eyes-on-the-prize
----
-[New_Yorker_Magazine] Briefly Noted
-Published: 2026-12-28T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/death-of-an-ordinary-man-arendal-on-thin-ice-the-convert
----
-[New_Yorker_Magazine] An Originalist Says the Supreme Court Gets Religion Wrong
-Published: 2026-12-28T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/the-free-exercise-clause-and-the-rights-of-conscience-donald-drakeman-book-review
----
-[New_Yorker_Magazine] Is Michael Burry Right About the A.I. Boom?
-Published: 2026-12-28T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/is-michael-burry-right-about-the-ai-boom
----
-[New_Yorker_Magazine] Letters from Our Readers
-Published: 2026-12-28T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/letters-from-the-january-4-and-11-2027-issue
----
-[New_Yorker_Magazine] Most Likely to . . . Be from Brooklyn
-Published: 2026-12-28T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/most-likely-to-be-from-brooklyn
----
-[New_Yorker_Magazine] New York Astrology
-Published: 2026-12-28T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/new-york-astrology
----
-[New_Yorker_Magazine] Problem-Solving
-Published: 2026-12-28T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/problem-solving
----
-[New_Yorker_Magazine] A New Year’s Day Inferno in the Swiss Mountains
-Published: 2026-12-28T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/a-new-years-day-inferno-in-the-swiss-mountains
----
-[New_Yorker_Magazine] “My Eliot,” Reviewed
-Published: 2026-12-28T11:00:00+00:00
-Link: https://www.newyorker.com/magazine/2027/01/04/my-eliot-donald-antrim-book-review
----
-[Foreign_Affairs] A Truth Commission for Trump’s Foreign Policy
-Published: 2026-12-28T09:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/truth-commission-trumps-foreign-policy
----
-[Foreign_Affairs] America’s Untapped Advantage in Africa
-Published: 2026-12-28T09:00:00+00:00
-Link: https://www.foreignaffairs.com/china/americas-untapped-advantage-africa
 ---
