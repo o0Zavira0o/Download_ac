@@ -1,6 +1,10 @@
-# Last Run: 2027-01-01 01:16 UTC
+# Last Run: 2027-01-01 09:27 UTC
 # Articles published in last 72 hours
 
+[Foreign_Affairs] A New Lula?
+Published: 2027-01-01T08:00:00+00:00
+Link: https://www.foreignaffairs.com/brazil/new-lula
+---
 [Foreign_Policy] What in the World?
 Published: 2026-12-31T13:00:06+00:00
 Link: https://foreignpolicy.com/2026/12/31/news-quiz-us-venezuela-iran-ukraine-russia-elections-midterms/
