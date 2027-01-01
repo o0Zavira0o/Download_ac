@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال Engineering Design
 
-_آخرین به‌روزرسانی: 2026-12-31T17:04:33Z_
+_آخرین به‌روزرسانی: 2027-01-01T17:15:19Z_
 
 
 **لینک استاندارد کانال:** [Engineering Design](https://www.youtube.com/channel/UCMOpS6plb9Utzie8RdzcZvA)  
+
+
+- **تاریخ انتشار:** 2027-01-01 02:57:48 (UTC)  
+  **مدت:** حدود 0.1 دقیقه  
+  **عنوان:** [Vernier Caliper Reading Challenge 📏 | Can You Find the Correct Measurement? 🤔🔥 #Shorts](https://www.youtube.com/watch?v=Xe8HgH4KwzY)  
+  ![](https://i.ytimg.com/vi/Xe8HgH4KwzY/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-31 10:45:57 (UTC)  
@@ -898,9 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-31T17:04:33Z_
   **مدت:** حدود 4.6 دقیقه  
   **عنوان:** [Why Your Bevel Gear Design Fails | SolidWorks Guide](https://www.youtube.com/watch?v=64dhPWXw7vk)  
   ![](https://i.ytimg.com/vi/64dhPWXw7vk/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2026-09-21 05:30:20 (UTC)  
-  **مدت:** حدود 0.2 دقیقه  
-  **عنوان:** [✅Mechanical Movement #3ddesign #mechanical #shorts](https://www.youtube.com/watch?v=I67LPBkirho)  
-  ![](https://i.ytimg.com/vi/I67LPBkirho/hqdefault.jpg)

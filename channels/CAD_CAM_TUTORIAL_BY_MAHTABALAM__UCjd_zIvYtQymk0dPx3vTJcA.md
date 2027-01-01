@@ -1,9 +1,15 @@
 # آرشیو ویدیوهای کانال CAD CAM TUTORIAL BY MAHTABALAM
 
-_آخرین به‌روزرسانی: 2026-12-31T17:04:33Z_
+_آخرین به‌روزرسانی: 2027-01-01T17:15:19Z_
 
 
 **لینک استاندارد کانال:** [CAD CAM TUTORIAL BY MAHTABALAM](https://www.youtube.com/channel/UCjd_zIvYtQymk0dPx3vTJcA)  
+
+
+- **تاریخ انتشار:** 2027-01-01 12:19:39 (UTC)  
+  **مدت:** حدود 16.0 دقیقه  
+  **عنوان:** [SolidCraft tutorial for beginners (Extrude, Hole, Rib, Mirror)](https://www.youtube.com/watch?v=Xxce5ZTZUto)  
+  ![](https://i.ytimg.com/vi/Xxce5ZTZUto/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-31 08:20:32 (UTC)  
@@ -8998,9 +9004,3 @@ _آخرین به‌روزرسانی: 2026-12-31T17:04:33Z_
   **مدت:** حدود 64.8 دقیقه  
   **عنوان:** [Solidworks tutorial | Design of Bench Vise in Solidworks (Part 1)](https://www.youtube.com/watch?v=CEhR-OgT0H8)  
   ![](https://i.ytimg.com/vi/CEhR-OgT0H8/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2017-09-23 17:27:52 (UTC)  
-  **مدت:** حدود 10.3 دقیقه  
-  **عنوان:** [Solidworks tutorial | Design of Tetrapod concrete Block in Solidworks](https://www.youtube.com/watch?v=eB95GAnEbVY)  
-  ![](https://i.ytimg.com/vi/eB95GAnEbVY/hqdefault.jpg)

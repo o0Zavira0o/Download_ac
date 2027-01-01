@@ -1,9 +1,21 @@
 # آرشیو ویدیوهای کانال 模艦隊 雷系教師阿儒
 
-_آخرین به‌روزرسانی: 2026-12-31T17:04:33Z_
+_آخرین به‌روزرسانی: 2027-01-01T17:15:19Z_
 
 
 **لینک استاندارد کانال:** [模艦隊 雷系教師阿儒](https://www.youtube.com/channel/UCDxi4oWOK_VUFmHBLnHPnXA)  
+
+
+- **تاریخ انتشار:** 2027-01-01 11:00:14 (UTC)  
+  **مدت:** حدود 17.1 دقیقه  
+  **عنوان:** [【onshape】產品練習：高腳椅｜設計建模過程](https://www.youtube.com/watch?v=OKB6w_XQI9I)  
+  ![](https://i.ytimg.com/vi/OKB6w_XQI9I/hqdefault.jpg)
+
+
+- **تاریخ انتشار:** 2027-01-01 02:00:39 (UTC)  
+  **مدت:** حدود 0.4 دقیقه  
+  **عنوان:** [【onshape精華】產品練習：高腳椅｜設計建模過程](https://www.youtube.com/watch?v=40OLgyZZlNg)  
+  ![](https://i.ytimg.com/vi/40OLgyZZlNg/hqdefault.jpg)
 
 
 - **تاریخ انتشار:** 2026-12-30 11:00:21 (UTC)  
@@ -892,15 +904,3 @@ _آخرین به‌روزرسانی: 2026-12-31T17:04:33Z_
   **مدت:** حدود 22.5 دقیقه  
   **عنوان:** [【onshape】產品練習：支架｜大量掃出+合成曲線｜Multiple Sweeps｜Composite](https://www.youtube.com/watch?v=w1HMi12LseA)  
   ![](https://i.ytimg.com/vi/w1HMi12LseA/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-09-10 11:01:22 (UTC)  
-  **مدت:** حدود 18.2 دقیقه  
-  **عنوان:** [【SolidWorks】溝槽的兩種方法｜建模組合拳｜Two Groove Methods｜Modeling Combo Techniques](https://www.youtube.com/watch?v=jMJCcoDpsTI)  
-  ![](https://i.ytimg.com/vi/jMJCcoDpsTI/hqdefault.jpg)
-
-
-- **تاریخ انتشار:** 2025-09-06 11:00:00 (UTC)  
-  **مدت:** حدود 0.4 دقیقه  
-  **عنوان:** [短片看建模：Solidworks建模作品分享](https://www.youtube.com/watch?v=07Cvjz9xn4A)  
-  ![](https://i.ytimg.com/vi/07Cvjz9xn4A/hqdefault.jpg)
