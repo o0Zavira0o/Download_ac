@@ -1,6 +1,22 @@
-# Last Run: 2027-01-01 09:27 UTC
+# Last Run: 2027-01-01 23:32 UTC
 # Articles published in last 72 hours
 
+[Foreign_Policy] The Deeper Roots of Trump’s Cuban Folly
+Published: 2027-01-01T15:24:57+00:00
+Link: https://foreignpolicy.com/2027/01/01/trump-cuba-deeper-roots-monroe-doctrine/
+---
+[Foreign_Policy] The Most Anticipated Books of the Year
+Published: 2027-01-01T13:00:50+00:00
+Link: https://foreignpolicy.com/2027/01/01/books-new-releases-2027-foreign-policy-international-relations-global-affairs-history/
+---
+[Foreign_Policy] A World Spinning Out of Control
+Published: 2027-01-01T12:00:33+00:00
+Link: https://foreignpolicy.com/2027/01/01/global-risks-crisis-polycrisis-ai-trump/
+---
+[Foreign_Policy] Will 2027 Be an AI Inflection Point?
+Published: 2027-01-01T11:00:42+00:00
+Link: https://foreignpolicy.com/2027/01/01/ai-regulation-cyber-encryption-nsa-congress-china/
+---
 [Foreign_Affairs] A New Lula?
 Published: 2027-01-01T08:00:00+00:00
 Link: https://www.foreignaffairs.com/brazil/new-lula
@@ -64,44 +80,4 @@ Link: https://foreignpolicy.com/2026/12/30/us-midterm-elections-blue-wave-what-c
 [Foreign_Affairs] The AI Accidents Waiting to Happen
 Published: 2026-12-30T09:00:00+00:00
 Link: https://www.foreignaffairs.com/united-states/ai-accidents-waiting-happen
----
-[Foreign_Policy] Trump’s Cuba Strike Raises Taiwan Fears
-Published: 2026-12-29T21:26:26+00:00
-Link: https://foreignpolicy.com/2026/12/29/trump-cuba-strike-taiwan-china/
----
-[Foreign_Policy] What Trump’s Cuba Attack Means for 2027
-Published: 2026-12-29T19:45:16+00:00
-Link: https://foreignpolicy.com/2026/12/29/us-cuba-strike-trump-security-latin-america-top-stories-2027/
----
-[Foreign_Affairs] How to Lose Latin America
-Published: 2026-12-29T19:08:00+00:00
-Link: https://www.foreignaffairs.com/cuba/how-lose-latin-america
----
-[Foreign_Policy] Republicans Will Pay a Price for Trump’s Legacy Obsession
-Published: 2026-12-29T18:12:38+00:00
-Link: https://foreignpolicy.com/2026/12/29/trump-united-states-cuba-strike-drones-rubio-vance-republicans/
----
-[Foreign_Policy] 4 Predictions for China in 2027
-Published: 2026-12-29T15:27:39+00:00
-Link: https://foreignpolicy.com/2026/12/29/china-predictions-2027-party-congress-ai-trump-taiwan-invasion/
----
-[Foreign_Policy] Trump’s Imperial Overstretch Could Be the Last Straw for NATO
-Published: 2026-12-29T13:44:18+00:00
-Link: https://foreignpolicy.com/2026/12/29/trump-nato-cuba-attack-alliance-russia-putin-war-military/
----
-[Foreign_Policy] Read From This Year’s Buzziest Books
-Published: 2026-12-29T13:00:06+00:00
-Link: https://foreignpolicy.com/2026/12/29/international-books-2026-top-excerpts/
----
-[Foreign_Affairs] Mexico Alone
-Published: 2026-12-29T12:15:00+00:00
-Link: https://www.foreignaffairs.com/mexico/mexico-alone
----
-[Foreign_Policy] The Year That AI Warped the Global Order
-Published: 2026-12-29T12:00:20+00:00
-Link: https://foreignpolicy.com/2026/12/29/ai-geopolitics-technology-democracy-us-china-global-south/
----
-[Foreign_Policy] How the Iran War Upended the World
-Published: 2026-12-29T11:00:33+00:00
-Link: https://foreignpolicy.com/2026/12/29/iran-war-top-reads-us-israel-geopolitics-energy/
 ---
