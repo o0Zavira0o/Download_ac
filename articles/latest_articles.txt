@@ -1,4 +1,4 @@
-# Last Run: 2027-01-02 05:09 UTC
+# Last Run: 2027-01-02 13:11 UTC
 # Articles published in last 72 hours
 
 [Foreign_Policy] The Deeper Roots of Trump’s Cuban Folly
@@ -64,20 +64,4 @@ Link: https://foreignpolicy.com/2026/12/30/trump-cuba-deal-attack-drones-castro-
 [Foreign_Policy] 5 Things to Watch in South Asia Next Year
 Published: 2026-12-30T16:15:26+00:00
 Link: https://foreignpolicy.com/2026/12/30/south-asia-predictions-stories-watch-2027/
----
-[Foreign_Policy] The Middle Power Moment
-Published: 2026-12-30T12:00:52+00:00
-Link: https://foreignpolicy.com/2026/12/30/middle-powers-moment-davos-carney-speech-world-order-iran-war/
----
-[Foreign_Policy] Our Most Read Stories of 2026
-Published: 2026-12-30T12:00:39+00:00
-Link: https://foreignpolicy.com/2026/12/30/us-trump-foreign-policy-iran-war-diplomacy-news-top-stories/
----
-[Foreign_Policy] What Comes After the Blue Wave?
-Published: 2026-12-30T11:00:40+00:00
-Link: https://foreignpolicy.com/2026/12/30/us-midterm-elections-blue-wave-what-comes-next-trump-middle-east-trade/
----
-[Foreign_Affairs] The AI Accidents Waiting to Happen
-Published: 2026-12-30T09:00:00+00:00
-Link: https://www.foreignaffairs.com/united-states/ai-accidents-waiting-happen
 ---
